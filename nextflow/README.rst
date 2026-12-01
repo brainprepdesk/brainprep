@@ -19,13 +19,19 @@ Install Pixi
 If you haven't already installed Pixi, follow the instructions on
 the `Pixi documentation <https://pixi.prefix.dev/>`_.
 
+You can define were pixi will install your environments by setting the
+following configuration variable:
+
+.. code-block:: bash
+
+    pixi config set --global detached-environments "/tmp/envs"
+    pixi show
+
 Create a Pixi Environment
 ~~~~~~~~~~~~~~~~~~~~~~~~~
 
-1. Navigate to the directory where you want to create your Pixi environment.
-2. Copy the **pixi.toml** file from the provided folder into your desired
-   directory.
-3. Run the following command to set up your environment and start a new shell
+1. Navigate to the brainprep root repository folder.
+2. Run the following command to set up your environment and start a new shell
    session:
 
 .. code-block:: bash

@@ -8,8 +8,7 @@ ARG SYNTHSTRIP_VERSION="1.8"
 ARG FSLUTILS_VERSION
 ARG FSLFLIRT_VERSION
 ARG FSLDEFACE_VERSION
-ARG FSLEDDY_VERSION
-ARG FSLDATASTANDARD_VERSION
+ARG FSL_VERSION
 ARG MORPHOLOGIST_VERSION
 ARG CAT12_VERSION
 ARG CAT12MCR_VERSION
@@ -29,6 +28,7 @@ ARG FSLUTILS_VERSION
 ARG FSLFLIRT_VERSION
 ARG FSLDEFACE_VERSION
 ARG MORPHOLOGIST_VERSION
+ARG FREESURFER_VERSION
 
 # System
 RUN apt-get update \
@@ -112,8 +112,6 @@ FROM base AS fsl-installer
 ARG FSLUTILS_VERSION
 ARG FSLFLIRT_VERSION
 ARG FSLDEFACE_VERSION
-ARG FSLEDDY_VERSION
-ARG FSLDATASTANDARD_VERSION
 
 # FSL
 WORKDIR /opt/fsl
@@ -121,9 +119,19 @@ RUN pixi init -c conda-forge -c https://fsl.fmrib.ox.ac.uk/fsldownloads/fslconda
     && pixi add fsl-utils=${FSLUTILS_VERSION} \
     && pixi add fsl-flirt=${FSLFLIRT_VERSION} \
     && pixi add fsl-deface=${FSLDEFACE_VERSION} \
-    && pixi add fsl-eddy==${FSLEDDY_VERSION} \
-    && pixi add fsl-data_standard==${FSLDATASTANDARD_VERSION} \
     && pixi clean cache -y
+
+FROM base AS fsl-full-installer
+ARG FSL_VERSION
+
+# FSL FULL
+WORKDIR /opt/fsl
+RUN curl -sSL "https://fsl.fmrib.ox.ac.uk/fsldownloads/fslconda/releases/fsl-${FSL_VERSION}_linux-64.yml" -o fsl_env.yml \
+    && pixi init --import fsl_env.yml \
+    && pixi install \
+    && pixi clean cache -y \
+    && rm fsl_env.yml \
+    && ln -s /opt/fsl/.pixi/envs/default/data /opt/fsl/data
 
 
 # ---------- Synthstrip Stage ----------

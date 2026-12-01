@@ -156,3 +156,19 @@ check-arg-defaults = false
 skip-checking-raises = false
 treat-property-methods-as-class-attributes = true
 ignore-private-class-attributes = false
+
+[tool.pixi.workspace]
+name = "brainprep"
+channels = [
+    "https://prefix.dev/conda-forge",
+    "https://prefix.dev/bioconda",
+]
+platforms = [
+    "linux-64",
+]
+
+[tool.pixi.dependencies]
+nextflow = ">=26.4.6,<27"
+
+[tool.pixi.pypi-dependencies]
+brainprep = { path = ".", editable = true }

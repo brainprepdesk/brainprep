@@ -7,8 +7,7 @@ variable "MORPHOLOGIST_VERSION" { default = "6.0.19" }
 variable "FSLUTILS_VERSION" { default = "2412.6" }
 variable "FSLFLIRT_VERSION" { default = "2111.4" }
 variable "FSLDEFACE_VERSION" { default = "1.3.1" }
-variable "FSLEDDY_VERSION" { default = "2602.0" }
-variable "FSLDATASTANDARD_VERSION" { default = "2208.0" }
+variable "FSL_VERSION" { default = "6.0.7.18" }
 variable "CAT12_VERSION" { default = "12.9" }
 variable "CAT12MCR_VERSION" { default = "R2017b" }
 variable "FREESURFER_VERSION" { default = "8.2.0" }
@@ -32,8 +31,7 @@ variable "global_args" {
         FSLUTILS_VERSION        = FSLUTILS_VERSION
         FSLFLIRT_VERSION        = FSLFLIRT_VERSION
         FSLDEFACE_VERSION       = FSLDEFACE_VERSION
-        FSLEDDY_VERSION         = FSLEDDY_VERSION
-        FSLDATASTANDARD_VERSION = FSLDATASTANDARD_VERSION
+        FSL_VERSION             = FSL_VERSION
         CAT12_VERSION           = CAT12_VERSION
         CAT12MCR_VERSION        = CAT12MCR_VERSION
         FREESURFER_VERSION      = FREESURFER_VERSION
@@ -86,10 +84,15 @@ variable "target_configs" {
                 "com.brainprep.fslutils.version" = "${FSLUTILS_VERSION}"
                 "com.brainprep.fslflirt.version" = "${FSLFLIRT_VERSION}"
                 "com.brainprep.fsldeface.version" = "${FSLDEFACE_VERSION}"
-                "com.brainprep.fsleddy.version" = "${FSLEDDY_VERSION}"
-                "com.brainprep.fsldatastandard.version" = "${FSLDATASTANDARD_VERSION}"
             }
             tag = "fsl"
+        }
+        "fsl-full-installer": {
+            stage = "fsl-full-installer"
+            extra_labels = {
+                "com.brainprep.fsl.version" = "${FSL_VERSION}"
+            }
+            tag = "fslall"
         }
         "synthstrip-installer": {
             stage = "synthstrip-installer"
@@ -232,7 +235,7 @@ variable "target_configs" {
             dockerfile = "Dockerfile.dmriprep"
             contexts = {
                 base = "target:base"
-                fsl-installer = "target:fsl-installer"
+                fsl-installer = "target:fsl-full-installer"
                 synthstrip-installer = "target:synthstrip-installer"
                 ants-installer = "target:ants-installer"
                 mrtrix3-installer = "target:mrtrix3-installer"
@@ -248,8 +251,6 @@ variable "target_configs" {
             extra_labels = {
                 "com.brainprep.fslutils.version" = "${FSLUTILS_VERSION}"
                 "com.brainprep.fslflirt.version" = "${FSLFLIRT_VERSION}"
-                "com.brainprep.fsleddy.version" = "${FSLEDDY_VERSION}"
-                "com.brainprep.fsldatastandard.version" = "${FSLDATASTANDARD_VERSION}"
                 "com.brainprep.synthstrip.version" = "${SYNTHSTRIP_VERSION}"
                 "com.brainprep.ants.version" = "${ANTS_VERSION}"
                 "com.brainprep.mrtrix3.version" = "${MRTRIX3_VERSION}"
