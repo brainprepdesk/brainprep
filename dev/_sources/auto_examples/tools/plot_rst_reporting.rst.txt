@@ -144,9 +144,9 @@ Now let's generate the RST report.
           val: 1
         )
         runtime: Bunch(
-          start: '2026-12-01 14:14:58.430574'
-          end: '2026-12-01 14:14:58.430605'
-          execution_time: 8.611111111111111e-09
+          start: '2026-12-01 14:15:55.246821'
+          end: '2026-12-01 14:15:55.246850'
+          execution_time: 8.055555555555556e-09
           brainprep_version: '2.2.0.dev'
           platform: 'Linux-7.0.0-1020-azure-x86_64-with-glibc2.43'
           hostname: 'runnervm3lb7s'
@@ -181,9 +181,9 @@ Now let's generate the RST report.
           val: 4
         )
         runtime: Bunch(
-          start: '2026-12-01 14:14:58.440489'
-          end: '2026-12-01 14:14:58.443792'
-          execution_time: 9.175e-07
+          start: '2026-12-01 14:15:55.256057'
+          end: '2026-12-01 14:15:55.261463'
+          execution_time: 1.5016666666666668e-06
           brainprep_version: '2.2.0.dev'
           platform: 'Linux-7.0.0-1020-azure-x86_64-with-glibc2.43'
           hostname: 'runnervm3lb7s'
@@ -212,9 +212,9 @@ Now let's generate the RST report.
           val2: 4
         )
         runtime: Bunch(
-          start: '2026-12-01 14:14:58.443722'
-          end: '2026-12-01 14:14:58.443754'
-          execution_time: 8.888888888888889e-09
+          start: '2026-12-01 14:15:55.261402'
+          end: '2026-12-01 14:15:55.261414'
+          execution_time: 3.3333333333333334e-09
           brainprep_version: '2.2.0.dev'
           platform: 'Linux-7.0.0-1020-azure-x86_64-with-glibc2.43'
           hostname: 'runnervm3lb7s'
@@ -241,9 +241,9 @@ Now let's generate the RST report.
 
 .. rst-class:: sphx-glr-timing
 
-   **Total running time of the script:** (0 minutes 0.427 seconds)
+   **Total running time of the script:** (0 minutes 0.419 seconds)
 
-**Estimated memory usage:**  116 MB
+**Estimated memory usage:**  117 MB
 
 
 .. _sphx_glr_download_auto_examples_tools_plot_rst_reporting.py:

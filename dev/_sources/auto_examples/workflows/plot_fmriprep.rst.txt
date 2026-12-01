@@ -166,7 +166,7 @@ to actually run each step and generate results on disk.
     )
     [warn] - To avoid paths that are too long and not allowed by FreeSurfer, we use 
     the '/tmp' directory. To prevent data leakage, please bind '/tmp' to a secure 
-    location. Current temporary directory: /tmp/tmp7mssh68m.
+    location. Current temporary directory: /tmp/tmpyoutfv4k.
     [command] - cp -r /my/freesurfer/directory/sub-01/ses-00/run-28236 
     /tmp/brainprep-fmriprep/derivatives/fmriprep/subjects/sub-01/ses-00/workspace/fr
     eesurfer/sub-01_ses-00
@@ -177,27 +177,27 @@ to actually run each step and generate results on disk.
     --omp-nthreads 1 --n-cpus 4 --stop-on-first-crash --fs-license-file 
     /freesurfer/home/license.txt --fs-subjects-dir 
     /tmp/brainprep-fmriprep/derivatives/fmriprep/subjects/sub-01/ses-00/workspace/fr
-    eesurfer --fs-no-resume --work-dir /tmp/tmp7mssh68m/work --level full --force 
+    eesurfer --fs-no-resume --work-dir /tmp/tmpyoutfv4k/work --level full --force 
     bbr syn-sdc --no-msm --cifti-output 91k --output-spaces T1w 
     MNI152NLin2009cAsym:res-2 fsnative fsLR:den-32k --ignore slicetiming 
     --participant-label 01 -vv
-    [command] - cp -r /tmp/tmp7mssh68m/work 
+    [command] - cp -r /tmp/tmpyoutfv4k/work 
     /tmp/brainprep-fmriprep/derivatives/fmriprep/subjects/sub-01/ses-00/workspace
-    [command] - rm -r /tmp/tmp7mssh68m
+    [command] - rm -r /tmp/tmpyoutfv4k
     [info] - checking output: 
     /tmp/brainprep-fmriprep/derivatives/fmriprep/subjects/sub-01/ses-00/func/sub-01_
     ses-00_task-ArchiStandard_dir-pa_space-T1w_desc-brain_mask.nii.gz
     [info] - checking output: 
     /tmp/brainprep-fmriprep/derivatives/fmriprep/subjects/sub-01/ses-00/func/sub-01_
-    ses-00_task-ArchiStandard_dir-pa_space-MNI152NLin2009cAsym_desc-brain_mask.nii.g
-    z
+    ses-00_task-ArchiStandard_dir-pa_space-MNI152NLin2009cAsym_res-2_desc-brain_mask
+    .nii.gz
     [info] - checking output: 
     /tmp/brainprep-fmriprep/derivatives/fmriprep/subjects/sub-01/ses-00/func/sub-01_
     ses-00_task-ArchiStandard_dir-pa_space-T1w_desc-preproc_bold.nii.gz
     [info] - checking output: 
     /tmp/brainprep-fmriprep/derivatives/fmriprep/subjects/sub-01/ses-00/func/sub-01_
-    ses-00_task-ArchiStandard_dir-pa_space-MNI152NLin2009cAsym_desc-preproc_bold.nii
-    .gz
+    ses-00_task-ArchiStandard_dir-pa_space-MNI152NLin2009cAsym_res-2_desc-preproc_bo
+    ld.nii.gz
     [info] - checking output: 
     /tmp/brainprep-fmriprep/derivatives/fmriprep/subjects/sub-01/ses-00/func/sub-01_
     ses-00_task-ArchiStandard_dir-pa_hemi-L_space-fsnative_bold.func.gii
@@ -212,31 +212,32 @@ to actually run each step and generate results on disk.
     ses-00_task-ArchiStandard_dir-pa_desc-confounds_timeseries.tsv
     [info] - checking output: 
     /tmp/brainprep-fmriprep/derivatives/fmriprep/subjects/sub-01.html
-    __________________________________________________________________0.10s, 0.00min
+    __________________________________________________________________0.08s, 0.00min
     [warn] - BIDS file name does not contain run key: 
     sub-01_ses-00_task-ArchiStandard_dir-pa_bold.nii.gz
     [warn] - BIDS file name does not contain run key: 
-    sub-01_ses-00_task-ArchiStandard_dir-pa_space-MNI152NLin2009cAsym_desc-preproc_b
-    old.nii.gz
+    sub-01_ses-00_task-ArchiStandard_dir-pa_space-MNI152NLin2009cAsym_res-2_desc-pre
+    proc_bold.nii.gz
     [command] - brainprep interface fmri-connectivity -fmri-rest-image-file 
     /tmp/brainprep-fmriprep/derivatives/fmriprep/subjects/sub-01/ses-00/func/sub-01_
-    ses-00_task-ArchiStandard_dir-pa_space-MNI152NLin2009cAsym_desc-preproc_bold.nii
-    .gz -mask-file 
+    ses-00_task-ArchiStandard_dir-pa_space-MNI152NLin2009cAsym_res-2_desc-preproc_bo
+    ld.nii.gz -mask-file 
     /tmp/brainprep-fmriprep/derivatives/fmriprep/subjects/sub-01/ses-00/func/sub-01_
-    ses-00_task-ArchiStandard_dir-pa_space-MNI152NLin2009cAsym_desc-brain_mask.nii.g
-    z -counfounds-file 
+    ses-00_task-ArchiStandard_dir-pa_space-MNI152NLin2009cAsym_res-2_desc-brain_mask
+    .nii.gz -counfounds-file 
     /tmp/brainprep-fmriprep/derivatives/fmriprep/subjects/sub-01/ses-00/func/sub-01_
     ses-00_task-ArchiStandard_dir-pa_desc-confounds_timeseries.tsv -workspace-dir 
     /tmp/brainprep-fmriprep/derivatives/fmriprep/subjects/sub-01/ses-00/workspace 
     -output-dir 
     /tmp/brainprep-fmriprep/derivatives/fmriprep/subjects/sub-01/ses-00/figures 
     -entities 
-    sub-01_ses-00_task-ArchiStandard_dir-pa_space-MNI152NLin2009cAsym_modality-bold_
-    mod-bold_run-39767 -low-pass 0.1 -high-pass 0.01 -scrub 5 -fd-threshold 0.2 
-    -std-dvars-threshold 3 -detrend True -standardize zscore_sample -remove-volumes 
-    True -fwhm 0.0 -dryrun False -verbose True -dryrun True -no-color False 
-    -skip-run-check False -cat12-file /opt/cat12/standalone/cat_standalone.sh 
-    -spm12-dir /opt/cat12 -matlab-dir /opt/MCR-2017b/v93 -tpm-file 
+    sub-01_ses-00_task-ArchiStandard_dir-pa_space-MNI152NLin2009cAsym_res-2_modality
+    -bold_mod-bold_run-16425 -low-pass 0.1 -high-pass 0.01 -scrub 5 -fd-threshold 
+    0.2 -std-dvars-threshold 3 -detrend True -standardize zscore_sample 
+    -remove-volumes True -fwhm 0.0 -dryrun False -verbose True -dryrun True 
+    -no-color False -skip-run-check False -cat12-file 
+    /opt/cat12/standalone/cat_standalone.sh -spm12-dir /opt/cat12 -matlab-dir 
+    /opt/MCR-2017b/v93 -tpm-file 
     /opt/cat12/spm12_mcr/home/gaser/gaser/spm/spm12/tpm/TPM.nii -darteltpm-file 
     /opt/cat12/spm12_mcr/home/gaser/gaser/spm/spm12/toolbox/cat12/templates_MNI152NL
     in2009cAsym/Template_1_Dartel.nii -mni-2iso-file 
@@ -245,10 +246,10 @@ to actually run each step and generate results on disk.
     [call] brainprep.interfaces.fmriprep.fmri_connectivity(
         fmri_rest_image_file=PosixPath('/tmp/brainprep-fmriprep/derivatives/fmriprep
     /subjects/sub-01/ses-00/func/sub-01_ses-00_task-ArchiStandard_dir-pa_space-MNI15
-    2NLin2009cAsym_desc-preproc_bold.nii.gz'),
+    2NLin2009cAsym_res-2_desc-preproc_bold.nii.gz'),
         mask_file=PosixPath('/tmp/brainprep-fmriprep/derivatives/fmriprep/subjects/s
     ub-01/ses-00/func/sub-01_ses-00_task-ArchiStandard_dir-pa_space-MNI152NLin2009cA
-    sym_desc-brain_mask.nii.gz'),
+    sym_res-2_desc-brain_mask.nii.gz'),
         counfounds_file=PosixPath('/tmp/brainprep-fmriprep/derivatives/fmriprep/subj
     ects/sub-01/ses-00/func/sub-01_ses-00_task-ArchiStandard_dir-pa_desc-confounds_t
     imeseries.tsv'),
@@ -257,8 +258,8 @@ to actually run each step and generate results on disk.
         output_dir=PosixPath('/tmp/brainprep-fmriprep/derivatives/fmriprep/subjects/
     sub-01/ses-00/figures'),
         entities={'sub': '01', 'ses': '00', 'task': 'ArchiStandard', 'dir': 'pa', 
-    'space': 'MNI152NLin2009cAsym', 'modality': 'bold', 'mod': 'bold', 'run': 
-    '39767'},
+    'space': 'MNI152NLin2009cAsym', 'res': '2', 'modality': 'bold', 'mod': 'bold', 
+    'run': '16425'},
         low_pass=0.1,
         high_pass=0.01,
         scrub=5,
@@ -272,17 +273,17 @@ to actually run each step and generate results on disk.
     )
     [info] - checking output: 
     /tmp/brainprep-fmriprep/derivatives/fmriprep/subjects/sub-01/ses-00/figures/sub-
-    01_ses-00_task-rest_run-39767_space-MNI152NLin2009cAsym_atlas-schaefer200_desc-c
-    orrelation_connectivity.tsv
+    01_ses-00_task-rest_run-16425_space-MNI152NLin2009cAsym_res-2_atlas-schaefer200_
+    desc-correlation_connectivity.tsv
     __________________________________________________________________0.00s, 0.00min
     [command] - brainprep interface plot-network -network-file 
     /tmp/brainprep-fmriprep/derivatives/fmriprep/subjects/sub-01/ses-00/figures/sub-
-    01_ses-00_task-rest_run-39767_space-MNI152NLin2009cAsym_atlas-schaefer200_desc-c
-    orrelation_connectivity.tsv -output-dir 
+    01_ses-00_task-rest_run-16425_space-MNI152NLin2009cAsym_res-2_atlas-schaefer200_
+    desc-correlation_connectivity.tsv -output-dir 
     /tmp/brainprep-fmriprep/derivatives/fmriprep/subjects/sub-01/ses-00 -entities 
-    sub-01_ses-00_task-ArchiStandard_dir-pa_space-MNI152NLin2009cAsym_modality-bold_
-    mod-bold_run-39767 -dryrun False -verbose True -dryrun True -no-color False 
-    -skip-run-check False -cat12-file /opt/cat12/standalone/cat_standalone.sh 
+    sub-01_ses-00_task-ArchiStandard_dir-pa_space-MNI152NLin2009cAsym_res-2_modality
+    -bold_mod-bold_run-16425 -dryrun False -verbose True -dryrun True -no-color 
+    False -skip-run-check False -cat12-file /opt/cat12/standalone/cat_standalone.sh 
     -spm12-dir /opt/cat12 -matlab-dir /opt/MCR-2017b/v93 -tpm-file 
     /opt/cat12/spm12_mcr/home/gaser/gaser/spm/spm12/tpm/TPM.nii -darteltpm-file 
     /opt/cat12/spm12_mcr/home/gaser/gaser/spm/spm12/toolbox/cat12/templates_MNI152NL
@@ -291,22 +292,22 @@ to actually run each step and generate results on disk.
     ________________________________________________________________________________
     [call] brainprep.interfaces.plotting.plot_network(
         network_file=PosixPath('/tmp/brainprep-fmriprep/derivatives/fmriprep/subject
-    s/sub-01/ses-00/figures/sub-01_ses-00_task-rest_run-39767_space-MNI152NLin2009cA
-    sym_atlas-schaefer200_desc-correlation_connectivity.tsv'),
+    s/sub-01/ses-00/figures/sub-01_ses-00_task-rest_run-16425_space-MNI152NLin2009cA
+    sym_res-2_atlas-schaefer200_desc-correlation_connectivity.tsv'),
         output_dir=PosixPath('/tmp/brainprep-fmriprep/derivatives/fmriprep/subjects/
     sub-01/ses-00/figures'),
         entities={'sub': '01', 'ses': '00', 'task': 'ArchiStandard', 'dir': 'pa', 
-    'space': 'MNI152NLin2009cAsym', 'modality': 'bold', 'mod': 'bold', 'run': 
-    '39767'},
+    'space': 'MNI152NLin2009cAsym', 'res': '2', 'modality': 'bold', 'mod': 'bold', 
+    'run': '16425'},
         dryrun=True,
     )
     [info] - checking output: 
     /tmp/brainprep-fmriprep/derivatives/fmriprep/subjects/sub-01/ses-00/figures/sub-
-    01_ses-00_task-rest_run-39767_space-MNI152NLin2009cAsym_atlas-schaefer200_desc-c
-    orrelation_connectivity.png
+    01_ses-00_task-rest_run-16425_space-MNI152NLin2009cAsym_res-2_atlas-schaefer200_
+    desc-correlation_connectivity.png
     __________________________________________________________________0.00s, 0.00min
     [title] - Subject Level fMRI PreProcessing done.
-    __________________________________________________________________0.13s, 0.00min
+    __________________________________________________________________0.10s, 0.00min
     Bunch(
       step1: Bunch(
         module: 'brainprep.workflow.fmriprep.brainprep_fmriprep'
@@ -320,15 +321,15 @@ to actually run each step and generate results on disk.
           kwargs: {'entities': {'sub': '01', 'ses': '00', 'modality': 'T1w', 'mod': 'T1w', 'run': '28236'}}
         )
         outputs: Bunch(
-          fmri_rest_image_files: [PosixPath('/tmp/brainprep-fmriprep/derivatives/fmriprep/subjects/sub-01/ses-00/func/sub-01_ses-00_task-ArchiStandard_dir-pa_space-T1w_desc-preproc_bold.nii.gz'), PosixPath('/tmp/brainprep-fmriprep/derivatives/fmriprep/subjects/sub-01/ses-00/func/sub-01_ses-00_task-ArchiStandard_dir-pa_space-MNI152NLin2009cAsym_desc-preproc_bold.nii.gz')]
+          fmri_rest_image_files: [PosixPath('/tmp/brainprep-fmriprep/derivatives/fmriprep/subjects/sub-01/ses-00/func/sub-01_ses-00_task-ArchiStandard_dir-pa_space-T1w_desc-preproc_bold.nii.gz'), PosixPath('/tmp/brainprep-fmriprep/derivatives/fmriprep/subjects/sub-01/ses-00/func/sub-01_ses-00_task-ArchiStandard_dir-pa_space-MNI152NLin2009cAsym_res-2_desc-preproc_bold.nii.gz')]
           fmri_rest_surf_files: [[(PosixPath('/tmp/brainprep-fmriprep/derivatives/fmriprep/subjects/sub-01/ses-00/func/sub-01_ses-00_task-ArchiStandard_dir-pa_hemi-L_space-fsnative_bold.func.gii'),), (PosixPath('/tmp/brainprep-fmriprep/derivatives/fmriprep/subjects/sub-01/ses-00/func/sub-01_ses-00_task-ArchiStandard_dir-pa_hemi-R_space-fsnative_bold.func.gii'),), (PosixPath('/tmp/brainprep-fmriprep/derivatives/fmriprep/subjects/sub-01/ses-00/func/sub-01_ses-00_task-ArchiStandard_dir-pa_space-fsLR_den-91k_bold.dtseries.nii'),)]]
           qc_file: PosixPath('/tmp/brainprep-fmriprep/derivatives/fmriprep/subjects/sub-01.html')
-          connectivity_files: [PosixPath('/tmp/brainprep-fmriprep/derivatives/fmriprep/subjects/sub-01/ses-00/figures/sub-01_ses-00_task-rest_run-39767_space-MNI152NLin2009cAsym_atlas-schaefer200_desc-correlation_connectivity.tsv')]
+          connectivity_files: [PosixPath('/tmp/brainprep-fmriprep/derivatives/fmriprep/subjects/sub-01/ses-00/figures/sub-01_ses-00_task-rest_run-16425_space-MNI152NLin2009cAsym_res-2_atlas-schaefer200_desc-correlation_connectivity.tsv')]
         )
         runtime: Bunch(
-          start: '2026-12-01 14:15:33.763357'
-          end: '2026-12-01 14:15:33.890346'
-          execution_time: 3.527472222222222e-05
+          start: '2026-12-01 14:16:15.769797'
+          end: '2026-12-01 14:16:15.870651'
+          execution_time: 2.8015e-05
           brainprep_version: '2.2.0.dev'
           platform: 'Linux-7.0.0-1020-azure-x86_64-with-glibc2.43'
           hostname: 'runnervm3lb7s'
@@ -361,12 +362,12 @@ to actually run each step and generate results on disk.
           entities: {'sub': '01', 'ses': '00', 'modality': 'T1w', 'mod': 'T1w', 'run': '28236'}
         )
         outputs: Bunch(
-          outputs: ([['cp', '-r', '/my/freesurfer/directory/sub-01/ses-00/run-28236', '/tmp/brainprep-fmriprep/derivatives/fmriprep/subjects/sub-01/ses-00/workspace/freesurfer/sub-01_ses-00'], ['fmriprep', '/tmp/brainprep-fmriprep/derivatives/fmriprep/subjects/sub-01/ses-00/workspace/rawdata', '/tmp/brainprep-fmriprep/derivatives/fmriprep/subjects', 'participant', '--notrack', '--random-seed', '42', '--skip-bids-validation', '--skull-strip-fixed-seed', '--omp-nthreads', '1', '--n-cpus', '4', '--stop-on-first-crash', '--fs-license-file', '/freesurfer/home/license.txt', '--fs-subjects-dir', '/tmp/brainprep-fmriprep/derivatives/fmriprep/subjects/sub-01/ses-00/workspace/freesurfer', '--fs-no-resume', '--work-dir', '/tmp/tmp7mssh68m/work', '--level', 'full', '--force', 'bbr', 'syn-sdc', '--no-msm', '--cifti-output', '91k', '--output-spaces', 'T1w', 'MNI152NLin2009cAsym:res-2', 'fsnative', 'fsLR:den-32k', '--ignore', 'slicetiming', '--participant-label', '01', '-vv'], ['cp', '-r', '/tmp/tmp7mssh68m/work', '/tmp/brainprep-fmriprep/derivatives/fmriprep/subjects/sub-01/ses-00/workspace'], ['rm', '-r', '/tmp/tmp7mssh68m']], ([[[PosixPath('/tmp/brainprep-fmriprep/derivatives/fmriprep/subjects/sub-01/ses-00/func/sub-01_ses-00_task-ArchiStandard_dir-pa_space-T1w_desc-brain_mask.nii.gz'), PosixPath('/tmp/brainprep-fmriprep/derivatives/fmriprep/subjects/sub-01/ses-00/func/sub-01_ses-00_task-ArchiStandard_dir-pa_space-MNI152NLin2009cAsym_desc-brain_mask.nii.gz')], [PosixPath('/tmp/brainprep-fmriprep/derivatives/fmriprep/subjects/sub-01/ses-00/func/sub-01_ses-00_task-ArchiStandard_dir-pa_space-T1w_desc-preproc_bold.nii.gz'), PosixPath('/tmp/brainprep-fmriprep/derivatives/fmriprep/subjects/sub-01/ses-00/func/sub-01_ses-00_task-ArchiStandard_dir-pa_space-MNI152NLin2009cAsym_desc-preproc_bold.nii.gz')], [(PosixPath('/tmp/brainprep-fmriprep/derivatives/fmriprep/subjects/sub-01/ses-00/func/sub-01_ses-00_task-ArchiStandard_dir-pa_hemi-L_space-fsnative_bold.func.gii'),), (PosixPath('/tmp/brainprep-fmriprep/derivatives/fmriprep/subjects/sub-01/ses-00/func/sub-01_ses-00_task-ArchiStandard_dir-pa_hemi-R_space-fsnative_bold.func.gii'),), (PosixPath('/tmp/brainprep-fmriprep/derivatives/fmriprep/subjects/sub-01/ses-00/func/sub-01_ses-00_task-ArchiStandard_dir-pa_space-fsLR_den-91k_bold.dtseries.nii'),)], PosixPath('/tmp/brainprep-fmriprep/derivatives/fmriprep/subjects/sub-01/ses-00/func/sub-01_ses-00_task-ArchiStandard_dir-pa_desc-confounds_timeseries.tsv')]], PosixPath('/tmp/brainprep-fmriprep/derivatives/fmriprep/subjects/sub-01.html')))
+          outputs: ([['cp', '-r', '/my/freesurfer/directory/sub-01/ses-00/run-28236', '/tmp/brainprep-fmriprep/derivatives/fmriprep/subjects/sub-01/ses-00/workspace/freesurfer/sub-01_ses-00'], ['fmriprep', '/tmp/brainprep-fmriprep/derivatives/fmriprep/subjects/sub-01/ses-00/workspace/rawdata', '/tmp/brainprep-fmriprep/derivatives/fmriprep/subjects', 'participant', '--notrack', '--random-seed', '42', '--skip-bids-validation', '--skull-strip-fixed-seed', '--omp-nthreads', '1', '--n-cpus', '4', '--stop-on-first-crash', '--fs-license-file', '/freesurfer/home/license.txt', '--fs-subjects-dir', '/tmp/brainprep-fmriprep/derivatives/fmriprep/subjects/sub-01/ses-00/workspace/freesurfer', '--fs-no-resume', '--work-dir', '/tmp/tmpyoutfv4k/work', '--level', 'full', '--force', 'bbr', 'syn-sdc', '--no-msm', '--cifti-output', '91k', '--output-spaces', 'T1w', 'MNI152NLin2009cAsym:res-2', 'fsnative', 'fsLR:den-32k', '--ignore', 'slicetiming', '--participant-label', '01', '-vv'], ['cp', '-r', '/tmp/tmpyoutfv4k/work', '/tmp/brainprep-fmriprep/derivatives/fmriprep/subjects/sub-01/ses-00/workspace'], ['rm', '-r', '/tmp/tmpyoutfv4k']], ([[[PosixPath('/tmp/brainprep-fmriprep/derivatives/fmriprep/subjects/sub-01/ses-00/func/sub-01_ses-00_task-ArchiStandard_dir-pa_space-T1w_desc-brain_mask.nii.gz'), PosixPath('/tmp/brainprep-fmriprep/derivatives/fmriprep/subjects/sub-01/ses-00/func/sub-01_ses-00_task-ArchiStandard_dir-pa_space-MNI152NLin2009cAsym_res-2_desc-brain_mask.nii.gz')], [PosixPath('/tmp/brainprep-fmriprep/derivatives/fmriprep/subjects/sub-01/ses-00/func/sub-01_ses-00_task-ArchiStandard_dir-pa_space-T1w_desc-preproc_bold.nii.gz'), PosixPath('/tmp/brainprep-fmriprep/derivatives/fmriprep/subjects/sub-01/ses-00/func/sub-01_ses-00_task-ArchiStandard_dir-pa_space-MNI152NLin2009cAsym_res-2_desc-preproc_bold.nii.gz')], [(PosixPath('/tmp/brainprep-fmriprep/derivatives/fmriprep/subjects/sub-01/ses-00/func/sub-01_ses-00_task-ArchiStandard_dir-pa_hemi-L_space-fsnative_bold.func.gii'),), (PosixPath('/tmp/brainprep-fmriprep/derivatives/fmriprep/subjects/sub-01/ses-00/func/sub-01_ses-00_task-ArchiStandard_dir-pa_hemi-R_space-fsnative_bold.func.gii'),), (PosixPath('/tmp/brainprep-fmriprep/derivatives/fmriprep/subjects/sub-01/ses-00/func/sub-01_ses-00_task-ArchiStandard_dir-pa_space-fsLR_den-91k_bold.dtseries.nii'),)], PosixPath('/tmp/brainprep-fmriprep/derivatives/fmriprep/subjects/sub-01/ses-00/func/sub-01_ses-00_task-ArchiStandard_dir-pa_desc-confounds_timeseries.tsv')]], PosixPath('/tmp/brainprep-fmriprep/derivatives/fmriprep/subjects/sub-01.html')))
         )
         runtime: Bunch(
-          start: '2026-12-01 14:15:33.769985'
-          end: '2026-12-01 14:15:33.864409'
-          execution_time: 2.6228888888888887e-05
+          start: '2026-12-01 14:16:15.775959'
+          end: '2026-12-01 14:16:15.850535'
+          execution_time: 2.0715555555555556e-05
           brainprep_version: '2.2.0.dev'
           platform: 'Linux-7.0.0-1020-azure-x86_64-with-glibc2.43'
           hostname: 'runnervm3lb7s'
@@ -390,12 +391,12 @@ to actually run each step and generate results on disk.
         description: "\n    ROI-based functional connectivity from volumetric fMRI data.\n\n    This function uses Nilearn to extract ROI time series and compute\n    functional connectivity based on the Schaefer 200 ROI atlas. It applies\n    the Yeo et al. (2011) preprocessing pipeline, including detrending,\n    filtering, confound regression, and standardization.\n\n    Connectivity is computed using Pearson correlation and saved as a TSV file\n    following BIDS derivatives conventions. The output filename includes BIDS\n    entities and specifies the atlas and metric used.\n\n    Preprocessing steps:\n\n    1. Detrending\n    2. Low-pass and high-pass filtering\n    3. Confound regression\n    4. Standardization\n\n    Filtering:\n\n    - Low-pass removes high-frequency noise (> 0.1 Hz by default).\n    - High-pass removes scanner drift and low-frequency fluctuations\n      (< 0.01 Hz by default).\n\n    Confounds:\n\n    - 1 global signal\n    - 12 motion parameters + derivatives\n    - 8 discrete cosine basis regressors\n    - 2 tissue-based confounds (white matter and CSF)\n\n    Total: 23 base confound regressors\n\n    Scrubbing:\n\n    - Volumes with excessive motion (FD > 0.2 mm or standardized DVARS > 3)\n      are removed.\n    - Segments shorter than `scrub` frames are discarded.\n    - One-hot regressors are added for scrubbed volumes.\n\n    Parameters\n    ----------\n    fmri_rest_image_file : File\n       Pre-processed resting-state fMRI volumes.\n    mask_file : File\n        Brain mask used to restrict signal cleaning.\n    counfounds_file : File\n        Confounds file from fMRIPrep.\n    workspace_dir: Directory\n        Working directory with the workspace of the current processing.\n    output_dir : Directory\n        Output directory for generated files.\n    entities : dict\n        A dictionary of parsed BIDS entities including modality.\n    low_pass : float\n        Low-pass filter cutoff frequency in Hz. Set to None to disable.\n        Default 0.1.\n    high_pass : float\n        High-pass filter cutoff frequency in Hz. Set to None to disable.\n        Default 0.01\n    scrub : int\n        After accounting for time frames with excessive motion, further remove\n        segments shorter than the given number. The default value is 5. When\n        the value is 0, remove time frames based on excessive framewise\n        displacement and DVARS only. One-hot encoding vectors are added as\n        regressors for each scrubbed frame. Default 5\n    fd_threshold : float\n        Framewise displacement threshold for scrub. This value is typically\n        between 0 and 1 mm. Default 0.2\n    std_dvars_threshold : int\n        Standardized DVARS threshold for scrub. DVARs is defined as root mean\n        squared intensity difference of volume N to volume N + 1. D refers\n        to temporal derivative of timecourses, VARS referring to root mean\n        squared variance over voxels. Default 3.\n    detrend : bool\n        Detrend data prior to confound removal. Default True\n    standardize : str | None\n        Strategy to standardize the signal: 'zscore_sample', 'psc', or None .\n        Default 'zscore_sample'.\n    remove_volumes : bool\n        This flag determines whether contaminated volumes should be removed\n        from the output data. Default True.\n    fwhm : float | list[float]\n        Smoothing strength, expressed as as Full-Width at Half Maximum\n        (fwhm), in millimeters. Can be a single number ``fwhm=8``, the width\n        is identical along x, y and z or ``fwhm=0``, no smoothing is performed.\n        Can be three consecutive numbers, ``fwhm=[1,1.5,2.5]``, giving the fwhm\n        along each axis. Default 0.\n    dryrun : bool\n        If True, skip actual computation and file writing. Default False.\n\n    Returns\n    -------\n    connectivity_file : File\n        Path to the TSV file containing the ROI-to-ROI connectivity matrix.\n\n    Notes\n    -----\n    - ROI atlas used: Schaefer 2018 (200 regions)\n    - Connectivity metric: Pearson correlation\n    "
         trace: 'brainprep.workflow.fmriprep.brainprep_fmriprep'
         inputs: Bunch(
-          fmri_rest_image_file: PosixPath('/tmp/brainprep-fmriprep/derivatives/fmriprep/subjects/sub-01/ses-00/func/sub-01_ses-00_task-ArchiStandard_dir-pa_space-MNI152NLin2009cAsym_desc-preproc_bold.nii.gz')
-          mask_file: PosixPath('/tmp/brainprep-fmriprep/derivatives/fmriprep/subjects/sub-01/ses-00/func/sub-01_ses-00_task-ArchiStandard_dir-pa_space-MNI152NLin2009cAsym_desc-brain_mask.nii.gz')
+          fmri_rest_image_file: PosixPath('/tmp/brainprep-fmriprep/derivatives/fmriprep/subjects/sub-01/ses-00/func/sub-01_ses-00_task-ArchiStandard_dir-pa_space-MNI152NLin2009cAsym_res-2_desc-preproc_bold.nii.gz')
+          mask_file: PosixPath('/tmp/brainprep-fmriprep/derivatives/fmriprep/subjects/sub-01/ses-00/func/sub-01_ses-00_task-ArchiStandard_dir-pa_space-MNI152NLin2009cAsym_res-2_desc-brain_mask.nii.gz')
           counfounds_file: PosixPath('/tmp/brainprep-fmriprep/derivatives/fmriprep/subjects/sub-01/ses-00/func/sub-01_ses-00_task-ArchiStandard_dir-pa_desc-confounds_timeseries.tsv')
           workspace_dir: PosixPath('/tmp/brainprep-fmriprep/derivatives/fmriprep/subjects/sub-01/ses-00/workspace')
           output_dir: PosixPath('/tmp/brainprep-fmriprep/derivatives/fmriprep/subjects/sub-01/ses-00/figures')
-          entities: {'sub': '01', 'ses': '00', 'task': 'ArchiStandard', 'dir': 'pa', 'space': 'MNI152NLin2009cAsym', 'modality': 'bold', 'mod': 'bold', 'run': '39767'}
+          entities: {'sub': '01', 'ses': '00', 'task': 'ArchiStandard', 'dir': 'pa', 'space': 'MNI152NLin2009cAsym', 'res': '2', 'modality': 'bold', 'mod': 'bold', 'run': '16425'}
           low_pass: 0.1
           high_pass: 0.01
           scrub: 5
@@ -408,12 +409,12 @@ to actually run each step and generate results on disk.
           dryrun: False
         )
         outputs: Bunch(
-          outputs: (PosixPath('/tmp/brainprep-fmriprep/derivatives/fmriprep/subjects/sub-01/ses-00/figures/sub-01_ses-00_task-rest_run-39767_space-MNI152NLin2009cAsym_atlas-schaefer200_desc-correlation_connectivity.tsv'),)
+          outputs: (PosixPath('/tmp/brainprep-fmriprep/derivatives/fmriprep/subjects/sub-01/ses-00/figures/sub-01_ses-00_task-rest_run-16425_space-MNI152NLin2009cAsym_res-2_atlas-schaefer200_desc-correlation_connectivity.tsv'),)
         )
         runtime: Bunch(
-          start: '2026-12-01 14:15:33.877767'
-          end: '2026-12-01 14:15:33.883025'
-          execution_time: 1.4605555555555554e-06
+          start: '2026-12-01 14:16:15.860713'
+          end: '2026-12-01 14:16:15.864038'
+          execution_time: 9.23611111111111e-07
           brainprep_version: '2.2.0.dev'
           platform: 'Linux-7.0.0-1020-azure-x86_64-with-glibc2.43'
           hostname: 'runnervm3lb7s'
@@ -437,18 +438,18 @@ to actually run each step and generate results on disk.
         description: '\n    Plot the given network using nilearn.\n\n    The generated image will have the same name as the input network file.\n\n    Parameters\n    ----------\n    network_file : File\n        Path to a TSV file containing a square connectivity matrix.\n        The first column and the first row are interpreted as labels and are\n        used to annotate the plotted matrix.\n    output_dir : Directory\n        Directory where the image will be saved.\n    entities : dict\n        A dictionary of parsed BIDS entities including modality.\n    dryrun : bool\n        If True, skip actual computation and file writing. Default False.\n\n    Returns\n    -------\n    network_image_file : File\n        Path to the saved network image.\n    '
         trace: 'brainprep.workflow.fmriprep.brainprep_fmriprep'
         inputs: Bunch(
-          network_file: PosixPath('/tmp/brainprep-fmriprep/derivatives/fmriprep/subjects/sub-01/ses-00/figures/sub-01_ses-00_task-rest_run-39767_space-MNI152NLin2009cAsym_atlas-schaefer200_desc-correlation_connectivity.tsv')
+          network_file: PosixPath('/tmp/brainprep-fmriprep/derivatives/fmriprep/subjects/sub-01/ses-00/figures/sub-01_ses-00_task-rest_run-16425_space-MNI152NLin2009cAsym_res-2_atlas-schaefer200_desc-correlation_connectivity.tsv')
           output_dir: PosixPath('/tmp/brainprep-fmriprep/derivatives/fmriprep/subjects/sub-01/ses-00/figures')
-          entities: {'sub': '01', 'ses': '00', 'task': 'ArchiStandard', 'dir': 'pa', 'space': 'MNI152NLin2009cAsym', 'modality': 'bold', 'mod': 'bold', 'run': '39767'}
+          entities: {'sub': '01', 'ses': '00', 'task': 'ArchiStandard', 'dir': 'pa', 'space': 'MNI152NLin2009cAsym', 'res': '2', 'modality': 'bold', 'mod': 'bold', 'run': '16425'}
           dryrun: False
         )
         outputs: Bunch(
-          outputs: (PosixPath('/tmp/brainprep-fmriprep/derivatives/fmriprep/subjects/sub-01/ses-00/figures/sub-01_ses-00_task-rest_run-39767_space-MNI152NLin2009cAsym_atlas-schaefer200_desc-correlation_connectivity.png'),)
+          outputs: (PosixPath('/tmp/brainprep-fmriprep/derivatives/fmriprep/subjects/sub-01/ses-00/figures/sub-01_ses-00_task-rest_run-16425_space-MNI152NLin2009cAsym_res-2_atlas-schaefer200_desc-correlation_connectivity.png'),)
         )
         runtime: Bunch(
-          start: '2026-12-01 14:15:33.886554'
-          end: '2026-12-01 14:15:33.889411'
-          execution_time: 7.936111111111111e-07
+          start: '2026-12-01 14:16:15.868101'
+          end: '2026-12-01 14:16:15.870021'
+          execution_time: 5.333333333333333e-07
           brainprep_version: '2.2.0.dev'
           platform: 'Linux-7.0.0-1020-azure-x86_64-with-glibc2.43'
           hostname: 'runnervm3lb7s'
@@ -545,9 +546,9 @@ Hub: `Neurospin Docker Hub <https://hub.docker.com/u/neurospin>`_.
 
 .. rst-class:: sphx-glr-timing
 
-   **Total running time of the script:** (0 minutes 0.615 seconds)
+   **Total running time of the script:** (0 minutes 0.551 seconds)
 
-**Estimated memory usage:**  115 MB
+**Estimated memory usage:**  116 MB
 
 
 .. _sphx_glr_download_auto_examples_workflows_plot_fmriprep.py:
