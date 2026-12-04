@@ -12,6 +12,7 @@ CAT12 functions.
 """
 
 import glob
+import os
 from pathlib import Path
 
 import pandas as pd
@@ -39,6 +40,7 @@ from ..utils import (
     parse_bids_keys,
 )
 from .utils import (
+    compressfiles,
     ungzfile,
 )
 
@@ -404,3 +406,68 @@ def cat12vbm_morphometry(
     morphometry_files.append(volume_file)
 
     return (morphometry_files, )
+
+
+@step(
+    hooks=[
+        CoerceparamsHook(),
+        LogRuntimeHook(
+            bunched=False,
+        ),
+        PythonWrapperHook(),
+        SignatureHook(),
+    ]
+)
+def clean_cat12_outputs(
+        t1_files: list[File],
+        output_dirs: list[Directory],
+        gm_files: list[File],
+        dryrun: bool = False,
+    ) -> list[File]:
+    """
+    Compress the nifti outputs produced by cat12 using gzip,
+    and remove the rawdata copy next to the matlabbatch file.
+
+    Parameters
+    ----------
+    t1_files: list[File]
+        Path to the rawdata T1 files.
+    output_dirs : list[Directory]
+        Working directories containing the outputs. They should be ordered as
+        t1_files.
+    gm_files: list[File]
+        Path to the modulated, normalized gray matter segmentations
+        outputed by cat12.
+    dryrun: bool
+        If True, skip file compression and deletion.
+
+    Returns
+    -------
+    gm_files: list[File]
+        Updated paths to the mwp1 files (with .gz if they have been
+        compressed).
+    """
+    # remove the rawdata copy next to the matlabbatch file
+    input_t1_copies = [
+        img for t1_file, output_dir in zip(t1_files, output_dirs, strict=True)
+        for img in glob.glob(
+            str(output_dir / f"*{t1_file.name.rstrip(".gz")}")
+        )
+    ]
+    print(f"Found inputs (to delete): {input_t1_copies}")
+    if not dryrun:
+        for input_file in input_t1_copies:
+            os.remove(input_file)
+    # compress the mri outputs
+    if not dryrun:
+        for t1_file, output_dir in zip(t1_files, output_dirs, strict=True):
+            basename = t1_file.name.removesuffix(".gz").removesuffix(".nii")
+            compressfiles(
+                output_dir / "mri",
+                extensions=(".nii"),
+                filename_regex=f"*{basename}"
+            )
+    gm_files = [
+        gm_file.parent / (gm_file.name + ".gz") for gm_file in gm_files
+    ]
+    return (gm_files, )
