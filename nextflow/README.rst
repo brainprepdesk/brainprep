@@ -26,6 +26,7 @@ following configuration variable:
 
     pixi config set --global detached-environments "/tmp/envs"
     pixi show
+    pixi config unset --global detached-environments
 
 Create a Pixi Environment
 ~~~~~~~~~~~~~~~~~~~~~~~~~

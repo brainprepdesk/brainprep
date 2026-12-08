@@ -375,8 +375,13 @@ def cat12vbm_morphometry(
     ]
     df = pd.DataFrame(
         columns=[
-            "participant_id", "session", "run",
-            "TIV", "CSF_Vol", "GM_Vol", "WM_Vol",
+            "participant_id",
+            "session",
+            "run",
+            "TIV",
+            "CSF_Vol",
+            "GM_Vol",
+            "WM_Vol",
         ]
     )
     for info, xml_file in zip(entities, xml_files, strict=True):
