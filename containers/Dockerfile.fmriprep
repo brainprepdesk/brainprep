@@ -8,7 +8,7 @@ FROM nipreps/fmriprep:${FMRIPREP_VERSION}
 
 # Environment
 ENV PATH=${HOME}/.pixi/bin:${PATH} \
-    DEFAULT_ARGS="subject-level-fmriprep"
+    DEFAULT_ARGS="subject-level-fmriprep group-level-fmriprep"
 
 # Pixi
 RUN curl -fsSL https://pixi.sh/install.sh | bash \

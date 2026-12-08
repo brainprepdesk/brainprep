@@ -18,4 +18,4 @@ RUN chmod +x /opt/entrypoint.sh
 ENTRYPOINT ["/opt/entrypoint.sh"]
 
 # Environment variables
-ENV DEFAULT_ARGS="subject-level-defacing"
+ENV DEFAULT_ARGS="subject-level-defacing group-level-defacing"

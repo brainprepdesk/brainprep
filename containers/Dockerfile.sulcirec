@@ -16,4 +16,4 @@ RUN chmod +x /opt/entrypoint.sh
 ENTRYPOINT ["/opt/entrypoint.sh"]
 
 # Environment variables
-ENV DEFAULT_ARGS="subject-level-sulcirec"
+ENV DEFAULT_ARGS="subject-level-sulcirec group-level-sulcirec"
