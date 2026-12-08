@@ -931,7 +931,7 @@ def aparcstats2table(
         hemi: str,
         measure: str,
         output_dir: Directory,
-    ) -> tuple[list[str], tuple[File]]:
+    ) -> tuple[list[list[str]], tuple[File]]:
     """
     Summarizes the stats data '?h.aparc.stats' for both templates (Desikan &
     Destrieux) using FreeSurfer's `aparcstats2table`.
@@ -947,12 +947,12 @@ def aparcstats2table(
     measure : str
         The cortical measure.
     output_dir : Directory
-        FreeSurfer working directory containing all the subjects.
+        Output directory where the summary tables are saved.
 
     Returns
     -------
-    command : list[str]
-        Summary command-line.
+    commands : list[list[str]]
+        Summary command-lines.
     outputs : tuple[File]
         - desikan_stat_file : File - Desikan template cortical features
           summary.
@@ -1010,7 +1010,7 @@ def asegstats2table(
     session : str
         The current session.
     output_dir : Directory
-        FreeSurfer working directory containing all the subjects.
+        Output directory where the summary tables are saved.
 
     Returns
     -------
@@ -1037,9 +1037,7 @@ def asegstats2table(
 @step(
     hooks=[
         CoerceparamsHook(),
-        OutputdirHook(
-            morphometry=True
-        ),
+        OutputdirHook(),
         LogRuntimeHook(
             bunched=False,
             parent=True
@@ -1048,12 +1046,96 @@ def asegstats2table(
         SignatureHook(),
     ]
 )
-def reconall_summary(
-        workspace_dir: Directory,
+def reconall_session_summary(
+        subjects: list[str],
+        session: str,
+        measures: list[str],
+        subjects_dir: Directory,
         output_dir: Directory,
     ) -> tuple[list[list[str]], tuple[File]]:
     """
-    Summarizes the generated FreeSurfer features for all subjects.
+    Summarizes the generated FreeSurfer features for all subjects of one
+    session.
+
+    Parameters
+    ----------
+    subjects : list[str]
+        List with subject identifiers.
+    session : str
+        The current session.
+    measures : list[str]
+        The cortical measures to consider.
+    subjects_dir : Directory
+        FreeSurfer subjects directory.
+    output_dir : Directory
+        Output directory where the summary tables are saved.
+
+    Returns
+    -------
+    commands : list[list[str]]
+        Summary command-lines.
+    outputs : tuple[File]
+        A tuple containing FreeSurfer summary stats. The data are returned in
+        the following order (the results for each timepoint are stacked):
+        - desikan_stat_lh_<meas>_file
+        - destrieux_stat_lh_<meas>_file
+        - desikan_stat_rh_<meas>_file
+        - destrieux_stat_rh_<meas>_file
+        - volume_stat_file
+    """
+    commands, summary_files = [], []
+    os.environ["SUBJECTS_DIR"] = str(subjects_dir)
+
+    for hemi in ["lh", "rh"]:
+        for meas in measures:
+            cmds, stat_files = aparcstats2table(
+                subjects,
+                session,
+                hemi,
+                meas,
+                output_dir,
+            )
+            commands.extend(
+                cmds
+            )
+            summary_files.extend(
+                stat_files
+            )
+
+    cmd, volume_stat_file = asegstats2table(
+        subjects,
+        session,
+        output_dir,
+    )
+    commands.append(
+        cmd
+    )
+    summary_files.append(
+        volume_stat_file
+    )
+
+    return commands, summary_files
+
+
+@step(
+    hooks=[
+        CoerceparamsHook(),
+        OutputdirHook(
+            morphometry=True
+        ),
+        LogRuntimeHook(
+            bunched=False,
+            parent=True
+        ),
+        SignatureHook(),
+    ]
+)
+def reconall_summary(
+        workspace_dir: Directory,
+        output_dir: Directory,
+    ) -> tuple[File]:
+    """
+    Summarizes the generated FreeSurfer features for all subjects/sessions.
 
     Generate text/ascii tables of FreeSurfer parcellation stats data
     '?h.aparc.stats' for both templates (Desikan & Destrieux) and
@@ -1078,9 +1160,7 @@ def reconall_summary(
 
     Returns
     -------
-    commands : list[list[str]]
-        Summary command-lines.
-    outputs : tuple[File]
+    tuple[File]
         A tuple containing FreeSurfer summary stats. The data are returned in
         the following order (the results for each timepoint are stacked):
         - desikan_stat_lh_<meas>_file
@@ -1114,7 +1194,8 @@ def reconall_summary(
 
     fs_subjects = {}
     for sub, ses, run, source_dir in zip(
-            subjects, sessions, runs, source_dirs, strict=True):
+            subjects, sessions, runs, source_dirs, strict=True
+        ):
         target_dir = workspace_dir / ses / f"{sub}_{run}"
         target_dir.parent.mkdir(parents=True, exist_ok=True)
         if not target_dir.is_symlink():
@@ -1123,39 +1204,22 @@ def reconall_summary(
 
     commands, summary_files = [], []
     measures = [
-        "area", "volume", "thickness", "thicknessstd",
-        "meancurv", "gauscurv", "foldind", "curvind"
+        "area",
+        "volume",
+        "thickness",
+        "thicknessstd",
+        "meancurv",
+        "gauscurv",
+        "foldind",
+        "curvind",
     ]
     for ses in unique_sessions:
-        data_dir = workspace_dir / ses
-        os.environ["SUBJECTS_DIR"] = str(data_dir)
-
-        for hemi in ["lh", "rh"]:
-            for meas in measures:
-                cmds, stat_files = aparcstats2table(
-                    fs_subjects[ses],
-                    ses.replace("ses-", ""),
-                    hemi,
-                    meas,
-                    output_dir,
-                )
-                commands.extend(
-                    cmds
-                )
-                summary_files.extend(
-                    stat_files
-                )
-
-        cmd, volume_stat_file = asegstats2table(
+        summary_files = reconall_session_summary(
             fs_subjects[ses],
             ses.replace("ses-", ""),
-            output_dir,
-        )
-        commands.append(
-            cmd
-        )
-        summary_files.append(
-            volume_stat_file
+            measures,
+            workspace_dir / ses,
+            output_dir
         )
 
     output_files = output_dir.glob("*")
@@ -1169,7 +1233,7 @@ def reconall_summary(
         df = df.sort_values(by=first_col)
         df.to_csv(table_file, sep=sep, index=False)
 
-    return commands, summary_files
+    return summary_files
 
 
 @step(
