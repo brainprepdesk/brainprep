@@ -513,6 +513,9 @@ def collect_config(
         workflow_name = "quality_assurance"
     workflow_type = workflow_id.split("-")[0]
     is_longitudinal = (workflow_type == "longitudinal")
+    if "--longitudinal" in workflow_parameters:
+        workflow_name += "-longitudinal"
+        is_longitudinal = True
     print(f"- modality: {modality}")
     print(f"- name: {workflow_name}")
     print(f"- type: {workflow_type}")
@@ -574,7 +577,7 @@ def collect_config(
             )
             mod_df = grouped_df = (
                 mod_df.groupby(merge_on)[key_]
-                .agg(lambda x: ", ".join(x))
+                .agg(lambda x: ",".join(x))
                 .reset_index()
             )
         else:
@@ -610,23 +613,29 @@ def collect_config(
         SafeDict({
             "mod_names": ",".join(set(dfs.keys()) - {"mod"}),
             "outdir": working_dir,
-            "fsdir": working_dir / "derivatives" / "sbm"
+            "fsdir": working_dir / "derivatives" / "sbm" / "subjects"
         })
     )
     print(f"- edited parameters: {workflow_parameters}")
 
     confs = workflow_resource[workflow_name]
-    selected_conf = confs.get(workflow_type, confs["default"])
+    selected_conf = confs.get(workflow_type, confs.get("default"))
+    if selected_conf is None:
+        raise ValueError(
+            f"Can't select configurations: [{workflow_name}.{workflow_type}], "
+            f"[{workflow_name}.default]"
+        )
 
     hopla_dir = config_dir / "hopla"
     home_dir = config_dir / "home"
-    for dir_ in (hopla_dir, home_dir):
+    tmp_dir = config_dir / "tmp"
+    for dir_ in (hopla_dir, home_dir, tmp_dir):
         dir_.mkdir(parents=True, exist_ok=True)
 
     if infra == "slurm":
         image_parameters = (
             f"--cleanenv --home {home_dir} --bind {bind_dir} "
-            f"--bind {working_dir} "
+            f"--bind {working_dir} --bind {tmp_dir}:/tmp "
         )
     else:
         image_parameters = ""
@@ -654,7 +663,11 @@ def collect_config(
         name=workflow_name,
         operator="brainprepdesk support team",
         date=str(datetime.now().date()),
-        commands=f'"brainprep {workflow_id} {workflow_parameters}"',
+        commands=(
+            f'["brainprep {workflow_id} {workflow_parameters}"]'
+            if df is None
+            else f'"brainprep {workflow_id} {workflow_parameters}"'
+        ),
         parameters=image_parameters,
         cluster=infra,
         partition=partition,
@@ -745,7 +758,7 @@ def scan_configs(
     dataset_name = Path(root).parent.name
     working_dir = (
         working_dir /
-        f"{dataset_name}-{date.today().strftime('%m%d')}"
+        f"{dataset_name}-{date.today().strftime('%Y%m%d')}"
     )
     working_dir.mkdir(parents=True, exist_ok=True)
 

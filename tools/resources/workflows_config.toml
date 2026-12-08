@@ -11,14 +11,16 @@ T1w = [
     "subject-level-sbm --t1_file {T1w} --output-dir {outdir}",
     "longitudinal-sbm --t1_files {T1ws} --model 1 --output-dir {outdir}",
     "group-level-sbm --output-dir {outdir}",
+    "group-level-sbm --longitudinal --output-dir {outdir}",
     "subject-level-vbm --t1_file {T1w} --output-dir {outdir}",
     "longitudinal-vbm --t1_files {T1ws} --model 1 --output-dir {outdir}",
     "group-level-vbm --output-dir {outdir}",
+    "group-level-vbm --longitudinal --output-dir {outdir}",
     "subject-level-sulcirec --t1-file {T1w} --output-dir {outdir}",
     "group-level-sulcirec --output-dir {outdir}",
 ]
 T2w = [
-     "subject-level-defacing --anatomical_file {T2w} --output-dir {outdir}",
+    "subject-level-defacing --anatomical_file {T2w} --output-dir {outdir}",
     "group-level-defacing --modality T2w --output-dir {outdir}",
     "subject-level-quasiraw --anatomical_file {T2w} --output-dir {outdir}",
     "group-level-quasiraw --modality T2w --output-dir {outdir}",
@@ -42,21 +44,23 @@ n_cpus = 1
 memory = 16
 freesurfer = true
 
-[sbm.nextflow]
-memory = 64
-
 [sbm.group]
+n_cpus = 1
+memory = 5
+freesurfer = true
+
+[sbm-longitudinal.group]
 n_cpus = 1
 memory = 5
 freesurfer = true
 
 [defacing.default]
 n_cpus = 1
-memory = 5
+memory = 10
 
 [sulcirec.default]
 n_cpus = 1
-memory = 1
+memory = 5
 
 [fmriprep.default]
 n_cpus = 1
@@ -77,8 +81,12 @@ memory = 5
 
 [quasiraw.default]
 n_cpus = 1
-memory = 5
+memory = 10
 freesurfer = true
+
+[quasiraw.group]
+n_cpus = 1
+memory = 5
 
 [vbm.default]
 n_cpus = 1
@@ -86,6 +94,10 @@ memory = 5
 backend = "oneshot"
 
 [vbm.group]
+n_cpus = 1
+memory = 5
+
+[vbm-longitudinal.group]
 n_cpus = 1
 memory = 5
 
