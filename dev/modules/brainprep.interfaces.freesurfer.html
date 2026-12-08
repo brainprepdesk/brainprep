@@ -348,6 +348,7 @@
 <li class="toctree-l3"><a class="reference internal" href="generated/brainprep.interfaces.freesurfer.reconall_localgi.html">brainprep.interfaces.freesurfer.reconall_localgi</a></li>
 <li class="toctree-l3"><a class="reference internal" href="generated/brainprep.interfaces.freesurfer.reconall_longitudinal.html">brainprep.interfaces.freesurfer.reconall_longitudinal</a></li>
 <li class="toctree-l3"><a class="reference internal" href="generated/brainprep.interfaces.freesurfer.reconall_projection.html">brainprep.interfaces.freesurfer.reconall_projection</a></li>
+<li class="toctree-l3"><a class="reference internal" href="generated/brainprep.interfaces.freesurfer.reconall_session_summary.html">brainprep.interfaces.freesurfer.reconall_session_summary</a></li>
 <li class="toctree-l3"><a class="reference internal" href="generated/brainprep.interfaces.freesurfer.reconall_summary.html">brainprep.interfaces.freesurfer.reconall_summary</a></li>
 <li class="toctree-l3"><a class="reference internal" href="generated/brainprep.interfaces.freesurfer.reconall_surfreg.html">brainprep.interfaces.freesurfer.reconall_surfreg</a></li>
 <li class="toctree-l3"><a class="reference internal" href="generated/brainprep.interfaces.freesurfer.reconall_tissues.html">brainprep.interfaces.freesurfer.reconall_tissues</a></li>
@@ -457,6 +458,7 @@
 <li class="toctree-l3"><a class="reference internal" href="generated/brainprep.interfaces.reconall_localgi.html">brainprep.interfaces.reconall_localgi</a></li>
 <li class="toctree-l3"><a class="reference internal" href="generated/brainprep.interfaces.reconall_longitudinal.html">brainprep.interfaces.reconall_longitudinal</a></li>
 <li class="toctree-l3"><a class="reference internal" href="generated/brainprep.interfaces.reconall_projection.html">brainprep.interfaces.reconall_projection</a></li>
+<li class="toctree-l3"><a class="reference internal" href="generated/brainprep.interfaces.reconall_session_summary.html">brainprep.interfaces.reconall_session_summary</a></li>
 <li class="toctree-l3"><a class="reference internal" href="generated/brainprep.interfaces.reconall_summary.html">brainprep.interfaces.reconall_summary</a></li>
 <li class="toctree-l3"><a class="reference internal" href="generated/brainprep.interfaces.reconall_surfreg.html">brainprep.interfaces.reconall_surfreg</a></li>
 <li class="toctree-l3"><a class="reference internal" href="generated/brainprep.interfaces.reconall_tissues.html">brainprep.interfaces.reconall_tissues</a></li>
@@ -550,6 +552,7 @@
 <li class="toctree-l3"><a class="reference internal" href="generated/brainprep.utils.print_subtitle.html">brainprep.utils.print_subtitle</a></li>
 <li class="toctree-l3"><a class="reference internal" href="generated/brainprep.utils.print_title.html">brainprep.utils.print_title</a></li>
 <li class="toctree-l3"><a class="reference internal" href="generated/brainprep.utils.print_warn.html">brainprep.utils.print_warn</a></li>
+<li class="toctree-l3"><a class="reference internal" href="generated/brainprep.utils.process_cpu_count.html">brainprep.utils.process_cpu_count</a></li>
 <li class="toctree-l3"><a class="reference internal" href="generated/brainprep.utils.sbref_from_file.html">brainprep.utils.sbref_from_file</a></li>
 <li class="toctree-l3"><a class="reference internal" href="generated/brainprep.utils.sidecar_from_file.html">brainprep.utils.sidecar_from_file</a></li>
 </ul>
@@ -563,6 +566,7 @@
 <li class="toctree-l3"><a class="reference internal" href="generated/brainprep.utils.utils.find_stack_level.html">brainprep.utils.utils.find_stack_level</a></li>
 <li class="toctree-l3"><a class="reference internal" href="generated/brainprep.utils.utils.make_run_id.html">brainprep.utils.utils.make_run_id</a></li>
 <li class="toctree-l3"><a class="reference internal" href="generated/brainprep.utils.utils.parse_bids_keys.html">brainprep.utils.utils.parse_bids_keys</a></li>
+<li class="toctree-l3"><a class="reference internal" href="generated/brainprep.utils.utils.process_cpu_count.html">brainprep.utils.utils.process_cpu_count</a></li>
 <li class="toctree-l3"><a class="reference internal" href="generated/brainprep.utils.utils.sbref_from_file.html">brainprep.utils.utils.sbref_from_file</a></li>
 <li class="toctree-l3"><a class="reference internal" href="generated/brainprep.utils.utils.sidecar_from_file.html">brainprep.utils.utils.sidecar_from_file</a></li>
 </ul>
@@ -741,19 +745,22 @@
 <tr class="row-even"><td><p><a class="reference internal" href="generated/brainprep.interfaces.freesurfer.reconall_projection.html#brainprep.interfaces.freesurfer.reconall_projection" title="brainprep.interfaces.freesurfer.reconall_projection"><code class="xref py py-obj docutils literal notranslate"><span class="pre">reconall_projection</span></code></a>(left_reg_file, ...)</p></td>
 <td><p>Project the different cortical features to the 'fsaverage_sym' template space using FreeSurfer's <cite>mris_apply_reg</cite>.</p></td>
 </tr>
-<tr class="row-odd"><td><p><a class="reference internal" href="generated/brainprep.interfaces.freesurfer.reconall_summary.html#brainprep.interfaces.freesurfer.reconall_summary" title="brainprep.interfaces.freesurfer.reconall_summary"><code class="xref py py-obj docutils literal notranslate"><span class="pre">reconall_summary</span></code></a>(workspace_dir, output_dir)</p></td>
-<td><p>Summarizes the generated FreeSurfer features for all subjects.</p></td>
+<tr class="row-odd"><td><p><a class="reference internal" href="generated/brainprep.interfaces.freesurfer.reconall_session_summary.html#brainprep.interfaces.freesurfer.reconall_session_summary" title="brainprep.interfaces.freesurfer.reconall_session_summary"><code class="xref py py-obj docutils literal notranslate"><span class="pre">reconall_session_summary</span></code></a>(subjects, session, ...)</p></td>
+<td><p>Summarizes the generated FreeSurfer features for all subjects of one session.</p></td>
 </tr>
-<tr class="row-even"><td><p><a class="reference internal" href="generated/brainprep.interfaces.freesurfer.reconall_surfreg.html#brainprep.interfaces.freesurfer.reconall_surfreg" title="brainprep.interfaces.freesurfer.reconall_surfreg"><code class="xref py py-obj docutils literal notranslate"><span class="pre">reconall_surfreg</span></code></a>(output_dir, entities)</p></td>
+<tr class="row-even"><td><p><a class="reference internal" href="generated/brainprep.interfaces.freesurfer.reconall_summary.html#brainprep.interfaces.freesurfer.reconall_summary" title="brainprep.interfaces.freesurfer.reconall_summary"><code class="xref py py-obj docutils literal notranslate"><span class="pre">reconall_summary</span></code></a>(workspace_dir, output_dir)</p></td>
+<td><p>Summarizes the generated FreeSurfer features for all subjects/sessions.</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="generated/brainprep.interfaces.freesurfer.reconall_surfreg.html#brainprep.interfaces.freesurfer.reconall_surfreg" title="brainprep.interfaces.freesurfer.reconall_surfreg"><code class="xref py py-obj docutils literal notranslate"><span class="pre">reconall_surfreg</span></code></a>(output_dir, entities)</p></td>
 <td><p>Interhemispheric surface-based registration using the <cite>fsaverage_sym</cite> template, and FreeSurfer's <cite>xhemireg</cite> and <cite>surfreg</cite>.</p></td>
 </tr>
-<tr class="row-odd"><td><p><a class="reference internal" href="generated/brainprep.interfaces.freesurfer.reconall_tissues.html#brainprep.interfaces.freesurfer.reconall_tissues" title="brainprep.interfaces.freesurfer.reconall_tissues"><code class="xref py py-obj docutils literal notranslate"><span class="pre">reconall_tissues</span></code></a>(workspace_dir, output_dir, ...)</p></td>
+<tr class="row-even"><td><p><a class="reference internal" href="generated/brainprep.interfaces.freesurfer.reconall_tissues.html#brainprep.interfaces.freesurfer.reconall_tissues" title="brainprep.interfaces.freesurfer.reconall_tissues"><code class="xref py py-obj docutils literal notranslate"><span class="pre">reconall_tissues</span></code></a>(workspace_dir, output_dir, ...)</p></td>
 <td><p>Binary masks for white matter (WM), gray matter (GM), cerebrospinal fluid (CSF), and whole brain based on FreeSurfer ribbon and wmparc segmentations.</p></td>
 </tr>
-<tr class="row-even"><td><p><a class="reference internal" href="generated/brainprep.interfaces.freesurfer.surfreg.html#brainprep.interfaces.freesurfer.surfreg" title="brainprep.interfaces.freesurfer.surfreg"><code class="xref py py-obj docutils literal notranslate"><span class="pre">surfreg</span></code></a>(output_dir, entities)</p></td>
+<tr class="row-odd"><td><p><a class="reference internal" href="generated/brainprep.interfaces.freesurfer.surfreg.html#brainprep.interfaces.freesurfer.surfreg" title="brainprep.interfaces.freesurfer.surfreg"><code class="xref py py-obj docutils literal notranslate"><span class="pre">surfreg</span></code></a>(output_dir, entities)</p></td>
 <td><p>Surface-based registration to <cite>fsaverage_sym</cite> symmetric template.</p></td>
 </tr>
-<tr class="row-odd"><td><p><a class="reference internal" href="generated/brainprep.interfaces.freesurfer.xhemireg.html#brainprep.interfaces.freesurfer.xhemireg" title="brainprep.interfaces.freesurfer.xhemireg"><code class="xref py py-obj docutils literal notranslate"><span class="pre">xhemireg</span></code></a>(output_dir, entities)</p></td>
+<tr class="row-even"><td><p><a class="reference internal" href="generated/brainprep.interfaces.freesurfer.xhemireg.html#brainprep.interfaces.freesurfer.xhemireg" title="brainprep.interfaces.freesurfer.xhemireg"><code class="xref py py-obj docutils literal notranslate"><span class="pre">xhemireg</span></code></a>(output_dir, entities)</p></td>
 <td><p>Symmetric mapping of the right hemisphere to the left hemisphere space.</p></td>
 </tr>
 </tbody>

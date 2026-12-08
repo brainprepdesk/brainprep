@@ -348,6 +348,7 @@
 <li class="toctree-l3"><a class="reference internal" href="../../modules/generated/brainprep.interfaces.freesurfer.reconall_localgi.html">brainprep.interfaces.freesurfer.reconall_localgi</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../../modules/generated/brainprep.interfaces.freesurfer.reconall_longitudinal.html">brainprep.interfaces.freesurfer.reconall_longitudinal</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../../modules/generated/brainprep.interfaces.freesurfer.reconall_projection.html">brainprep.interfaces.freesurfer.reconall_projection</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../modules/generated/brainprep.interfaces.freesurfer.reconall_session_summary.html">brainprep.interfaces.freesurfer.reconall_session_summary</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../../modules/generated/brainprep.interfaces.freesurfer.reconall_summary.html">brainprep.interfaces.freesurfer.reconall_summary</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../../modules/generated/brainprep.interfaces.freesurfer.reconall_surfreg.html">brainprep.interfaces.freesurfer.reconall_surfreg</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../../modules/generated/brainprep.interfaces.freesurfer.reconall_tissues.html">brainprep.interfaces.freesurfer.reconall_tissues</a></li>
@@ -457,6 +458,7 @@
 <li class="toctree-l3"><a class="reference internal" href="../../modules/generated/brainprep.interfaces.reconall_localgi.html">brainprep.interfaces.reconall_localgi</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../../modules/generated/brainprep.interfaces.reconall_longitudinal.html">brainprep.interfaces.reconall_longitudinal</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../../modules/generated/brainprep.interfaces.reconall_projection.html">brainprep.interfaces.reconall_projection</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../modules/generated/brainprep.interfaces.reconall_session_summary.html">brainprep.interfaces.reconall_session_summary</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../../modules/generated/brainprep.interfaces.reconall_summary.html">brainprep.interfaces.reconall_summary</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../../modules/generated/brainprep.interfaces.reconall_surfreg.html">brainprep.interfaces.reconall_surfreg</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../../modules/generated/brainprep.interfaces.reconall_tissues.html">brainprep.interfaces.reconall_tissues</a></li>
@@ -550,6 +552,7 @@
 <li class="toctree-l3"><a class="reference internal" href="../../modules/generated/brainprep.utils.print_subtitle.html">brainprep.utils.print_subtitle</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../../modules/generated/brainprep.utils.print_title.html">brainprep.utils.print_title</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../../modules/generated/brainprep.utils.print_warn.html">brainprep.utils.print_warn</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../modules/generated/brainprep.utils.process_cpu_count.html">brainprep.utils.process_cpu_count</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../../modules/generated/brainprep.utils.sbref_from_file.html">brainprep.utils.sbref_from_file</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../../modules/generated/brainprep.utils.sidecar_from_file.html">brainprep.utils.sidecar_from_file</a></li>
 </ul>
@@ -563,6 +566,7 @@
 <li class="toctree-l3"><a class="reference internal" href="../../modules/generated/brainprep.utils.utils.find_stack_level.html">brainprep.utils.utils.find_stack_level</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../../modules/generated/brainprep.utils.utils.make_run_id.html">brainprep.utils.utils.make_run_id</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../../modules/generated/brainprep.utils.utils.parse_bids_keys.html">brainprep.utils.utils.parse_bids_keys</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../modules/generated/brainprep.utils.utils.process_cpu_count.html">brainprep.utils.utils.process_cpu_count</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../../modules/generated/brainprep.utils.utils.sbref_from_file.html">brainprep.utils.utils.sbref_from_file</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../../modules/generated/brainprep.utils.utils.sidecar_from_file.html">brainprep.utils.utils.sidecar_from_file</a></li>
 </ul>
@@ -1334,7 +1338,7 @@ ses-study1/workspace_15456/csf_run-15456.nii.gz'),
 -study1_run-15456_brainparc.png
 __________________________________________________________________0.00s, 0.00min
 [title] - Subject Level SBM done.
-__________________________________________________________________0.09s, 0.00min
+__________________________________________________________________0.08s, 0.00min
 [warn] - BIDS file name does not contain run key: sub-01_ses-study2_T1w.nii.gz
 [title] - Subject Level SBM...
 ________________________________________________________________________________
@@ -2378,7 +2382,7 @@ ses-study1/workspace_38141/csf_run-38141.nii.gz'),
 -study1_run-38141_brainparc.png
 __________________________________________________________________0.00s, 0.00min
 [title] - Subject Level SBM done.
-__________________________________________________________________0.07s, 0.00min
+__________________________________________________________________0.08s, 0.00min
 [warn] - BIDS file name does not contain run key: sub-02_ses-study2_T1w.nii.gz
 [title] - Subject Level SBM...
 ________________________________________________________________________________
@@ -2925,153 +2929,28 @@ ________________________________________________________________________________
     workspace_dir=PosixPath('/tmp/brainprep-sbm/derivatives/sbm/workspace'),
     output_dir=PosixPath('/tmp/brainprep-sbm/derivatives/sbm/morphometry'),
 )
-[command] - aparcstats2table --hemi lh --meas area --tablefile
-/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc_ses-study2_hemi-lh_meas-are
-a_stats.csv --delimiter comma --parcid-only --subjects sub-02_run-13661
-sub-01_run-27245
-[command] - aparcstats2table --parc aparc.a2009s --hemi lh --meas area
---tablefile
-/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc2009s_ses-study2_hemi-lh_mea
-s-area_stats.csv --delimiter comma --parcid-only --subjects sub-02_run-13661
-sub-01_run-27245
-[command] - aparcstats2table --hemi lh --meas volume --tablefile
-/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc_ses-study2_hemi-lh_meas-vol
-ume_stats.csv --delimiter comma --parcid-only --subjects sub-02_run-13661
-sub-01_run-27245
-[command] - aparcstats2table --parc aparc.a2009s --hemi lh --meas volume
---tablefile
-/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc2009s_ses-study2_hemi-lh_mea
-s-volume_stats.csv --delimiter comma --parcid-only --subjects sub-02_run-13661
-sub-01_run-27245
-[command] - aparcstats2table --hemi lh --meas thickness --tablefile
-/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc_ses-study2_hemi-lh_meas-thi
-ckness_stats.csv --delimiter comma --parcid-only --subjects sub-02_run-13661
-sub-01_run-27245
-[command] - aparcstats2table --parc aparc.a2009s --hemi lh --meas thickness
---tablefile
-/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc2009s_ses-study2_hemi-lh_mea
-s-thickness_stats.csv --delimiter comma --parcid-only --subjects
-sub-02_run-13661 sub-01_run-27245
-[command] - aparcstats2table --hemi lh --meas thicknessstd --tablefile
-/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc_ses-study2_hemi-lh_meas-thi
-cknessstd_stats.csv --delimiter comma --parcid-only --subjects sub-02_run-13661
-sub-01_run-27245
-[command] - aparcstats2table --parc aparc.a2009s --hemi lh --meas thicknessstd
---tablefile
-/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc2009s_ses-study2_hemi-lh_mea
-s-thicknessstd_stats.csv --delimiter comma --parcid-only --subjects
-sub-02_run-13661 sub-01_run-27245
-[command] - aparcstats2table --hemi lh --meas meancurv --tablefile
-/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc_ses-study2_hemi-lh_meas-mea
-ncurv_stats.csv --delimiter comma --parcid-only --subjects sub-02_run-13661
-sub-01_run-27245
-[command] - aparcstats2table --parc aparc.a2009s --hemi lh --meas meancurv
---tablefile
-/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc2009s_ses-study2_hemi-lh_mea
-s-meancurv_stats.csv --delimiter comma --parcid-only --subjects sub-02_run-13661
-sub-01_run-27245
-[command] - aparcstats2table --hemi lh --meas gauscurv --tablefile
-/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc_ses-study2_hemi-lh_meas-gau
-scurv_stats.csv --delimiter comma --parcid-only --subjects sub-02_run-13661
-sub-01_run-27245
-[command] - aparcstats2table --parc aparc.a2009s --hemi lh --meas gauscurv
---tablefile
-/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc2009s_ses-study2_hemi-lh_mea
-s-gauscurv_stats.csv --delimiter comma --parcid-only --subjects sub-02_run-13661
-sub-01_run-27245
-[command] - aparcstats2table --hemi lh --meas foldind --tablefile
-/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc_ses-study2_hemi-lh_meas-fol
-dind_stats.csv --delimiter comma --parcid-only --subjects sub-02_run-13661
-sub-01_run-27245
-[command] - aparcstats2table --parc aparc.a2009s --hemi lh --meas foldind
---tablefile
-/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc2009s_ses-study2_hemi-lh_mea
-s-foldind_stats.csv --delimiter comma --parcid-only --subjects sub-02_run-13661
-sub-01_run-27245
-[command] - aparcstats2table --hemi lh --meas curvind --tablefile
-/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc_ses-study2_hemi-lh_meas-cur
-vind_stats.csv --delimiter comma --parcid-only --subjects sub-02_run-13661
-sub-01_run-27245
-[command] - aparcstats2table --parc aparc.a2009s --hemi lh --meas curvind
---tablefile
-/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc2009s_ses-study2_hemi-lh_mea
-s-curvind_stats.csv --delimiter comma --parcid-only --subjects sub-02_run-13661
-sub-01_run-27245
-[command] - aparcstats2table --hemi rh --meas area --tablefile
-/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc_ses-study2_hemi-rh_meas-are
-a_stats.csv --delimiter comma --parcid-only --subjects sub-02_run-13661
-sub-01_run-27245
-[command] - aparcstats2table --parc aparc.a2009s --hemi rh --meas area
---tablefile
-/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc2009s_ses-study2_hemi-rh_mea
-s-area_stats.csv --delimiter comma --parcid-only --subjects sub-02_run-13661
-sub-01_run-27245
-[command] - aparcstats2table --hemi rh --meas volume --tablefile
-/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc_ses-study2_hemi-rh_meas-vol
-ume_stats.csv --delimiter comma --parcid-only --subjects sub-02_run-13661
-sub-01_run-27245
-[command] - aparcstats2table --parc aparc.a2009s --hemi rh --meas volume
---tablefile
-/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc2009s_ses-study2_hemi-rh_mea
-s-volume_stats.csv --delimiter comma --parcid-only --subjects sub-02_run-13661
-sub-01_run-27245
-[command] - aparcstats2table --hemi rh --meas thickness --tablefile
-/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc_ses-study2_hemi-rh_meas-thi
-ckness_stats.csv --delimiter comma --parcid-only --subjects sub-02_run-13661
-sub-01_run-27245
-[command] - aparcstats2table --parc aparc.a2009s --hemi rh --meas thickness
---tablefile
-/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc2009s_ses-study2_hemi-rh_mea
-s-thickness_stats.csv --delimiter comma --parcid-only --subjects
-sub-02_run-13661 sub-01_run-27245
-[command] - aparcstats2table --hemi rh --meas thicknessstd --tablefile
-/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc_ses-study2_hemi-rh_meas-thi
-cknessstd_stats.csv --delimiter comma --parcid-only --subjects sub-02_run-13661
-sub-01_run-27245
-[command] - aparcstats2table --parc aparc.a2009s --hemi rh --meas thicknessstd
---tablefile
-/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc2009s_ses-study2_hemi-rh_mea
-s-thicknessstd_stats.csv --delimiter comma --parcid-only --subjects
-sub-02_run-13661 sub-01_run-27245
-[command] - aparcstats2table --hemi rh --meas meancurv --tablefile
-/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc_ses-study2_hemi-rh_meas-mea
-ncurv_stats.csv --delimiter comma --parcid-only --subjects sub-02_run-13661
-sub-01_run-27245
-[command] - aparcstats2table --parc aparc.a2009s --hemi rh --meas meancurv
---tablefile
-/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc2009s_ses-study2_hemi-rh_mea
-s-meancurv_stats.csv --delimiter comma --parcid-only --subjects sub-02_run-13661
-sub-01_run-27245
-[command] - aparcstats2table --hemi rh --meas gauscurv --tablefile
-/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc_ses-study2_hemi-rh_meas-gau
-scurv_stats.csv --delimiter comma --parcid-only --subjects sub-02_run-13661
-sub-01_run-27245
-[command] - aparcstats2table --parc aparc.a2009s --hemi rh --meas gauscurv
---tablefile
-/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc2009s_ses-study2_hemi-rh_mea
-s-gauscurv_stats.csv --delimiter comma --parcid-only --subjects sub-02_run-13661
-sub-01_run-27245
-[command] - aparcstats2table --hemi rh --meas foldind --tablefile
-/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc_ses-study2_hemi-rh_meas-fol
-dind_stats.csv --delimiter comma --parcid-only --subjects sub-02_run-13661
-sub-01_run-27245
-[command] - aparcstats2table --parc aparc.a2009s --hemi rh --meas foldind
---tablefile
-/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc2009s_ses-study2_hemi-rh_mea
-s-foldind_stats.csv --delimiter comma --parcid-only --subjects sub-02_run-13661
-sub-01_run-27245
-[command] - aparcstats2table --hemi rh --meas curvind --tablefile
-/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc_ses-study2_hemi-rh_meas-cur
-vind_stats.csv --delimiter comma --parcid-only --subjects sub-02_run-13661
-sub-01_run-27245
-[command] - aparcstats2table --parc aparc.a2009s --hemi rh --meas curvind
---tablefile
-/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc2009s_ses-study2_hemi-rh_mea
-s-curvind_stats.csv --delimiter comma --parcid-only --subjects sub-02_run-13661
-sub-01_run-27245
-[command] - asegstats2table --meas volume --tablefile
-/tmp/brainprep-sbm/derivatives/sbm/morphometry/aseg_ses-study2_stats.csv
---delimiter comma --subjects sub-02_run-13661 sub-01_run-27245
+[command] - brainprep interface reconall-session-summary -subjects
+sub-02_run-38141,sub-01_run-15456 -session study1 -measures
+area,volume,thickness,thicknessstd,meancurv,gauscurv,foldind,curvind
+-subjects-dir /tmp/brainprep-sbm/derivatives/sbm/workspace/ses-study1
+-output-dir /tmp/brainprep-sbm/derivatives/sbm -verbose True -dryrun True
+-no-color False -skip-run-check False -cat12-file
+/opt/cat12/standalone/cat_standalone.sh -spm12-dir /opt/cat12 -matlab-dir
+/opt/MCR-2017b/v93 -tpm-file
+/opt/cat12/spm12_mcr/home/gaser/gaser/spm/spm12/tpm/TPM.nii -darteltpm-file
+/opt/cat12/spm12_mcr/home/gaser/gaser/spm/spm12/toolbox/cat12/templates_MNI152NL
+in2009cAsym/Template_1_Dartel.nii -mni-2iso-file
+/opt/fsl/data/standard/MNI152_T1_2mm.nii.gz -geolab-atlas-dir /opt/geolab/atlas
+________________________________________________________________________________
+[call] brainprep.interfaces.freesurfer.reconall_session_summary(
+    subjects=['sub-02_run-38141', 'sub-01_run-15456'],
+    session='study1',
+    measures=['area', 'volume', 'thickness', 'thicknessstd', 'meancurv',
+'gauscurv', 'foldind', 'curvind'],
+    subjects_dir=PosixPath('/tmp/brainprep-sbm/derivatives/sbm/workspace/ses-stu
+dy1'),
+    output_dir=PosixPath('/tmp/brainprep-sbm/derivatives/sbm/morphometry'),
+)
 [command] - aparcstats2table --hemi lh --meas area --tablefile
 /tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc_ses-study1_hemi-lh_meas-are
 a_stats.csv --delimiter comma --parcid-only --subjects sub-02_run-38141
@@ -3220,104 +3099,6 @@ sub-01_run-15456
 /tmp/brainprep-sbm/derivatives/sbm/morphometry/aseg_ses-study1_stats.csv
 --delimiter comma --subjects sub-02_run-38141 sub-01_run-15456
 [info] - checking output:
-/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc_ses-study2_hemi-lh_meas-are
-a_stats.csv
-[info] - checking output:
-/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc2009s_ses-study2_hemi-lh_mea
-s-area_stats.csv
-[info] - checking output:
-/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc_ses-study2_hemi-lh_meas-vol
-ume_stats.csv
-[info] - checking output:
-/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc2009s_ses-study2_hemi-lh_mea
-s-volume_stats.csv
-[info] - checking output:
-/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc_ses-study2_hemi-lh_meas-thi
-ckness_stats.csv
-[info] - checking output:
-/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc2009s_ses-study2_hemi-lh_mea
-s-thickness_stats.csv
-[info] - checking output:
-/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc_ses-study2_hemi-lh_meas-thi
-cknessstd_stats.csv
-[info] - checking output:
-/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc2009s_ses-study2_hemi-lh_mea
-s-thicknessstd_stats.csv
-[info] - checking output:
-/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc_ses-study2_hemi-lh_meas-mea
-ncurv_stats.csv
-[info] - checking output:
-/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc2009s_ses-study2_hemi-lh_mea
-s-meancurv_stats.csv
-[info] - checking output:
-/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc_ses-study2_hemi-lh_meas-gau
-scurv_stats.csv
-[info] - checking output:
-/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc2009s_ses-study2_hemi-lh_mea
-s-gauscurv_stats.csv
-[info] - checking output:
-/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc_ses-study2_hemi-lh_meas-fol
-dind_stats.csv
-[info] - checking output:
-/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc2009s_ses-study2_hemi-lh_mea
-s-foldind_stats.csv
-[info] - checking output:
-/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc_ses-study2_hemi-lh_meas-cur
-vind_stats.csv
-[info] - checking output:
-/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc2009s_ses-study2_hemi-lh_mea
-s-curvind_stats.csv
-[info] - checking output:
-/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc_ses-study2_hemi-rh_meas-are
-a_stats.csv
-[info] - checking output:
-/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc2009s_ses-study2_hemi-rh_mea
-s-area_stats.csv
-[info] - checking output:
-/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc_ses-study2_hemi-rh_meas-vol
-ume_stats.csv
-[info] - checking output:
-/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc2009s_ses-study2_hemi-rh_mea
-s-volume_stats.csv
-[info] - checking output:
-/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc_ses-study2_hemi-rh_meas-thi
-ckness_stats.csv
-[info] - checking output:
-/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc2009s_ses-study2_hemi-rh_mea
-s-thickness_stats.csv
-[info] - checking output:
-/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc_ses-study2_hemi-rh_meas-thi
-cknessstd_stats.csv
-[info] - checking output:
-/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc2009s_ses-study2_hemi-rh_mea
-s-thicknessstd_stats.csv
-[info] - checking output:
-/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc_ses-study2_hemi-rh_meas-mea
-ncurv_stats.csv
-[info] - checking output:
-/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc2009s_ses-study2_hemi-rh_mea
-s-meancurv_stats.csv
-[info] - checking output:
-/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc_ses-study2_hemi-rh_meas-gau
-scurv_stats.csv
-[info] - checking output:
-/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc2009s_ses-study2_hemi-rh_mea
-s-gauscurv_stats.csv
-[info] - checking output:
-/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc_ses-study2_hemi-rh_meas-fol
-dind_stats.csv
-[info] - checking output:
-/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc2009s_ses-study2_hemi-rh_mea
-s-foldind_stats.csv
-[info] - checking output:
-/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc_ses-study2_hemi-rh_meas-cur
-vind_stats.csv
-[info] - checking output:
-/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc2009s_ses-study2_hemi-rh_mea
-s-curvind_stats.csv
-[info] - checking output:
-/tmp/brainprep-sbm/derivatives/sbm/morphometry/aseg_ses-study2_stats.csv
-[info] - checking output:
 /tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc_ses-study1_hemi-lh_meas-are
 a_stats.csv
 [info] - checking output:
@@ -3415,7 +3196,276 @@ vind_stats.csv
 s-curvind_stats.csv
 [info] - checking output:
 /tmp/brainprep-sbm/derivatives/sbm/morphometry/aseg_ses-study1_stats.csv
-__________________________________________________________________0.04s, 0.00min
+__________________________________________________________________0.02s, 0.00min
+[command] - brainprep interface reconall-session-summary -subjects
+sub-02_run-13661,sub-01_run-27245 -session study2 -measures
+area,volume,thickness,thicknessstd,meancurv,gauscurv,foldind,curvind
+-subjects-dir /tmp/brainprep-sbm/derivatives/sbm/workspace/ses-study2
+-output-dir /tmp/brainprep-sbm/derivatives/sbm -verbose True -dryrun True
+-no-color False -skip-run-check False -cat12-file
+/opt/cat12/standalone/cat_standalone.sh -spm12-dir /opt/cat12 -matlab-dir
+/opt/MCR-2017b/v93 -tpm-file
+/opt/cat12/spm12_mcr/home/gaser/gaser/spm/spm12/tpm/TPM.nii -darteltpm-file
+/opt/cat12/spm12_mcr/home/gaser/gaser/spm/spm12/toolbox/cat12/templates_MNI152NL
+in2009cAsym/Template_1_Dartel.nii -mni-2iso-file
+/opt/fsl/data/standard/MNI152_T1_2mm.nii.gz -geolab-atlas-dir /opt/geolab/atlas
+________________________________________________________________________________
+[call] brainprep.interfaces.freesurfer.reconall_session_summary(
+    subjects=['sub-02_run-13661', 'sub-01_run-27245'],
+    session='study2',
+    measures=['area', 'volume', 'thickness', 'thicknessstd', 'meancurv',
+'gauscurv', 'foldind', 'curvind'],
+    subjects_dir=PosixPath('/tmp/brainprep-sbm/derivatives/sbm/workspace/ses-stu
+dy2'),
+    output_dir=PosixPath('/tmp/brainprep-sbm/derivatives/sbm/morphometry'),
+)
+[command] - aparcstats2table --hemi lh --meas area --tablefile
+/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc_ses-study2_hemi-lh_meas-are
+a_stats.csv --delimiter comma --parcid-only --subjects sub-02_run-13661
+sub-01_run-27245
+[command] - aparcstats2table --parc aparc.a2009s --hemi lh --meas area
+--tablefile
+/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc2009s_ses-study2_hemi-lh_mea
+s-area_stats.csv --delimiter comma --parcid-only --subjects sub-02_run-13661
+sub-01_run-27245
+[command] - aparcstats2table --hemi lh --meas volume --tablefile
+/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc_ses-study2_hemi-lh_meas-vol
+ume_stats.csv --delimiter comma --parcid-only --subjects sub-02_run-13661
+sub-01_run-27245
+[command] - aparcstats2table --parc aparc.a2009s --hemi lh --meas volume
+--tablefile
+/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc2009s_ses-study2_hemi-lh_mea
+s-volume_stats.csv --delimiter comma --parcid-only --subjects sub-02_run-13661
+sub-01_run-27245
+[command] - aparcstats2table --hemi lh --meas thickness --tablefile
+/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc_ses-study2_hemi-lh_meas-thi
+ckness_stats.csv --delimiter comma --parcid-only --subjects sub-02_run-13661
+sub-01_run-27245
+[command] - aparcstats2table --parc aparc.a2009s --hemi lh --meas thickness
+--tablefile
+/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc2009s_ses-study2_hemi-lh_mea
+s-thickness_stats.csv --delimiter comma --parcid-only --subjects
+sub-02_run-13661 sub-01_run-27245
+[command] - aparcstats2table --hemi lh --meas thicknessstd --tablefile
+/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc_ses-study2_hemi-lh_meas-thi
+cknessstd_stats.csv --delimiter comma --parcid-only --subjects sub-02_run-13661
+sub-01_run-27245
+[command] - aparcstats2table --parc aparc.a2009s --hemi lh --meas thicknessstd
+--tablefile
+/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc2009s_ses-study2_hemi-lh_mea
+s-thicknessstd_stats.csv --delimiter comma --parcid-only --subjects
+sub-02_run-13661 sub-01_run-27245
+[command] - aparcstats2table --hemi lh --meas meancurv --tablefile
+/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc_ses-study2_hemi-lh_meas-mea
+ncurv_stats.csv --delimiter comma --parcid-only --subjects sub-02_run-13661
+sub-01_run-27245
+[command] - aparcstats2table --parc aparc.a2009s --hemi lh --meas meancurv
+--tablefile
+/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc2009s_ses-study2_hemi-lh_mea
+s-meancurv_stats.csv --delimiter comma --parcid-only --subjects sub-02_run-13661
+sub-01_run-27245
+[command] - aparcstats2table --hemi lh --meas gauscurv --tablefile
+/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc_ses-study2_hemi-lh_meas-gau
+scurv_stats.csv --delimiter comma --parcid-only --subjects sub-02_run-13661
+sub-01_run-27245
+[command] - aparcstats2table --parc aparc.a2009s --hemi lh --meas gauscurv
+--tablefile
+/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc2009s_ses-study2_hemi-lh_mea
+s-gauscurv_stats.csv --delimiter comma --parcid-only --subjects sub-02_run-13661
+sub-01_run-27245
+[command] - aparcstats2table --hemi lh --meas foldind --tablefile
+/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc_ses-study2_hemi-lh_meas-fol
+dind_stats.csv --delimiter comma --parcid-only --subjects sub-02_run-13661
+sub-01_run-27245
+[command] - aparcstats2table --parc aparc.a2009s --hemi lh --meas foldind
+--tablefile
+/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc2009s_ses-study2_hemi-lh_mea
+s-foldind_stats.csv --delimiter comma --parcid-only --subjects sub-02_run-13661
+sub-01_run-27245
+[command] - aparcstats2table --hemi lh --meas curvind --tablefile
+/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc_ses-study2_hemi-lh_meas-cur
+vind_stats.csv --delimiter comma --parcid-only --subjects sub-02_run-13661
+sub-01_run-27245
+[command] - aparcstats2table --parc aparc.a2009s --hemi lh --meas curvind
+--tablefile
+/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc2009s_ses-study2_hemi-lh_mea
+s-curvind_stats.csv --delimiter comma --parcid-only --subjects sub-02_run-13661
+sub-01_run-27245
+[command] - aparcstats2table --hemi rh --meas area --tablefile
+/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc_ses-study2_hemi-rh_meas-are
+a_stats.csv --delimiter comma --parcid-only --subjects sub-02_run-13661
+sub-01_run-27245
+[command] - aparcstats2table --parc aparc.a2009s --hemi rh --meas area
+--tablefile
+/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc2009s_ses-study2_hemi-rh_mea
+s-area_stats.csv --delimiter comma --parcid-only --subjects sub-02_run-13661
+sub-01_run-27245
+[command] - aparcstats2table --hemi rh --meas volume --tablefile
+/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc_ses-study2_hemi-rh_meas-vol
+ume_stats.csv --delimiter comma --parcid-only --subjects sub-02_run-13661
+sub-01_run-27245
+[command] - aparcstats2table --parc aparc.a2009s --hemi rh --meas volume
+--tablefile
+/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc2009s_ses-study2_hemi-rh_mea
+s-volume_stats.csv --delimiter comma --parcid-only --subjects sub-02_run-13661
+sub-01_run-27245
+[command] - aparcstats2table --hemi rh --meas thickness --tablefile
+/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc_ses-study2_hemi-rh_meas-thi
+ckness_stats.csv --delimiter comma --parcid-only --subjects sub-02_run-13661
+sub-01_run-27245
+[command] - aparcstats2table --parc aparc.a2009s --hemi rh --meas thickness
+--tablefile
+/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc2009s_ses-study2_hemi-rh_mea
+s-thickness_stats.csv --delimiter comma --parcid-only --subjects
+sub-02_run-13661 sub-01_run-27245
+[command] - aparcstats2table --hemi rh --meas thicknessstd --tablefile
+/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc_ses-study2_hemi-rh_meas-thi
+cknessstd_stats.csv --delimiter comma --parcid-only --subjects sub-02_run-13661
+sub-01_run-27245
+[command] - aparcstats2table --parc aparc.a2009s --hemi rh --meas thicknessstd
+--tablefile
+/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc2009s_ses-study2_hemi-rh_mea
+s-thicknessstd_stats.csv --delimiter comma --parcid-only --subjects
+sub-02_run-13661 sub-01_run-27245
+[command] - aparcstats2table --hemi rh --meas meancurv --tablefile
+/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc_ses-study2_hemi-rh_meas-mea
+ncurv_stats.csv --delimiter comma --parcid-only --subjects sub-02_run-13661
+sub-01_run-27245
+[command] - aparcstats2table --parc aparc.a2009s --hemi rh --meas meancurv
+--tablefile
+/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc2009s_ses-study2_hemi-rh_mea
+s-meancurv_stats.csv --delimiter comma --parcid-only --subjects sub-02_run-13661
+sub-01_run-27245
+[command] - aparcstats2table --hemi rh --meas gauscurv --tablefile
+/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc_ses-study2_hemi-rh_meas-gau
+scurv_stats.csv --delimiter comma --parcid-only --subjects sub-02_run-13661
+sub-01_run-27245
+[command] - aparcstats2table --parc aparc.a2009s --hemi rh --meas gauscurv
+--tablefile
+/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc2009s_ses-study2_hemi-rh_mea
+s-gauscurv_stats.csv --delimiter comma --parcid-only --subjects sub-02_run-13661
+sub-01_run-27245
+[command] - aparcstats2table --hemi rh --meas foldind --tablefile
+/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc_ses-study2_hemi-rh_meas-fol
+dind_stats.csv --delimiter comma --parcid-only --subjects sub-02_run-13661
+sub-01_run-27245
+[command] - aparcstats2table --parc aparc.a2009s --hemi rh --meas foldind
+--tablefile
+/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc2009s_ses-study2_hemi-rh_mea
+s-foldind_stats.csv --delimiter comma --parcid-only --subjects sub-02_run-13661
+sub-01_run-27245
+[command] - aparcstats2table --hemi rh --meas curvind --tablefile
+/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc_ses-study2_hemi-rh_meas-cur
+vind_stats.csv --delimiter comma --parcid-only --subjects sub-02_run-13661
+sub-01_run-27245
+[command] - aparcstats2table --parc aparc.a2009s --hemi rh --meas curvind
+--tablefile
+/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc2009s_ses-study2_hemi-rh_mea
+s-curvind_stats.csv --delimiter comma --parcid-only --subjects sub-02_run-13661
+sub-01_run-27245
+[command] - asegstats2table --meas volume --tablefile
+/tmp/brainprep-sbm/derivatives/sbm/morphometry/aseg_ses-study2_stats.csv
+--delimiter comma --subjects sub-02_run-13661 sub-01_run-27245
+[info] - checking output:
+/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc_ses-study2_hemi-lh_meas-are
+a_stats.csv
+[info] - checking output:
+/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc2009s_ses-study2_hemi-lh_mea
+s-area_stats.csv
+[info] - checking output:
+/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc_ses-study2_hemi-lh_meas-vol
+ume_stats.csv
+[info] - checking output:
+/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc2009s_ses-study2_hemi-lh_mea
+s-volume_stats.csv
+[info] - checking output:
+/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc_ses-study2_hemi-lh_meas-thi
+ckness_stats.csv
+[info] - checking output:
+/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc2009s_ses-study2_hemi-lh_mea
+s-thickness_stats.csv
+[info] - checking output:
+/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc_ses-study2_hemi-lh_meas-thi
+cknessstd_stats.csv
+[info] - checking output:
+/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc2009s_ses-study2_hemi-lh_mea
+s-thicknessstd_stats.csv
+[info] - checking output:
+/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc_ses-study2_hemi-lh_meas-mea
+ncurv_stats.csv
+[info] - checking output:
+/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc2009s_ses-study2_hemi-lh_mea
+s-meancurv_stats.csv
+[info] - checking output:
+/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc_ses-study2_hemi-lh_meas-gau
+scurv_stats.csv
+[info] - checking output:
+/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc2009s_ses-study2_hemi-lh_mea
+s-gauscurv_stats.csv
+[info] - checking output:
+/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc_ses-study2_hemi-lh_meas-fol
+dind_stats.csv
+[info] - checking output:
+/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc2009s_ses-study2_hemi-lh_mea
+s-foldind_stats.csv
+[info] - checking output:
+/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc_ses-study2_hemi-lh_meas-cur
+vind_stats.csv
+[info] - checking output:
+/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc2009s_ses-study2_hemi-lh_mea
+s-curvind_stats.csv
+[info] - checking output:
+/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc_ses-study2_hemi-rh_meas-are
+a_stats.csv
+[info] - checking output:
+/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc2009s_ses-study2_hemi-rh_mea
+s-area_stats.csv
+[info] - checking output:
+/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc_ses-study2_hemi-rh_meas-vol
+ume_stats.csv
+[info] - checking output:
+/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc2009s_ses-study2_hemi-rh_mea
+s-volume_stats.csv
+[info] - checking output:
+/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc_ses-study2_hemi-rh_meas-thi
+ckness_stats.csv
+[info] - checking output:
+/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc2009s_ses-study2_hemi-rh_mea
+s-thickness_stats.csv
+[info] - checking output:
+/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc_ses-study2_hemi-rh_meas-thi
+cknessstd_stats.csv
+[info] - checking output:
+/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc2009s_ses-study2_hemi-rh_mea
+s-thicknessstd_stats.csv
+[info] - checking output:
+/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc_ses-study2_hemi-rh_meas-mea
+ncurv_stats.csv
+[info] - checking output:
+/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc2009s_ses-study2_hemi-rh_mea
+s-meancurv_stats.csv
+[info] - checking output:
+/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc_ses-study2_hemi-rh_meas-gau
+scurv_stats.csv
+[info] - checking output:
+/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc2009s_ses-study2_hemi-rh_mea
+s-gauscurv_stats.csv
+[info] - checking output:
+/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc_ses-study2_hemi-rh_meas-fol
+dind_stats.csv
+[info] - checking output:
+/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc2009s_ses-study2_hemi-rh_mea
+s-foldind_stats.csv
+[info] - checking output:
+/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc_ses-study2_hemi-rh_meas-cur
+vind_stats.csv
+[info] - checking output:
+/tmp/brainprep-sbm/derivatives/sbm/morphometry/aparc2009s_ses-study2_hemi-rh_mea
+s-curvind_stats.csv
+[info] - checking output:
+/tmp/brainprep-sbm/derivatives/sbm/morphometry/aseg_ses-study2_stats.csv
+__________________________________________________________________0.02s, 0.00min
+__________________________________________________________________0.06s, 0.00min
 [command] - brainprep interface eulernums -output-dir
 /tmp/brainprep-sbm/derivatives/sbm -euler-threshold -217 -dryrun False -verbose
 True -dryrun True -no-color False -skip-run-check False -cat12-file
@@ -3458,7 +3508,7 @@ _numbers.tsv'),
 /tmp/brainprep-sbm/derivatives/sbm/figures/histogram_euler_number.png
 __________________________________________________________________0.00s, 0.00min
 [title] - Group Level SBM done.
-__________________________________________________________________0.06s, 0.00min
+__________________________________________________________________0.07s, 0.00min
 [warn] - BIDS file name does not contain run key: sub-02_ses-study1_T1w.nii.gz
 [warn] - BIDS file name does not contain run key: sub-02_ses-study2_T1w.nii.gz
 [title] - Longitudinal SBM...
@@ -3683,153 +3733,30 @@ kspace'),
     output_dir=PosixPath('/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morpho
 metry'),
 )
-[command] - aparcstats2table --hemi lh --meas area --tablefile
-/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc_ses-study2_hem
-i-lh_meas-area_stats.csv --delimiter comma --parcid-only --subjects
-sub-02_run-13661
-[command] - aparcstats2table --parc aparc.a2009s --hemi lh --meas area
---tablefile
-/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc2009s_ses-study
-2_hemi-lh_meas-area_stats.csv --delimiter comma --parcid-only --subjects
-sub-02_run-13661
-[command] - aparcstats2table --hemi lh --meas volume --tablefile
-/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc_ses-study2_hem
-i-lh_meas-volume_stats.csv --delimiter comma --parcid-only --subjects
-sub-02_run-13661
-[command] - aparcstats2table --parc aparc.a2009s --hemi lh --meas volume
---tablefile
-/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc2009s_ses-study
-2_hemi-lh_meas-volume_stats.csv --delimiter comma --parcid-only --subjects
-sub-02_run-13661
-[command] - aparcstats2table --hemi lh --meas thickness --tablefile
-/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc_ses-study2_hem
-i-lh_meas-thickness_stats.csv --delimiter comma --parcid-only --subjects
-sub-02_run-13661
-[command] - aparcstats2table --parc aparc.a2009s --hemi lh --meas thickness
---tablefile
-/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc2009s_ses-study
-2_hemi-lh_meas-thickness_stats.csv --delimiter comma --parcid-only --subjects
-sub-02_run-13661
-[command] - aparcstats2table --hemi lh --meas thicknessstd --tablefile
-/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc_ses-study2_hem
-i-lh_meas-thicknessstd_stats.csv --delimiter comma --parcid-only --subjects
-sub-02_run-13661
-[command] - aparcstats2table --parc aparc.a2009s --hemi lh --meas thicknessstd
---tablefile
-/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc2009s_ses-study
-2_hemi-lh_meas-thicknessstd_stats.csv --delimiter comma --parcid-only --subjects
-sub-02_run-13661
-[command] - aparcstats2table --hemi lh --meas meancurv --tablefile
-/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc_ses-study2_hem
-i-lh_meas-meancurv_stats.csv --delimiter comma --parcid-only --subjects
-sub-02_run-13661
-[command] - aparcstats2table --parc aparc.a2009s --hemi lh --meas meancurv
---tablefile
-/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc2009s_ses-study
-2_hemi-lh_meas-meancurv_stats.csv --delimiter comma --parcid-only --subjects
-sub-02_run-13661
-[command] - aparcstats2table --hemi lh --meas gauscurv --tablefile
-/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc_ses-study2_hem
-i-lh_meas-gauscurv_stats.csv --delimiter comma --parcid-only --subjects
-sub-02_run-13661
-[command] - aparcstats2table --parc aparc.a2009s --hemi lh --meas gauscurv
---tablefile
-/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc2009s_ses-study
-2_hemi-lh_meas-gauscurv_stats.csv --delimiter comma --parcid-only --subjects
-sub-02_run-13661
-[command] - aparcstats2table --hemi lh --meas foldind --tablefile
-/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc_ses-study2_hem
-i-lh_meas-foldind_stats.csv --delimiter comma --parcid-only --subjects
-sub-02_run-13661
-[command] - aparcstats2table --parc aparc.a2009s --hemi lh --meas foldind
---tablefile
-/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc2009s_ses-study
-2_hemi-lh_meas-foldind_stats.csv --delimiter comma --parcid-only --subjects
-sub-02_run-13661
-[command] - aparcstats2table --hemi lh --meas curvind --tablefile
-/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc_ses-study2_hem
-i-lh_meas-curvind_stats.csv --delimiter comma --parcid-only --subjects
-sub-02_run-13661
-[command] - aparcstats2table --parc aparc.a2009s --hemi lh --meas curvind
---tablefile
-/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc2009s_ses-study
-2_hemi-lh_meas-curvind_stats.csv --delimiter comma --parcid-only --subjects
-sub-02_run-13661
-[command] - aparcstats2table --hemi rh --meas area --tablefile
-/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc_ses-study2_hem
-i-rh_meas-area_stats.csv --delimiter comma --parcid-only --subjects
-sub-02_run-13661
-[command] - aparcstats2table --parc aparc.a2009s --hemi rh --meas area
---tablefile
-/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc2009s_ses-study
-2_hemi-rh_meas-area_stats.csv --delimiter comma --parcid-only --subjects
-sub-02_run-13661
-[command] - aparcstats2table --hemi rh --meas volume --tablefile
-/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc_ses-study2_hem
-i-rh_meas-volume_stats.csv --delimiter comma --parcid-only --subjects
-sub-02_run-13661
-[command] - aparcstats2table --parc aparc.a2009s --hemi rh --meas volume
---tablefile
-/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc2009s_ses-study
-2_hemi-rh_meas-volume_stats.csv --delimiter comma --parcid-only --subjects
-sub-02_run-13661
-[command] - aparcstats2table --hemi rh --meas thickness --tablefile
-/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc_ses-study2_hem
-i-rh_meas-thickness_stats.csv --delimiter comma --parcid-only --subjects
-sub-02_run-13661
-[command] - aparcstats2table --parc aparc.a2009s --hemi rh --meas thickness
---tablefile
-/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc2009s_ses-study
-2_hemi-rh_meas-thickness_stats.csv --delimiter comma --parcid-only --subjects
-sub-02_run-13661
-[command] - aparcstats2table --hemi rh --meas thicknessstd --tablefile
-/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc_ses-study2_hem
-i-rh_meas-thicknessstd_stats.csv --delimiter comma --parcid-only --subjects
-sub-02_run-13661
-[command] - aparcstats2table --parc aparc.a2009s --hemi rh --meas thicknessstd
---tablefile
-/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc2009s_ses-study
-2_hemi-rh_meas-thicknessstd_stats.csv --delimiter comma --parcid-only --subjects
-sub-02_run-13661
-[command] - aparcstats2table --hemi rh --meas meancurv --tablefile
-/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc_ses-study2_hem
-i-rh_meas-meancurv_stats.csv --delimiter comma --parcid-only --subjects
-sub-02_run-13661
-[command] - aparcstats2table --parc aparc.a2009s --hemi rh --meas meancurv
---tablefile
-/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc2009s_ses-study
-2_hemi-rh_meas-meancurv_stats.csv --delimiter comma --parcid-only --subjects
-sub-02_run-13661
-[command] - aparcstats2table --hemi rh --meas gauscurv --tablefile
-/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc_ses-study2_hem
-i-rh_meas-gauscurv_stats.csv --delimiter comma --parcid-only --subjects
-sub-02_run-13661
-[command] - aparcstats2table --parc aparc.a2009s --hemi rh --meas gauscurv
---tablefile
-/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc2009s_ses-study
-2_hemi-rh_meas-gauscurv_stats.csv --delimiter comma --parcid-only --subjects
-sub-02_run-13661
-[command] - aparcstats2table --hemi rh --meas foldind --tablefile
-/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc_ses-study2_hem
-i-rh_meas-foldind_stats.csv --delimiter comma --parcid-only --subjects
-sub-02_run-13661
-[command] - aparcstats2table --parc aparc.a2009s --hemi rh --meas foldind
---tablefile
-/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc2009s_ses-study
-2_hemi-rh_meas-foldind_stats.csv --delimiter comma --parcid-only --subjects
-sub-02_run-13661
-[command] - aparcstats2table --hemi rh --meas curvind --tablefile
-/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc_ses-study2_hem
-i-rh_meas-curvind_stats.csv --delimiter comma --parcid-only --subjects
-sub-02_run-13661
-[command] - aparcstats2table --parc aparc.a2009s --hemi rh --meas curvind
---tablefile
-/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc2009s_ses-study
-2_hemi-rh_meas-curvind_stats.csv --delimiter comma --parcid-only --subjects
-sub-02_run-13661
-[command] - asegstats2table --meas volume --tablefile
-/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aseg_ses-study2_stat
-s.csv --delimiter comma --subjects sub-02_run-13661
+[command] - brainprep interface reconall-session-summary -subjects
+sub-02_run-38141 -session study1 -measures
+area,volume,thickness,thicknessstd,meancurv,gauscurv,foldind,curvind
+-subjects-dir
+/tmp/brainprep-sbm/derivatives/sbm/longitudinal/workspace/ses-study1 -output-dir
+/tmp/brainprep-sbm/derivatives/sbm/longitudinal -verbose True -dryrun True
+-no-color False -skip-run-check False -cat12-file
+/opt/cat12/standalone/cat_standalone.sh -spm12-dir /opt/cat12 -matlab-dir
+/opt/MCR-2017b/v93 -tpm-file
+/opt/cat12/spm12_mcr/home/gaser/gaser/spm/spm12/tpm/TPM.nii -darteltpm-file
+/opt/cat12/spm12_mcr/home/gaser/gaser/spm/spm12/toolbox/cat12/templates_MNI152NL
+in2009cAsym/Template_1_Dartel.nii -mni-2iso-file
+/opt/fsl/data/standard/MNI152_T1_2mm.nii.gz -geolab-atlas-dir /opt/geolab/atlas
+________________________________________________________________________________
+[call] brainprep.interfaces.freesurfer.reconall_session_summary(
+    subjects=['sub-02_run-38141'],
+    session='study1',
+    measures=['area', 'volume', 'thickness', 'thicknessstd', 'meancurv',
+'gauscurv', 'foldind', 'curvind'],
+    subjects_dir=PosixPath('/tmp/brainprep-sbm/derivatives/sbm/longitudinal/work
+space/ses-study1'),
+    output_dir=PosixPath('/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morpho
+metry'),
+)
 [command] - aparcstats2table --hemi lh --meas area --tablefile
 /tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc_ses-study1_hem
 i-lh_meas-area_stats.csv --delimiter comma --parcid-only --subjects
@@ -3978,105 +3905,6 @@ sub-02_run-38141
 /tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aseg_ses-study1_stat
 s.csv --delimiter comma --subjects sub-02_run-38141
 [info] - checking output:
-/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc_ses-study2_hem
-i-lh_meas-area_stats.csv
-[info] - checking output:
-/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc2009s_ses-study
-2_hemi-lh_meas-area_stats.csv
-[info] - checking output:
-/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc_ses-study2_hem
-i-lh_meas-volume_stats.csv
-[info] - checking output:
-/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc2009s_ses-study
-2_hemi-lh_meas-volume_stats.csv
-[info] - checking output:
-/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc_ses-study2_hem
-i-lh_meas-thickness_stats.csv
-[info] - checking output:
-/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc2009s_ses-study
-2_hemi-lh_meas-thickness_stats.csv
-[info] - checking output:
-/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc_ses-study2_hem
-i-lh_meas-thicknessstd_stats.csv
-[info] - checking output:
-/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc2009s_ses-study
-2_hemi-lh_meas-thicknessstd_stats.csv
-[info] - checking output:
-/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc_ses-study2_hem
-i-lh_meas-meancurv_stats.csv
-[info] - checking output:
-/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc2009s_ses-study
-2_hemi-lh_meas-meancurv_stats.csv
-[info] - checking output:
-/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc_ses-study2_hem
-i-lh_meas-gauscurv_stats.csv
-[info] - checking output:
-/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc2009s_ses-study
-2_hemi-lh_meas-gauscurv_stats.csv
-[info] - checking output:
-/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc_ses-study2_hem
-i-lh_meas-foldind_stats.csv
-[info] - checking output:
-/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc2009s_ses-study
-2_hemi-lh_meas-foldind_stats.csv
-[info] - checking output:
-/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc_ses-study2_hem
-i-lh_meas-curvind_stats.csv
-[info] - checking output:
-/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc2009s_ses-study
-2_hemi-lh_meas-curvind_stats.csv
-[info] - checking output:
-/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc_ses-study2_hem
-i-rh_meas-area_stats.csv
-[info] - checking output:
-/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc2009s_ses-study
-2_hemi-rh_meas-area_stats.csv
-[info] - checking output:
-/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc_ses-study2_hem
-i-rh_meas-volume_stats.csv
-[info] - checking output:
-/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc2009s_ses-study
-2_hemi-rh_meas-volume_stats.csv
-[info] - checking output:
-/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc_ses-study2_hem
-i-rh_meas-thickness_stats.csv
-[info] - checking output:
-/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc2009s_ses-study
-2_hemi-rh_meas-thickness_stats.csv
-[info] - checking output:
-/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc_ses-study2_hem
-i-rh_meas-thicknessstd_stats.csv
-[info] - checking output:
-/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc2009s_ses-study
-2_hemi-rh_meas-thicknessstd_stats.csv
-[info] - checking output:
-/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc_ses-study2_hem
-i-rh_meas-meancurv_stats.csv
-[info] - checking output:
-/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc2009s_ses-study
-2_hemi-rh_meas-meancurv_stats.csv
-[info] - checking output:
-/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc_ses-study2_hem
-i-rh_meas-gauscurv_stats.csv
-[info] - checking output:
-/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc2009s_ses-study
-2_hemi-rh_meas-gauscurv_stats.csv
-[info] - checking output:
-/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc_ses-study2_hem
-i-rh_meas-foldind_stats.csv
-[info] - checking output:
-/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc2009s_ses-study
-2_hemi-rh_meas-foldind_stats.csv
-[info] - checking output:
-/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc_ses-study2_hem
-i-rh_meas-curvind_stats.csv
-[info] - checking output:
-/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc2009s_ses-study
-2_hemi-rh_meas-curvind_stats.csv
-[info] - checking output:
-/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aseg_ses-study2_stat
-s.csv
-[info] - checking output:
 /tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc_ses-study1_hem
 i-lh_meas-area_stats.csv
 [info] - checking output:
@@ -4175,9 +4003,281 @@ i-rh_meas-curvind_stats.csv
 [info] - checking output:
 /tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aseg_ses-study1_stat
 s.csv
-__________________________________________________________________0.05s, 0.00min
+__________________________________________________________________0.03s, 0.00min
+[command] - brainprep interface reconall-session-summary -subjects
+sub-02_run-13661 -session study2 -measures
+area,volume,thickness,thicknessstd,meancurv,gauscurv,foldind,curvind
+-subjects-dir
+/tmp/brainprep-sbm/derivatives/sbm/longitudinal/workspace/ses-study2 -output-dir
+/tmp/brainprep-sbm/derivatives/sbm/longitudinal -verbose True -dryrun True
+-no-color False -skip-run-check False -cat12-file
+/opt/cat12/standalone/cat_standalone.sh -spm12-dir /opt/cat12 -matlab-dir
+/opt/MCR-2017b/v93 -tpm-file
+/opt/cat12/spm12_mcr/home/gaser/gaser/spm/spm12/tpm/TPM.nii -darteltpm-file
+/opt/cat12/spm12_mcr/home/gaser/gaser/spm/spm12/toolbox/cat12/templates_MNI152NL
+in2009cAsym/Template_1_Dartel.nii -mni-2iso-file
+/opt/fsl/data/standard/MNI152_T1_2mm.nii.gz -geolab-atlas-dir /opt/geolab/atlas
+________________________________________________________________________________
+[call] brainprep.interfaces.freesurfer.reconall_session_summary(
+    subjects=['sub-02_run-13661'],
+    session='study2',
+    measures=['area', 'volume', 'thickness', 'thicknessstd', 'meancurv',
+'gauscurv', 'foldind', 'curvind'],
+    subjects_dir=PosixPath('/tmp/brainprep-sbm/derivatives/sbm/longitudinal/work
+space/ses-study2'),
+    output_dir=PosixPath('/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morpho
+metry'),
+)
+[command] - aparcstats2table --hemi lh --meas area --tablefile
+/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc_ses-study2_hem
+i-lh_meas-area_stats.csv --delimiter comma --parcid-only --subjects
+sub-02_run-13661
+[command] - aparcstats2table --parc aparc.a2009s --hemi lh --meas area
+--tablefile
+/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc2009s_ses-study
+2_hemi-lh_meas-area_stats.csv --delimiter comma --parcid-only --subjects
+sub-02_run-13661
+[command] - aparcstats2table --hemi lh --meas volume --tablefile
+/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc_ses-study2_hem
+i-lh_meas-volume_stats.csv --delimiter comma --parcid-only --subjects
+sub-02_run-13661
+[command] - aparcstats2table --parc aparc.a2009s --hemi lh --meas volume
+--tablefile
+/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc2009s_ses-study
+2_hemi-lh_meas-volume_stats.csv --delimiter comma --parcid-only --subjects
+sub-02_run-13661
+[command] - aparcstats2table --hemi lh --meas thickness --tablefile
+/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc_ses-study2_hem
+i-lh_meas-thickness_stats.csv --delimiter comma --parcid-only --subjects
+sub-02_run-13661
+[command] - aparcstats2table --parc aparc.a2009s --hemi lh --meas thickness
+--tablefile
+/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc2009s_ses-study
+2_hemi-lh_meas-thickness_stats.csv --delimiter comma --parcid-only --subjects
+sub-02_run-13661
+[command] - aparcstats2table --hemi lh --meas thicknessstd --tablefile
+/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc_ses-study2_hem
+i-lh_meas-thicknessstd_stats.csv --delimiter comma --parcid-only --subjects
+sub-02_run-13661
+[command] - aparcstats2table --parc aparc.a2009s --hemi lh --meas thicknessstd
+--tablefile
+/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc2009s_ses-study
+2_hemi-lh_meas-thicknessstd_stats.csv --delimiter comma --parcid-only --subjects
+sub-02_run-13661
+[command] - aparcstats2table --hemi lh --meas meancurv --tablefile
+/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc_ses-study2_hem
+i-lh_meas-meancurv_stats.csv --delimiter comma --parcid-only --subjects
+sub-02_run-13661
+[command] - aparcstats2table --parc aparc.a2009s --hemi lh --meas meancurv
+--tablefile
+/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc2009s_ses-study
+2_hemi-lh_meas-meancurv_stats.csv --delimiter comma --parcid-only --subjects
+sub-02_run-13661
+[command] - aparcstats2table --hemi lh --meas gauscurv --tablefile
+/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc_ses-study2_hem
+i-lh_meas-gauscurv_stats.csv --delimiter comma --parcid-only --subjects
+sub-02_run-13661
+[command] - aparcstats2table --parc aparc.a2009s --hemi lh --meas gauscurv
+--tablefile
+/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc2009s_ses-study
+2_hemi-lh_meas-gauscurv_stats.csv --delimiter comma --parcid-only --subjects
+sub-02_run-13661
+[command] - aparcstats2table --hemi lh --meas foldind --tablefile
+/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc_ses-study2_hem
+i-lh_meas-foldind_stats.csv --delimiter comma --parcid-only --subjects
+sub-02_run-13661
+[command] - aparcstats2table --parc aparc.a2009s --hemi lh --meas foldind
+--tablefile
+/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc2009s_ses-study
+2_hemi-lh_meas-foldind_stats.csv --delimiter comma --parcid-only --subjects
+sub-02_run-13661
+[command] - aparcstats2table --hemi lh --meas curvind --tablefile
+/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc_ses-study2_hem
+i-lh_meas-curvind_stats.csv --delimiter comma --parcid-only --subjects
+sub-02_run-13661
+[command] - aparcstats2table --parc aparc.a2009s --hemi lh --meas curvind
+--tablefile
+/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc2009s_ses-study
+2_hemi-lh_meas-curvind_stats.csv --delimiter comma --parcid-only --subjects
+sub-02_run-13661
+[command] - aparcstats2table --hemi rh --meas area --tablefile
+/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc_ses-study2_hem
+i-rh_meas-area_stats.csv --delimiter comma --parcid-only --subjects
+sub-02_run-13661
+[command] - aparcstats2table --parc aparc.a2009s --hemi rh --meas area
+--tablefile
+/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc2009s_ses-study
+2_hemi-rh_meas-area_stats.csv --delimiter comma --parcid-only --subjects
+sub-02_run-13661
+[command] - aparcstats2table --hemi rh --meas volume --tablefile
+/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc_ses-study2_hem
+i-rh_meas-volume_stats.csv --delimiter comma --parcid-only --subjects
+sub-02_run-13661
+[command] - aparcstats2table --parc aparc.a2009s --hemi rh --meas volume
+--tablefile
+/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc2009s_ses-study
+2_hemi-rh_meas-volume_stats.csv --delimiter comma --parcid-only --subjects
+sub-02_run-13661
+[command] - aparcstats2table --hemi rh --meas thickness --tablefile
+/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc_ses-study2_hem
+i-rh_meas-thickness_stats.csv --delimiter comma --parcid-only --subjects
+sub-02_run-13661
+[command] - aparcstats2table --parc aparc.a2009s --hemi rh --meas thickness
+--tablefile
+/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc2009s_ses-study
+2_hemi-rh_meas-thickness_stats.csv --delimiter comma --parcid-only --subjects
+sub-02_run-13661
+[command] - aparcstats2table --hemi rh --meas thicknessstd --tablefile
+/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc_ses-study2_hem
+i-rh_meas-thicknessstd_stats.csv --delimiter comma --parcid-only --subjects
+sub-02_run-13661
+[command] - aparcstats2table --parc aparc.a2009s --hemi rh --meas thicknessstd
+--tablefile
+/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc2009s_ses-study
+2_hemi-rh_meas-thicknessstd_stats.csv --delimiter comma --parcid-only --subjects
+sub-02_run-13661
+[command] - aparcstats2table --hemi rh --meas meancurv --tablefile
+/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc_ses-study2_hem
+i-rh_meas-meancurv_stats.csv --delimiter comma --parcid-only --subjects
+sub-02_run-13661
+[command] - aparcstats2table --parc aparc.a2009s --hemi rh --meas meancurv
+--tablefile
+/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc2009s_ses-study
+2_hemi-rh_meas-meancurv_stats.csv --delimiter comma --parcid-only --subjects
+sub-02_run-13661
+[command] - aparcstats2table --hemi rh --meas gauscurv --tablefile
+/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc_ses-study2_hem
+i-rh_meas-gauscurv_stats.csv --delimiter comma --parcid-only --subjects
+sub-02_run-13661
+[command] - aparcstats2table --parc aparc.a2009s --hemi rh --meas gauscurv
+--tablefile
+/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc2009s_ses-study
+2_hemi-rh_meas-gauscurv_stats.csv --delimiter comma --parcid-only --subjects
+sub-02_run-13661
+[command] - aparcstats2table --hemi rh --meas foldind --tablefile
+/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc_ses-study2_hem
+i-rh_meas-foldind_stats.csv --delimiter comma --parcid-only --subjects
+sub-02_run-13661
+[command] - aparcstats2table --parc aparc.a2009s --hemi rh --meas foldind
+--tablefile
+/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc2009s_ses-study
+2_hemi-rh_meas-foldind_stats.csv --delimiter comma --parcid-only --subjects
+sub-02_run-13661
+[command] - aparcstats2table --hemi rh --meas curvind --tablefile
+/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc_ses-study2_hem
+i-rh_meas-curvind_stats.csv --delimiter comma --parcid-only --subjects
+sub-02_run-13661
+[command] - aparcstats2table --parc aparc.a2009s --hemi rh --meas curvind
+--tablefile
+/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc2009s_ses-study
+2_hemi-rh_meas-curvind_stats.csv --delimiter comma --parcid-only --subjects
+sub-02_run-13661
+[command] - asegstats2table --meas volume --tablefile
+/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aseg_ses-study2_stat
+s.csv --delimiter comma --subjects sub-02_run-13661
+[info] - checking output:
+/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc_ses-study2_hem
+i-lh_meas-area_stats.csv
+[info] - checking output:
+/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc2009s_ses-study
+2_hemi-lh_meas-area_stats.csv
+[info] - checking output:
+/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc_ses-study2_hem
+i-lh_meas-volume_stats.csv
+[info] - checking output:
+/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc2009s_ses-study
+2_hemi-lh_meas-volume_stats.csv
+[info] - checking output:
+/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc_ses-study2_hem
+i-lh_meas-thickness_stats.csv
+[info] - checking output:
+/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc2009s_ses-study
+2_hemi-lh_meas-thickness_stats.csv
+[info] - checking output:
+/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc_ses-study2_hem
+i-lh_meas-thicknessstd_stats.csv
+[info] - checking output:
+/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc2009s_ses-study
+2_hemi-lh_meas-thicknessstd_stats.csv
+[info] - checking output:
+/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc_ses-study2_hem
+i-lh_meas-meancurv_stats.csv
+[info] - checking output:
+/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc2009s_ses-study
+2_hemi-lh_meas-meancurv_stats.csv
+[info] - checking output:
+/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc_ses-study2_hem
+i-lh_meas-gauscurv_stats.csv
+[info] - checking output:
+/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc2009s_ses-study
+2_hemi-lh_meas-gauscurv_stats.csv
+[info] - checking output:
+/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc_ses-study2_hem
+i-lh_meas-foldind_stats.csv
+[info] - checking output:
+/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc2009s_ses-study
+2_hemi-lh_meas-foldind_stats.csv
+[info] - checking output:
+/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc_ses-study2_hem
+i-lh_meas-curvind_stats.csv
+[info] - checking output:
+/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc2009s_ses-study
+2_hemi-lh_meas-curvind_stats.csv
+[info] - checking output:
+/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc_ses-study2_hem
+i-rh_meas-area_stats.csv
+[info] - checking output:
+/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc2009s_ses-study
+2_hemi-rh_meas-area_stats.csv
+[info] - checking output:
+/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc_ses-study2_hem
+i-rh_meas-volume_stats.csv
+[info] - checking output:
+/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc2009s_ses-study
+2_hemi-rh_meas-volume_stats.csv
+[info] - checking output:
+/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc_ses-study2_hem
+i-rh_meas-thickness_stats.csv
+[info] - checking output:
+/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc2009s_ses-study
+2_hemi-rh_meas-thickness_stats.csv
+[info] - checking output:
+/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc_ses-study2_hem
+i-rh_meas-thicknessstd_stats.csv
+[info] - checking output:
+/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc2009s_ses-study
+2_hemi-rh_meas-thicknessstd_stats.csv
+[info] - checking output:
+/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc_ses-study2_hem
+i-rh_meas-meancurv_stats.csv
+[info] - checking output:
+/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc2009s_ses-study
+2_hemi-rh_meas-meancurv_stats.csv
+[info] - checking output:
+/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc_ses-study2_hem
+i-rh_meas-gauscurv_stats.csv
+[info] - checking output:
+/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc2009s_ses-study
+2_hemi-rh_meas-gauscurv_stats.csv
+[info] - checking output:
+/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc_ses-study2_hem
+i-rh_meas-foldind_stats.csv
+[info] - checking output:
+/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc2009s_ses-study
+2_hemi-rh_meas-foldind_stats.csv
+[info] - checking output:
+/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc_ses-study2_hem
+i-rh_meas-curvind_stats.csv
+[info] - checking output:
+/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aparc2009s_ses-study
+2_hemi-rh_meas-curvind_stats.csv
+[info] - checking output:
+/tmp/brainprep-sbm/derivatives/sbm/longitudinal/morphometry/aseg_ses-study2_stat
+s.csv
+__________________________________________________________________0.02s, 0.00min
+__________________________________________________________________0.06s, 0.00min
 [title] - Group Level SBM done.
-__________________________________________________________________0.05s, 0.00min
+__________________________________________________________________0.09s, 0.00min
 </pre></div>
 </div>
 </section>
@@ -4350,7 +4450,7 @@ In practice, this means that once the CLI has produced the appropriate
 instructions, you can simply copy and run them inside the container to
 achieve the intended results. You can find the BrainPrep images on Docker
 Hub: <a class="reference external" href="https://hub.docker.com/u/neurospin">Neurospin Docker Hub</a>.</p>
-<p class="sphx-glr-timing"><strong>Total running time of the script:</strong> (0 minutes 1.634 seconds)</p>
+<p class="sphx-glr-timing"><strong>Total running time of the script:</strong> (0 minutes 4.176 seconds)</p>
 <p><strong>Estimated memory usage:</strong>  145 MB</p>
 <div class="sphx-glr-footer sphx-glr-footer-example docutils container" id="sphx-glr-download-auto-examples-workflows-plot-sbm-py">
 <div class="sphx-glr-download sphx-glr-download-jupyter docutils container">

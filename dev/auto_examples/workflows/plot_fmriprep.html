@@ -348,6 +348,7 @@
 <li class="toctree-l3"><a class="reference internal" href="../../modules/generated/brainprep.interfaces.freesurfer.reconall_localgi.html">brainprep.interfaces.freesurfer.reconall_localgi</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../../modules/generated/brainprep.interfaces.freesurfer.reconall_longitudinal.html">brainprep.interfaces.freesurfer.reconall_longitudinal</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../../modules/generated/brainprep.interfaces.freesurfer.reconall_projection.html">brainprep.interfaces.freesurfer.reconall_projection</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../modules/generated/brainprep.interfaces.freesurfer.reconall_session_summary.html">brainprep.interfaces.freesurfer.reconall_session_summary</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../../modules/generated/brainprep.interfaces.freesurfer.reconall_summary.html">brainprep.interfaces.freesurfer.reconall_summary</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../../modules/generated/brainprep.interfaces.freesurfer.reconall_surfreg.html">brainprep.interfaces.freesurfer.reconall_surfreg</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../../modules/generated/brainprep.interfaces.freesurfer.reconall_tissues.html">brainprep.interfaces.freesurfer.reconall_tissues</a></li>
@@ -457,6 +458,7 @@
 <li class="toctree-l3"><a class="reference internal" href="../../modules/generated/brainprep.interfaces.reconall_localgi.html">brainprep.interfaces.reconall_localgi</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../../modules/generated/brainprep.interfaces.reconall_longitudinal.html">brainprep.interfaces.reconall_longitudinal</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../../modules/generated/brainprep.interfaces.reconall_projection.html">brainprep.interfaces.reconall_projection</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../modules/generated/brainprep.interfaces.reconall_session_summary.html">brainprep.interfaces.reconall_session_summary</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../../modules/generated/brainprep.interfaces.reconall_summary.html">brainprep.interfaces.reconall_summary</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../../modules/generated/brainprep.interfaces.reconall_surfreg.html">brainprep.interfaces.reconall_surfreg</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../../modules/generated/brainprep.interfaces.reconall_tissues.html">brainprep.interfaces.reconall_tissues</a></li>
@@ -550,6 +552,7 @@
 <li class="toctree-l3"><a class="reference internal" href="../../modules/generated/brainprep.utils.print_subtitle.html">brainprep.utils.print_subtitle</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../../modules/generated/brainprep.utils.print_title.html">brainprep.utils.print_title</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../../modules/generated/brainprep.utils.print_warn.html">brainprep.utils.print_warn</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../modules/generated/brainprep.utils.process_cpu_count.html">brainprep.utils.process_cpu_count</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../../modules/generated/brainprep.utils.sbref_from_file.html">brainprep.utils.sbref_from_file</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../../modules/generated/brainprep.utils.sidecar_from_file.html">brainprep.utils.sidecar_from_file</a></li>
 </ul>
@@ -563,6 +566,7 @@
 <li class="toctree-l3"><a class="reference internal" href="../../modules/generated/brainprep.utils.utils.find_stack_level.html">brainprep.utils.utils.find_stack_level</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../../modules/generated/brainprep.utils.utils.make_run_id.html">brainprep.utils.utils.make_run_id</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../../modules/generated/brainprep.utils.utils.parse_bids_keys.html">brainprep.utils.utils.parse_bids_keys</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../modules/generated/brainprep.utils.utils.process_cpu_count.html">brainprep.utils.utils.process_cpu_count</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../../modules/generated/brainprep.utils.utils.sbref_from_file.html">brainprep.utils.utils.sbref_from_file</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../../modules/generated/brainprep.utils.utils.sidecar_from_file.html">brainprep.utils.utils.sidecar_from_file</a></li>
 </ul>
@@ -813,7 +817,7 @@ sub-01/ses-00'),
 )
 [warn] - To avoid paths that are too long and not allowed by FreeSurfer, we use
 the '/tmp' directory. To prevent data leakage, please bind '/tmp' to a secure
-location. Current temporary directory: /tmp/tmpyoutfv4k.
+location. Current temporary directory: /tmp/tmp_1l6zt1h.
 [command] - cp -r /my/freesurfer/directory/sub-01/ses-00/run-28236
 /tmp/brainprep-fmriprep/derivatives/fmriprep/subjects/sub-01/ses-00/workspace/fr
 eesurfer/sub-01_ses-00
@@ -822,15 +826,15 @@ eesurfer/sub-01_ses-00
 wdata /tmp/brainprep-fmriprep/derivatives/fmriprep/subjects participant
 --notrack --random-seed 42 --skip-bids-validation --skull-strip-fixed-seed
 --omp-nthreads 1 --n-cpus 4 --stop-on-first-crash --fs-license-file
-/freesurfer/home/license.txt --fs-subjects-dir
+FREESURFER_HOME/license.txt --fs-subjects-dir
 /tmp/brainprep-fmriprep/derivatives/fmriprep/subjects/sub-01/ses-00/workspace/fr
-eesurfer --fs-no-resume --work-dir /tmp/tmpyoutfv4k/work --level full --force
+eesurfer --fs-no-resume --work-dir /tmp/tmp_1l6zt1h/work --level full --force
 bbr syn-sdc --no-msm --cifti-output 91k --output-spaces T1w
 MNI152NLin2009cAsym:res-2 fsnative fsLR:den-32k --ignore slicetiming
 --participant-label 01 -vv
-[command] - cp -r /tmp/tmpyoutfv4k/work
+[command] - cp -r /tmp/tmp_1l6zt1h/work
 /tmp/brainprep-fmriprep/derivatives/fmriprep/subjects/sub-01/ses-00/workspace
-[command] - rm -r /tmp/tmpyoutfv4k
+[command] - rm -r /tmp/tmp_1l6zt1h
 [info] - checking output:
 /tmp/brainprep-fmriprep/derivatives/fmriprep/subjects/sub-01/ses-00/func/sub-01_
 ses-00_task-ArchiStandard_dir-pa_space-T1w_desc-brain_mask.nii.gz
@@ -958,7 +962,7 @@ __________________________________________________________________0.10s, 0.00min
 Bunch(
   step1: Bunch(
     module: 'brainprep.workflow.fmriprep.brainprep_fmriprep'
-    description: '\n    Subject level functional MRI pre-processing.\n\n    Applies fmriprep tool :footcite:p:`esteban2019fmriprep` with the following\n    setting:\n\n    1) T1-weighted volume was corrected for INU (intensity non-uniformity)\n       using N4BiasFieldCorrection and skull-stripped using\n       antsBrainExtraction.sh (using the OASIS template).\n    2) Brain mask estimated previously was refined with a custom variation of\n       the method to reconcile ANTs-derived and FreeSurfer-derived\n       segmentations of the cortical gray-matter of Mindboggle.\n    3) Spatial normalization to the ICBM 152 Nonlinear Asymmetrical template\n       version 2009c was performed through nonlinear registration with the\n       antsRegistration tool of ANTs, using brain-extracted versions of both\n       T1w volume and template.\n    4) Brain tissue segmentation of cerebrospinal fluid (CSF), white-matter\n       (WM) and gray-matter (GM) was performed on the brain-extracted T1w\n       using FSL fast.\n    5) Functional data was motion corrected using FSL mcflirt.\n    6) This was followed by co-registration to the corresponding T1w using\n       boundary-based registration with six degrees of freedom, using\n       FreeSurfer bbregister.\n    7) Motion correcting transformations, BOLD-to-T1w transformation and\n       T1w-to-template (MNI) warp were concatenated and applied in a single\n       step using ANTs antsApplyTransforms using Lanczos interpolation.\n    8) Physiological noise regressors were extracted applying CompCor.\n       Principal components were estimated for the two CompCor variants:\n       temporal (tCompCor) and anatomical (aCompCor).A mask to exclude signal\n       with cortical origin was obtained by eroding the brain mask, ensuring\n       it only contained subcortical structures. Six tCompCor components were\n       then calculated including only the top 5% variable voxels within that\n       subcortical mask. For aCompCor, six components were calculated within\n       the intersection of the subcortical mask and the union of CSF and WM\n       masks calculated in T1w space, after their projection to the native\n       space of each functional run.\n    9) Frame-wise displacement was calculated for each functional run using\n       Nipype.\n\n    Then, compute functional ROI-based functional connectivity from\n    pre-processed volumetric fMRI data based on the Schaefer 200 ROI atlas.\n    Connectivity is computed using Pearson correlation.\n\n    Parameters\n    ----------\n    t1_file : File\n        Path to the input T1w image file.\n    func_files : list[File]\n        Path to the input functional image files of one subject.\n    freesurfer_dir : Directory\n        Path to an existing FreeSurfer subjects directory in which the\n        recon-all commands have already been executed.\n    output_dir : Directory\n        Directory where the prep-processing related outputs will be saved\n        (i.e., the root of your dataset).\n    keep_intermediate : bool\n        If True, retains intermediate results (i.e., the workspace); useful\n        for debugging.\n        Default False.\n    **kwargs : dict\n        entities: dict\n            Dictionary of parsed BIDS entities.\n\n    Returns\n    -------\n    Bunch\n        A dictionary-like object containing:\n\n        - fmri_rest_image_files: list[File] - pre-processed rfMRI NIFTI\n          volumes: 2mm MNI152NLin6Asym and MNI152NLin2009cAsym.\n        - fmri_rest_surf_files: File - pre-processed rfMRI CIFTI surfaces:\n          fsLR23k.\n        - qc_file: File - the HTML visual report for the subject\'s data.\n        - connectivity_files: list[File] - TSV files containing the ROI-to-ROI\n          connectivity matrix for each resting-state fMRI pre-processed\n          image.\n\n    Raises\n    ------\n    ValueError\n        If the input T1w file is not BIDS-compliant.\n\n    Notes\n    -----\n    This workflow assumes the T1w image is organized in BIDS.\n\n    References\n    ----------\n\n    .. footbibliography::\n\n    Examples\n    --------\n    &gt;&gt;&gt; from brainprep.config import Config\n    &gt;&gt;&gt; from brainprep.reporting import RSTReport\n    &gt;&gt;&gt; from brainprep.workflow import brainprep_fmriprep\n    &gt;&gt;&gt;\n    &gt;&gt;&gt; with Config(dryrun=True, verbose=False):\n    ...     report = RSTReport()\n    ...     outputs = brainprep_fmriprep(\n    ...         t1_file=(\n    ...             "/tmp/dataset/rawdata/sub-01/ses-01/anat/"\n    ...             "sub-01_ses-01_run-01_T1w.nii.gz"\n    ...         ),\n    ...         func_files=[\n    ...             "/tmp/dataset/rawdata/sub-01/ses-01/func/"\n    ...             "sub-01_ses-01_task-rest_run-01_bold.nii.gz",\n    ...         ],\n    ...         freesurfer_dir=(\n    ...             "/tmp/dataset/derivatives/brain_parcellation/subjects"\n    ...         ),\n    ...         output_dir="/tmp/dataset/derivatives",\n    ...     ) # doctest: +SKIP\n    &gt;&gt;&gt; outputs # doctest: +SKIP\n    Bunch(\n        fmri_rest_image_files=[PosixPath(\'...\')],\n        fmri_rest_surf_files=[PosixPath(\'...\')],\n        qc_file=PosixPath(\'...\'),\n        connectivity_files=[PosixPath(\'...\')],\n    )\n    '
+    description: '\n    Subject level functional MRI pre-processing.\n\n    Applies fmriprep tool :footcite:p:`esteban2019fmriprep` with the following\n    setting:\n\n    1) T1-weighted volume was corrected for INU (intensity non-uniformity)\n       using N4BiasFieldCorrection and skull-stripped using\n       antsBrainExtraction.sh (using the OASIS template).\n    2) Brain mask estimated previously was refined with a custom variation of\n       the method to reconcile ANTs-derived and FreeSurfer-derived\n       segmentations of the cortical gray-matter of Mindboggle.\n    3) Spatial normalization to the ICBM 152 Nonlinear Asymmetrical template\n       version 2009c was performed through nonlinear registration with the\n       antsRegistration tool of ANTs, using brain-extracted versions of both\n       T1w volume and template.\n    4) Brain tissue segmentation of cerebrospinal fluid (CSF), white-matter\n       (WM) and gray-matter (GM) was performed on the brain-extracted T1w\n       using FSL fast.\n    5) Functional data was motion corrected using FSL mcflirt.\n    6) This was followed by co-registration to the corresponding T1w using\n       boundary-based registration with six degrees of freedom, using\n       FreeSurfer bbregister.\n    7) Motion correcting transformations, BOLD-to-T1w transformation and\n       T1w-to-template (MNI) warp were concatenated and applied in a single\n       step using ANTs antsApplyTransforms using Lanczos interpolation.\n    8) Physiological noise regressors were extracted applying CompCor.\n       Principal components were estimated for the two CompCor variants:\n       temporal (tCompCor) and anatomical (aCompCor).A mask to exclude signal\n       with cortical origin was obtained by eroding the brain mask, ensuring\n       it only contained subcortical structures. Six tCompCor components were\n       then calculated including only the top 5% variable voxels within that\n       subcortical mask. For aCompCor, six components were calculated within\n       the intersection of the subcortical mask and the union of CSF and WM\n       masks calculated in T1w space, after their projection to the native\n       space of each functional run.\n    9) Frame-wise displacement was calculated for each functional run using\n       Nipype.\n\n    Then, compute functional ROI-based functional connectivity from\n    pre-processed volumetric fMRI data based on the Schaefer 200 ROI atlas.\n    Connectivity is computed using Pearson correlation.\n\n    Parameters\n    ----------\n    t1_file : File\n        Path to the input T1w image file.\n    func_files : list[File]\n        Path to the input functional image files of one subject.\n    freesurfer_dir : Directory\n        Path to an existing FreeSurfer subjects directory in which the\n        recon-all commands have already been executed.\n    output_dir : Directory\n        Directory where the prep-processing related outputs will be saved\n        (i.e., the root of your dataset).\n    keep_intermediate : bool\n        If True, retains intermediate results (i.e., the workspace); useful\n        for debugging.\n        Default False.\n    **kwargs : dict\n        entities: dict\n            Dictionary of parsed BIDS entities.\n\n    Returns\n    -------\n    Bunch\n        A dictionary-like object containing:\n\n        - fmri_rest_image_files: list[File] - pre-processed rfMRI NIFTI\n          volumes: 2mm MNI152NLin2009cAsym.\n        - fmri_rest_surf_files: File - pre-processed rfMRI CIFTI surfaces:\n          fsLR23k.\n        - qc_file: File - the HTML visual report for the subject\'s data.\n        - connectivity_files: list[File] - TSV files containing the ROI-to-ROI\n          connectivity matrix for each resting-state fMRI pre-processed\n          image.\n\n    Raises\n    ------\n    ValueError\n        If the input T1w file is not BIDS-compliant.\n\n    Notes\n    -----\n    This workflow assumes the T1w image is organized in BIDS.\n\n    References\n    ----------\n\n    .. footbibliography::\n\n    Examples\n    --------\n    &gt;&gt;&gt; from brainprep.config import Config\n    &gt;&gt;&gt; from brainprep.reporting import RSTReport\n    &gt;&gt;&gt; from brainprep.workflow import brainprep_fmriprep\n    &gt;&gt;&gt;\n    &gt;&gt;&gt; with Config(dryrun=True, verbose=False):\n    ...     report = RSTReport()\n    ...     outputs = brainprep_fmriprep(\n    ...         t1_file=(\n    ...             "/tmp/dataset/rawdata/sub-01/ses-01/anat/"\n    ...             "sub-01_ses-01_run-01_T1w.nii.gz"\n    ...         ),\n    ...         func_files=[\n    ...             "/tmp/dataset/rawdata/sub-01/ses-01/func/"\n    ...             "sub-01_ses-01_task-rest_run-01_bold.nii.gz",\n    ...         ],\n    ...         freesurfer_dir=(\n    ...             "/tmp/dataset/derivatives/brain_parcellation/subjects"\n    ...         ),\n    ...         output_dir="/tmp/dataset/derivatives",\n    ...     ) # doctest: +SKIP\n    &gt;&gt;&gt; outputs # doctest: +SKIP\n    Bunch(\n        fmri_rest_image_files=[PosixPath(\'...\')],\n        fmri_rest_surf_files=[PosixPath(\'...\')],\n        qc_file=PosixPath(\'...\'),\n        connectivity_files=[PosixPath(\'...\')],\n    )\n    '
     inputs: Bunch(
       t1_file: PosixPath('/tmp/brainprep-data/rawdata/sub-01/ses-00/anat/sub-01_ses-00_T1w.nii.gz')
       func_files: [PosixPath('/tmp/brainprep-data/rawdata/sub-01/ses-00/func/sub-01_ses-00_task-ArchiStandard_dir-pa_bold.nii.gz')]
@@ -974,12 +978,12 @@ Bunch(
       connectivity_files: [PosixPath('/tmp/brainprep-fmriprep/derivatives/fmriprep/subjects/sub-01/ses-00/figures/sub-01_ses-00_task-rest_run-16425_space-MNI152NLin2009cAsym_res-2_atlas-schaefer200_desc-correlation_connectivity.tsv')]
     )
     runtime: Bunch(
-      start: '2026-12-01 14:16:15.769797'
-      end: '2026-12-01 14:16:15.870651'
-      execution_time: 2.8015e-05
+      start: '2026-12-08 15:22:41.583136'
+      end: '2026-12-08 15:22:41.684710'
+      execution_time: 2.8215e-05
       brainprep_version: '2.2.0.dev'
       platform: 'Linux-7.0.0-1020-azure-x86_64-with-glibc2.43'
-      hostname: 'runnervm3lb7s'
+      hostname: 'runnervm5g69j'
     )
     config: Bunch(
       verbose: True
@@ -997,7 +1001,7 @@ Bunch(
   )
   step2: Bunch(
     module: 'brainprep.interfaces.fmriprep.fmriprep_workflow'
-    description: "\n    Compute fMRI prep-processing using fMRIPrep.\n\n    Parameters\n    ----------\n    t1_file : File\n        Path to the input T1w image file.\n    func_files : list[File]\n        Path to the input functional image files of one subject.\n    dataset_description_file : File\n        Path to the BIDS dataset description file.\n    freesurfer_dir : Directory\n        Path to an existing FreeSurfer subjects directory where the reconall\n        command has already been performed.\n    workspace_dir: Directory\n        Working directory with the workspace of the current processing, and\n        where subject specific data are symlinked.\n    output_dir : Directory\n        Directory where the prep-processing related outputs will be saved\n    entities : dict\n        A dictionary of parsed BIDS entities including modality.\n\n    Returns\n    -------\n    command : list[str]\n       Pre-processing command-line.\n    outputs : tuple[File | list[File]]\n        - mask_files : File - Brain masks in template spaces.\n        - fmri_image_files : list[File] - Pre-processed rfMRI volumes:\n          T1w and MNI152NLin2009cAsym.\n        - fmri_surf_files: File - Pre-processed rfMRI surfaces: fsnative\n          and fsLR23k.\n        - confounds_file : File - File with calculated confounds.\n        - qc_file : File - Visual report.\n\n    Raises\n    ------\n    ValueError\n        If the 'FREESURFER_HOME' environment variable is not defined.\n\n    Notes\n    -----\n    - Creates BIDS subject specific working directory using copy in\n      'rawdata' folder.\n    - Create FreeSurfer subject directory using copy in 'freesurfer' folder.\n    - To avoid paths that are too long and not allowed by FreeSurfer, use the\n      '/tmp' directory. To prevent data leakage, please bind '/tmp' to a\n      secure location.\n    - Store intermediate pre-processing outputs in 'work'.\n    - Use as many CPUs as available.\n    "
+    description: "\n    Compute fMRI prep-processing using fMRIPrep.\n\n    Parameters\n    ----------\n    t1_file : File\n        Path to the input T1w image file.\n    func_files : list[File]\n        Path to the input functional image files of one subject.\n    dataset_description_file : File\n        Path to the BIDS dataset description file.\n    freesurfer_dir : Directory\n        Path to an existing FreeSurfer subjects directory where the reconall\n        command has already been performed.\n    workspace_dir: Directory\n        Working directory with the workspace of the current processing, and\n        where subject specific data are symlinked.\n    output_dir : Directory\n        Directory where the prep-processing related outputs will be saved\n    entities : dict\n        A dictionary of parsed BIDS entities including modality.\n\n    Returns\n    -------\n    command : list[str]\n       Pre-processing command-line.\n    outputs : tuple[File | list[File]]\n        - mask_files : File - Brain masks in template spaces.\n        - fmri_image_files : list[File] - Pre-processed rfMRI volumes:\n          T1w and MNI152NLin2009cAsym.\n        - fmri_surf_files: File - Pre-processed rfMRI surfaces: fsnative\n          and fsLR23k.\n        - confounds_file : File - File with calculated confounds.\n        - qc_file : File - Visual report.\n\n    Raises\n    ------\n    ValueError\n        If the 'FREESURFER_HOME' environment variable is not defined or if\n        FreeSurfer SBM results are not available.\n\n    Notes\n    -----\n    - Creates BIDS subject specific working directory using copy in\n      'rawdata' folder.\n    - Create FreeSurfer subject directory using copy in 'freesurfer' folder.\n    - To avoid paths that are too long and not allowed by FreeSurfer, use the\n      '/tmp' directory. To prevent data leakage, please bind '/tmp' to a\n      secure location.\n    - Store intermediate pre-processing outputs in 'work'.\n    - Use as many CPUs as available.\n    "
     trace: 'brainprep.workflow.fmriprep.brainprep_fmriprep'
     inputs: Bunch(
       t1_file: PosixPath('/tmp/brainprep-data/rawdata/sub-01/ses-00/anat/sub-01_ses-00_T1w.nii.gz')
@@ -1009,15 +1013,15 @@ Bunch(
       entities: {'sub': '01', 'ses': '00', 'modality': 'T1w', 'mod': 'T1w', 'run': '28236'}
     )
     outputs: Bunch(
-      outputs: ([['cp', '-r', '/my/freesurfer/directory/sub-01/ses-00/run-28236', '/tmp/brainprep-fmriprep/derivatives/fmriprep/subjects/sub-01/ses-00/workspace/freesurfer/sub-01_ses-00'], ['fmriprep', '/tmp/brainprep-fmriprep/derivatives/fmriprep/subjects/sub-01/ses-00/workspace/rawdata', '/tmp/brainprep-fmriprep/derivatives/fmriprep/subjects', 'participant', '--notrack', '--random-seed', '42', '--skip-bids-validation', '--skull-strip-fixed-seed', '--omp-nthreads', '1', '--n-cpus', '4', '--stop-on-first-crash', '--fs-license-file', '/freesurfer/home/license.txt', '--fs-subjects-dir', '/tmp/brainprep-fmriprep/derivatives/fmriprep/subjects/sub-01/ses-00/workspace/freesurfer', '--fs-no-resume', '--work-dir', '/tmp/tmpyoutfv4k/work', '--level', 'full', '--force', 'bbr', 'syn-sdc', '--no-msm', '--cifti-output', '91k', '--output-spaces', 'T1w', 'MNI152NLin2009cAsym:res-2', 'fsnative', 'fsLR:den-32k', '--ignore', 'slicetiming', '--participant-label', '01', '-vv'], ['cp', '-r', '/tmp/tmpyoutfv4k/work', '/tmp/brainprep-fmriprep/derivatives/fmriprep/subjects/sub-01/ses-00/workspace'], ['rm', '-r', '/tmp/tmpyoutfv4k']], ([[[PosixPath('/tmp/brainprep-fmriprep/derivatives/fmriprep/subjects/sub-01/ses-00/func/sub-01_ses-00_task-ArchiStandard_dir-pa_space-T1w_desc-brain_mask.nii.gz'), PosixPath('/tmp/brainprep-fmriprep/derivatives/fmriprep/subjects/sub-01/ses-00/func/sub-01_ses-00_task-ArchiStandard_dir-pa_space-MNI152NLin2009cAsym_res-2_desc-brain_mask.nii.gz')], [PosixPath('/tmp/brainprep-fmriprep/derivatives/fmriprep/subjects/sub-01/ses-00/func/sub-01_ses-00_task-ArchiStandard_dir-pa_space-T1w_desc-preproc_bold.nii.gz'), PosixPath('/tmp/brainprep-fmriprep/derivatives/fmriprep/subjects/sub-01/ses-00/func/sub-01_ses-00_task-ArchiStandard_dir-pa_space-MNI152NLin2009cAsym_res-2_desc-preproc_bold.nii.gz')], [(PosixPath('/tmp/brainprep-fmriprep/derivatives/fmriprep/subjects/sub-01/ses-00/func/sub-01_ses-00_task-ArchiStandard_dir-pa_hemi-L_space-fsnative_bold.func.gii'),), (PosixPath('/tmp/brainprep-fmriprep/derivatives/fmriprep/subjects/sub-01/ses-00/func/sub-01_ses-00_task-ArchiStandard_dir-pa_hemi-R_space-fsnative_bold.func.gii'),), (PosixPath('/tmp/brainprep-fmriprep/derivatives/fmriprep/subjects/sub-01/ses-00/func/sub-01_ses-00_task-ArchiStandard_dir-pa_space-fsLR_den-91k_bold.dtseries.nii'),)], PosixPath('/tmp/brainprep-fmriprep/derivatives/fmriprep/subjects/sub-01/ses-00/func/sub-01_ses-00_task-ArchiStandard_dir-pa_desc-confounds_timeseries.tsv')]], PosixPath('/tmp/brainprep-fmriprep/derivatives/fmriprep/subjects/sub-01.html')))
+      outputs: ([['cp', '-r', '/my/freesurfer/directory/sub-01/ses-00/run-28236', '/tmp/brainprep-fmriprep/derivatives/fmriprep/subjects/sub-01/ses-00/workspace/freesurfer/sub-01_ses-00'], ['fmriprep', '/tmp/brainprep-fmriprep/derivatives/fmriprep/subjects/sub-01/ses-00/workspace/rawdata', '/tmp/brainprep-fmriprep/derivatives/fmriprep/subjects', 'participant', '--notrack', '--random-seed', '42', '--skip-bids-validation', '--skull-strip-fixed-seed', '--omp-nthreads', '1', '--n-cpus', '4', '--stop-on-first-crash', '--fs-license-file', 'FREESURFER_HOME/license.txt', '--fs-subjects-dir', '/tmp/brainprep-fmriprep/derivatives/fmriprep/subjects/sub-01/ses-00/workspace/freesurfer', '--fs-no-resume', '--work-dir', '/tmp/tmp_1l6zt1h/work', '--level', 'full', '--force', 'bbr', 'syn-sdc', '--no-msm', '--cifti-output', '91k', '--output-spaces', 'T1w', 'MNI152NLin2009cAsym:res-2', 'fsnative', 'fsLR:den-32k', '--ignore', 'slicetiming', '--participant-label', '01', '-vv'], ['cp', '-r', '/tmp/tmp_1l6zt1h/work', '/tmp/brainprep-fmriprep/derivatives/fmriprep/subjects/sub-01/ses-00/workspace'], ['rm', '-r', '/tmp/tmp_1l6zt1h']], ([[[PosixPath('/tmp/brainprep-fmriprep/derivatives/fmriprep/subjects/sub-01/ses-00/func/sub-01_ses-00_task-ArchiStandard_dir-pa_space-T1w_desc-brain_mask.nii.gz'), PosixPath('/tmp/brainprep-fmriprep/derivatives/fmriprep/subjects/sub-01/ses-00/func/sub-01_ses-00_task-ArchiStandard_dir-pa_space-MNI152NLin2009cAsym_res-2_desc-brain_mask.nii.gz')], [PosixPath('/tmp/brainprep-fmriprep/derivatives/fmriprep/subjects/sub-01/ses-00/func/sub-01_ses-00_task-ArchiStandard_dir-pa_space-T1w_desc-preproc_bold.nii.gz'), PosixPath('/tmp/brainprep-fmriprep/derivatives/fmriprep/subjects/sub-01/ses-00/func/sub-01_ses-00_task-ArchiStandard_dir-pa_space-MNI152NLin2009cAsym_res-2_desc-preproc_bold.nii.gz')], [(PosixPath('/tmp/brainprep-fmriprep/derivatives/fmriprep/subjects/sub-01/ses-00/func/sub-01_ses-00_task-ArchiStandard_dir-pa_hemi-L_space-fsnative_bold.func.gii'),), (PosixPath('/tmp/brainprep-fmriprep/derivatives/fmriprep/subjects/sub-01/ses-00/func/sub-01_ses-00_task-ArchiStandard_dir-pa_hemi-R_space-fsnative_bold.func.gii'),), (PosixPath('/tmp/brainprep-fmriprep/derivatives/fmriprep/subjects/sub-01/ses-00/func/sub-01_ses-00_task-ArchiStandard_dir-pa_space-fsLR_den-91k_bold.dtseries.nii'),)], PosixPath('/tmp/brainprep-fmriprep/derivatives/fmriprep/subjects/sub-01/ses-00/func/sub-01_ses-00_task-ArchiStandard_dir-pa_desc-confounds_timeseries.tsv')]], PosixPath('/tmp/brainprep-fmriprep/derivatives/fmriprep/subjects/sub-01.html')))
     )
     runtime: Bunch(
-      start: '2026-12-01 14:16:15.775959'
-      end: '2026-12-01 14:16:15.850535'
-      execution_time: 2.0715555555555556e-05
+      start: '2026-12-08 15:22:41.589216'
+      end: '2026-12-08 15:22:41.664642'
+      execution_time: 2.0951666666666668e-05
       brainprep_version: '2.2.0.dev'
       platform: 'Linux-7.0.0-1020-azure-x86_64-with-glibc2.43'
-      hostname: 'runnervm3lb7s'
+      hostname: 'runnervm5g69j'
     )
     config: Bunch(
       verbose: True
@@ -1059,12 +1063,12 @@ Bunch(
       outputs: (PosixPath('/tmp/brainprep-fmriprep/derivatives/fmriprep/subjects/sub-01/ses-00/figures/sub-01_ses-00_task-rest_run-16425_space-MNI152NLin2009cAsym_res-2_atlas-schaefer200_desc-correlation_connectivity.tsv'),)
     )
     runtime: Bunch(
-      start: '2026-12-01 14:16:15.860713'
-      end: '2026-12-01 14:16:15.864038'
-      execution_time: 9.23611111111111e-07
+      start: '2026-12-08 15:22:41.675197'
+      end: '2026-12-08 15:22:41.678406'
+      execution_time: 8.91388888888889e-07
       brainprep_version: '2.2.0.dev'
       platform: 'Linux-7.0.0-1020-azure-x86_64-with-glibc2.43'
-      hostname: 'runnervm3lb7s'
+      hostname: 'runnervm5g69j'
     )
     config: Bunch(
       verbose: True
@@ -1094,12 +1098,12 @@ Bunch(
       outputs: (PosixPath('/tmp/brainprep-fmriprep/derivatives/fmriprep/subjects/sub-01/ses-00/figures/sub-01_ses-00_task-rest_run-16425_space-MNI152NLin2009cAsym_res-2_atlas-schaefer200_desc-correlation_connectivity.png'),)
     )
     runtime: Bunch(
-      start: '2026-12-01 14:16:15.868101'
-      end: '2026-12-01 14:16:15.870021'
-      execution_time: 5.333333333333333e-07
+      start: '2026-12-08 15:22:41.681942'
+      end: '2026-12-08 15:22:41.683938'
+      execution_time: 5.544444444444444e-07
       brainprep_version: '2.2.0.dev'
       platform: 'Linux-7.0.0-1020-azure-x86_64-with-glibc2.43'
-      hostname: 'runnervm3lb7s'
+      hostname: 'runnervm5g69j'
     )
     config: Bunch(
       verbose: True
@@ -1167,7 +1171,7 @@ In practice, this means that once the CLI has produced the appropriate
 instructions, you can simply copy and run them inside the container to
 achieve the intended results. You can find the BrainPrep images on Docker
 Hub: <a class="reference external" href="https://hub.docker.com/u/neurospin">Neurospin Docker Hub</a>.</p>
-<p class="sphx-glr-timing"><strong>Total running time of the script:</strong> (0 minutes 0.551 seconds)</p>
+<p class="sphx-glr-timing"><strong>Total running time of the script:</strong> (0 minutes 0.518 seconds)</p>
 <p><strong>Estimated memory usage:</strong>  116 MB</p>
 <div class="sphx-glr-footer sphx-glr-footer-example docutils container" id="sphx-glr-download-auto-examples-workflows-plot-fmriprep-py">
 <div class="sphx-glr-download sphx-glr-download-jupyter docutils container">

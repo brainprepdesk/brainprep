@@ -348,6 +348,7 @@
 <li class="toctree-l3"><a class="reference internal" href="../../modules/generated/brainprep.interfaces.freesurfer.reconall_localgi.html">brainprep.interfaces.freesurfer.reconall_localgi</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../../modules/generated/brainprep.interfaces.freesurfer.reconall_longitudinal.html">brainprep.interfaces.freesurfer.reconall_longitudinal</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../../modules/generated/brainprep.interfaces.freesurfer.reconall_projection.html">brainprep.interfaces.freesurfer.reconall_projection</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../modules/generated/brainprep.interfaces.freesurfer.reconall_session_summary.html">brainprep.interfaces.freesurfer.reconall_session_summary</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../../modules/generated/brainprep.interfaces.freesurfer.reconall_summary.html">brainprep.interfaces.freesurfer.reconall_summary</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../../modules/generated/brainprep.interfaces.freesurfer.reconall_surfreg.html">brainprep.interfaces.freesurfer.reconall_surfreg</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../../modules/generated/brainprep.interfaces.freesurfer.reconall_tissues.html">brainprep.interfaces.freesurfer.reconall_tissues</a></li>
@@ -457,6 +458,7 @@
 <li class="toctree-l3"><a class="reference internal" href="../../modules/generated/brainprep.interfaces.reconall_localgi.html">brainprep.interfaces.reconall_localgi</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../../modules/generated/brainprep.interfaces.reconall_longitudinal.html">brainprep.interfaces.reconall_longitudinal</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../../modules/generated/brainprep.interfaces.reconall_projection.html">brainprep.interfaces.reconall_projection</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../modules/generated/brainprep.interfaces.reconall_session_summary.html">brainprep.interfaces.reconall_session_summary</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../../modules/generated/brainprep.interfaces.reconall_summary.html">brainprep.interfaces.reconall_summary</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../../modules/generated/brainprep.interfaces.reconall_surfreg.html">brainprep.interfaces.reconall_surfreg</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../../modules/generated/brainprep.interfaces.reconall_tissues.html">brainprep.interfaces.reconall_tissues</a></li>
@@ -550,6 +552,7 @@
 <li class="toctree-l3"><a class="reference internal" href="../../modules/generated/brainprep.utils.print_subtitle.html">brainprep.utils.print_subtitle</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../../modules/generated/brainprep.utils.print_title.html">brainprep.utils.print_title</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../../modules/generated/brainprep.utils.print_warn.html">brainprep.utils.print_warn</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../modules/generated/brainprep.utils.process_cpu_count.html">brainprep.utils.process_cpu_count</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../../modules/generated/brainprep.utils.sbref_from_file.html">brainprep.utils.sbref_from_file</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../../modules/generated/brainprep.utils.sidecar_from_file.html">brainprep.utils.sidecar_from_file</a></li>
 </ul>
@@ -563,6 +566,7 @@
 <li class="toctree-l3"><a class="reference internal" href="../../modules/generated/brainprep.utils.utils.find_stack_level.html">brainprep.utils.utils.find_stack_level</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../../modules/generated/brainprep.utils.utils.make_run_id.html">brainprep.utils.utils.make_run_id</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../../modules/generated/brainprep.utils.utils.parse_bids_keys.html">brainprep.utils.utils.parse_bids_keys</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../modules/generated/brainprep.utils.utils.process_cpu_count.html">brainprep.utils.utils.process_cpu_count</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../../modules/generated/brainprep.utils.utils.sbref_from_file.html">brainprep.utils.utils.sbref_from_file</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../../modules/generated/brainprep.utils.utils.sidecar_from_file.html">brainprep.utils.utils.sidecar_from_file</a></li>
 </ul>
@@ -940,12 +944,12 @@ Bunch(
       iqm_files: [PosixPath('/tmp/brainprep-qa/derivatives/quality_assurance/sub-01/ses-00/anat/sub-01_ses-00_T1w.json'), PosixPath('/tmp/brainprep-qa/derivatives/quality_assurance/sub-01/ses-00/func/sub-01_ses-00_task-ArchiStandard_dir-pa_bold.json'), PosixPath('/tmp/brainprep-qa/derivatives/quality_assurance/sub-01/ses-00/dwi/sub-01_ses-00_dwi.json')]
     )
     runtime: Bunch(
-      start: '2026-12-01 14:16:10.424576'
-      end: '2026-12-01 14:16:10.435581'
-      execution_time: 3.0569444444444443e-06
+      start: '2026-12-08 15:22:34.064840'
+      end: '2026-12-08 15:22:34.074785'
+      execution_time: 2.7625000000000002e-06
       brainprep_version: '2.2.0.dev'
       platform: 'Linux-7.0.0-1020-azure-x86_64-with-glibc2.43'
-      hostname: 'runnervm3lb7s'
+      hostname: 'runnervm5g69j'
     )
     config: Bunch(
       verbose: True
@@ -974,12 +978,12 @@ Bunch(
       outputs: (['mriqc', '/tmp/brainprep-data/rawdata', '/tmp/brainprep-qa/derivatives/quality_assurance', 'participant', '-w', '/tmp/brainprep-qa/derivatives/quality_assurance/sub-01/ses-00/workspace', '--no-sub', '--no-datalad-get', '--notrack', '--participant-label', '01'], ([PosixPath('/tmp/brainprep-qa/derivatives/quality_assurance/sub-01/ses-00/anat/sub-01_ses-00_T1w.json'), PosixPath('/tmp/brainprep-qa/derivatives/quality_assurance/sub-01/ses-00/func/sub-01_ses-00_task-ArchiStandard_dir-pa_bold.json'), PosixPath('/tmp/brainprep-qa/derivatives/quality_assurance/sub-01/ses-00/dwi/sub-01_ses-00_dwi.json')],))
     )
     runtime: Bunch(
-      start: '2026-12-01 14:16:10.431393'
-      end: '2026-12-01 14:16:10.433765'
-      execution_time: 6.588888888888889e-07
+      start: '2026-12-08 15:22:34.070247'
+      end: '2026-12-08 15:22:34.072782'
+      execution_time: 7.041666666666667e-07
       brainprep_version: '2.2.0.dev'
       platform: 'Linux-7.0.0-1020-azure-x86_64-with-glibc2.43'
-      hostname: 'runnervm3lb7s'
+      hostname: 'runnervm5g69j'
     )
     config: Bunch(
       verbose: True
@@ -1076,12 +1080,12 @@ Bunch(
       iqm_files: [PosixPath('/tmp/brainprep-qa/derivatives/quality_assurance/sub-02/ses-00/anat/sub-02_ses-00_T1w.json'), PosixPath('/tmp/brainprep-qa/derivatives/quality_assurance/sub-02/ses-00/func/sub-02_ses-00_task-ArchiStandard_dir-pa_bold.json'), PosixPath('/tmp/brainprep-qa/derivatives/quality_assurance/sub-02/ses-00/dwi/sub-02_ses-00_dwi.json')]
     )
     runtime: Bunch(
-      start: '2026-12-01 14:16:10.444574'
-      end: '2026-12-01 14:16:10.454040'
-      execution_time: 2.6294444444444446e-06
+      start: '2026-12-08 15:22:34.083458'
+      end: '2026-12-08 15:22:34.091604'
+      execution_time: 2.2627777777777778e-06
       brainprep_version: '2.2.0.dev'
       platform: 'Linux-7.0.0-1020-azure-x86_64-with-glibc2.43'
-      hostname: 'runnervm3lb7s'
+      hostname: 'runnervm5g69j'
     )
     config: Bunch(
       verbose: True
@@ -1110,12 +1114,12 @@ Bunch(
       outputs: (['mriqc', '/tmp/brainprep-data/rawdata', '/tmp/brainprep-qa/derivatives/quality_assurance', 'participant', '-w', '/tmp/brainprep-qa/derivatives/quality_assurance/sub-02/ses-00/workspace', '--no-sub', '--no-datalad-get', '--notrack', '--participant-label', '02'], ([PosixPath('/tmp/brainprep-qa/derivatives/quality_assurance/sub-02/ses-00/anat/sub-02_ses-00_T1w.json'), PosixPath('/tmp/brainprep-qa/derivatives/quality_assurance/sub-02/ses-00/func/sub-02_ses-00_task-ArchiStandard_dir-pa_bold.json'), PosixPath('/tmp/brainprep-qa/derivatives/quality_assurance/sub-02/ses-00/dwi/sub-02_ses-00_dwi.json')],))
     )
     runtime: Bunch(
-      start: '2026-12-01 14:16:10.450545'
-      end: '2026-12-01 14:16:10.452528'
-      execution_time: 5.508333333333333e-07
+      start: '2026-12-08 15:22:34.087742'
+      end: '2026-12-08 15:22:34.089771'
+      execution_time: 5.636111111111111e-07
       brainprep_version: '2.2.0.dev'
       platform: 'Linux-7.0.0-1020-azure-x86_64-with-glibc2.43'
-      hostname: 'runnervm3lb7s'
+      hostname: 'runnervm5g69j'
     )
     config: Bunch(
       verbose: True
@@ -1207,12 +1211,12 @@ Bunch(
       iqm_files: [PosixPath('/tmp/brainprep-qa/derivatives/quality_assurance/group_T1w.tsv'), PosixPath('/tmp/brainprep-qa/derivatives/quality_assurance/group_bold.tsv'), PosixPath('/tmp/brainprep-qa/derivatives/quality_assurance/group_dwi.tsv')]
     )
     runtime: Bunch(
-      start: '2026-12-01 14:16:10.461240'
-      end: '2026-12-01 14:16:10.475246'
-      execution_time: 3.890555555555556e-06
+      start: '2026-12-08 15:22:34.098007'
+      end: '2026-12-08 15:22:34.109893'
+      execution_time: 3.3016666666666667e-06
       brainprep_version: '2.2.0.dev'
       platform: 'Linux-7.0.0-1020-azure-x86_64-with-glibc2.43'
-      hostname: 'runnervm3lb7s'
+      hostname: 'runnervm5g69j'
     )
     config: Bunch(
       verbose: True
@@ -1240,12 +1244,12 @@ Bunch(
       outputs: (['mriqc', '/tmp/brainprep-qa/rawdata', '/tmp/brainprep-qa/derivatives/quality_assurance', 'group', '--no-sub', '--no-datalad-get', '--notrack'], ([PosixPath('/tmp/brainprep-qa/derivatives/quality_assurance/group_T1w.tsv'), PosixPath('/tmp/brainprep-qa/derivatives/quality_assurance/group_bold.tsv'), PosixPath('/tmp/brainprep-qa/derivatives/quality_assurance/group_dwi.tsv')],))
     )
     runtime: Bunch(
-      start: '2026-12-01 14:16:10.465778'
-      end: '2026-12-01 14:16:10.467153'
-      execution_time: 3.819444444444444e-07
+      start: '2026-12-08 15:22:34.101239'
+      end: '2026-12-08 15:22:34.102620'
+      execution_time: 3.836111111111111e-07
       brainprep_version: '2.2.0.dev'
       platform: 'Linux-7.0.0-1020-azure-x86_64-with-glibc2.43'
-      hostname: 'runnervm3lb7s'
+      hostname: 'runnervm5g69j'
     )
     config: Bunch(
       verbose: True
@@ -1274,12 +1278,12 @@ Bunch(
       outputs: ([PosixPath('/tmp/brainprep-qa/derivatives/quality_assurance/group_T1w.tsv'), PosixPath('/tmp/brainprep-qa/derivatives/quality_assurance/group_bold.tsv'), PosixPath('/tmp/brainprep-qa/derivatives/quality_assurance/group_dwi.tsv')],)
     )
     runtime: Bunch(
-      start: '2026-12-01 14:16:10.472495'
-      end: '2026-12-01 14:16:10.474190'
-      execution_time: 4.708333333333333e-07
+      start: '2026-12-08 15:22:34.106786'
+      end: '2026-12-08 15:22:34.108625'
+      execution_time: 5.108333333333333e-07
       brainprep_version: '2.2.0.dev'
       platform: 'Linux-7.0.0-1020-azure-x86_64-with-glibc2.43'
-      hostname: 'runnervm3lb7s'
+      hostname: 'runnervm5g69j'
     )
     config: Bunch(
       verbose: True
@@ -1364,8 +1368,8 @@ In practice, this means that once the CLI has produced the appropriate
 instructions, you can simply copy and run them inside the container to
 achieve the intended results. You can find the BrainPrep images on Docker
 Hub: <a class="reference external" href="https://hub.docker.com/u/neurospin">Neurospin Docker Hub</a>.</p>
-<p class="sphx-glr-timing"><strong>Total running time of the script:</strong> (0 minutes 10.722 seconds)</p>
-<p><strong>Estimated memory usage:</strong>  608 MB</p>
+<p class="sphx-glr-timing"><strong>Total running time of the script:</strong> (0 minutes 16.852 seconds)</p>
+<p><strong>Estimated memory usage:</strong>  587 MB</p>
 <div class="sphx-glr-footer sphx-glr-footer-example docutils container" id="sphx-glr-download-auto-examples-workflows-plot-quality-assurance-py">
 <div class="sphx-glr-download sphx-glr-download-jupyter docutils container">
 <p><a class="reference download internal" download="" href="../../_downloads/9ac6428d4ef34797b64caa815d028589/plot_quality_assurance.ipynb"><code class="xref download docutils literal notranslate"><span class="pre">Download</span> <span class="pre">Jupyter</span> <span class="pre">notebook:</span> <span class="pre">plot_quality_assurance.ipynb</span></code></a></p>

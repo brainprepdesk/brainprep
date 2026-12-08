@@ -144,12 +144,12 @@ Now let's generate the RST report.
           val: 1
         )
         runtime: Bunch(
-          start: '2026-12-01 14:15:55.246821'
-          end: '2026-12-01 14:15:55.246850'
-          execution_time: 8.055555555555556e-09
+          start: '2026-12-08 15:22:11.647559'
+          end: '2026-12-08 15:22:11.647577'
+          execution_time: 5e-09
           brainprep_version: '2.2.0.dev'
           platform: 'Linux-7.0.0-1020-azure-x86_64-with-glibc2.43'
-          hostname: 'runnervm3lb7s'
+          hostname: 'runnervm5g69j'
         )
         config: Bunch(
           verbose: True
@@ -181,12 +181,12 @@ Now let's generate the RST report.
           val: 4
         )
         runtime: Bunch(
-          start: '2026-12-01 14:15:55.256057'
-          end: '2026-12-01 14:15:55.261463'
-          execution_time: 1.5016666666666668e-06
+          start: '2026-12-08 15:22:11.655725'
+          end: '2026-12-08 15:22:11.658619'
+          execution_time: 8.038888888888888e-07
           brainprep_version: '2.2.0.dev'
           platform: 'Linux-7.0.0-1020-azure-x86_64-with-glibc2.43'
-          hostname: 'runnervm3lb7s'
+          hostname: 'runnervm5g69j'
         )
         config: Bunch(
           verbose: True
@@ -212,12 +212,12 @@ Now let's generate the RST report.
           val2: 4
         )
         runtime: Bunch(
-          start: '2026-12-01 14:15:55.261402'
-          end: '2026-12-01 14:15:55.261414'
-          execution_time: 3.3333333333333334e-09
+          start: '2026-12-08 15:22:11.658577'
+          end: '2026-12-08 15:22:11.658591'
+          execution_time: 3.8888888888888884e-09
           brainprep_version: '2.2.0.dev'
           platform: 'Linux-7.0.0-1020-azure-x86_64-with-glibc2.43'
-          hostname: 'runnervm3lb7s'
+          hostname: 'runnervm5g69j'
         )
         config: Bunch(
           verbose: True
@@ -241,7 +241,7 @@ Now let's generate the RST report.
 
 .. rst-class:: sphx-glr-timing
 
-   **Total running time of the script:** (0 minutes 0.419 seconds)
+   **Total running time of the script:** (0 minutes 0.373 seconds)
 
 **Estimated memory usage:**  117 MB
 

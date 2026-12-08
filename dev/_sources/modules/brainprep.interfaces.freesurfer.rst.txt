@@ -30,6 +30,7 @@ Functions
     reconall_localgi
     reconall_longitudinal
     reconall_projection
+    reconall_session_summary
     reconall_summary
     reconall_surfreg
     reconall_tissues

@@ -348,6 +348,7 @@
 <li class="toctree-l3"><a class="reference internal" href="../../modules/generated/brainprep.interfaces.freesurfer.reconall_localgi.html">brainprep.interfaces.freesurfer.reconall_localgi</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../../modules/generated/brainprep.interfaces.freesurfer.reconall_longitudinal.html">brainprep.interfaces.freesurfer.reconall_longitudinal</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../../modules/generated/brainprep.interfaces.freesurfer.reconall_projection.html">brainprep.interfaces.freesurfer.reconall_projection</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../modules/generated/brainprep.interfaces.freesurfer.reconall_session_summary.html">brainprep.interfaces.freesurfer.reconall_session_summary</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../../modules/generated/brainprep.interfaces.freesurfer.reconall_summary.html">brainprep.interfaces.freesurfer.reconall_summary</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../../modules/generated/brainprep.interfaces.freesurfer.reconall_surfreg.html">brainprep.interfaces.freesurfer.reconall_surfreg</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../../modules/generated/brainprep.interfaces.freesurfer.reconall_tissues.html">brainprep.interfaces.freesurfer.reconall_tissues</a></li>
@@ -457,6 +458,7 @@
 <li class="toctree-l3"><a class="reference internal" href="../../modules/generated/brainprep.interfaces.reconall_localgi.html">brainprep.interfaces.reconall_localgi</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../../modules/generated/brainprep.interfaces.reconall_longitudinal.html">brainprep.interfaces.reconall_longitudinal</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../../modules/generated/brainprep.interfaces.reconall_projection.html">brainprep.interfaces.reconall_projection</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../modules/generated/brainprep.interfaces.reconall_session_summary.html">brainprep.interfaces.reconall_session_summary</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../../modules/generated/brainprep.interfaces.reconall_summary.html">brainprep.interfaces.reconall_summary</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../../modules/generated/brainprep.interfaces.reconall_surfreg.html">brainprep.interfaces.reconall_surfreg</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../../modules/generated/brainprep.interfaces.reconall_tissues.html">brainprep.interfaces.reconall_tissues</a></li>
@@ -550,6 +552,7 @@
 <li class="toctree-l3"><a class="reference internal" href="../../modules/generated/brainprep.utils.print_subtitle.html">brainprep.utils.print_subtitle</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../../modules/generated/brainprep.utils.print_title.html">brainprep.utils.print_title</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../../modules/generated/brainprep.utils.print_warn.html">brainprep.utils.print_warn</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../modules/generated/brainprep.utils.process_cpu_count.html">brainprep.utils.process_cpu_count</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../../modules/generated/brainprep.utils.sbref_from_file.html">brainprep.utils.sbref_from_file</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../../modules/generated/brainprep.utils.sidecar_from_file.html">brainprep.utils.sidecar_from_file</a></li>
 </ul>
@@ -563,6 +566,7 @@
 <li class="toctree-l3"><a class="reference internal" href="../../modules/generated/brainprep.utils.utils.find_stack_level.html">brainprep.utils.utils.find_stack_level</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../../modules/generated/brainprep.utils.utils.make_run_id.html">brainprep.utils.utils.make_run_id</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../../modules/generated/brainprep.utils.utils.parse_bids_keys.html">brainprep.utils.utils.parse_bids_keys</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../modules/generated/brainprep.utils.utils.process_cpu_count.html">brainprep.utils.utils.process_cpu_count</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../../modules/generated/brainprep.utils.utils.sbref_from_file.html">brainprep.utils.utils.sbref_from_file</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../../modules/generated/brainprep.utils.utils.sidecar_from_file.html">brainprep.utils.utils.sidecar_from_file</a></li>
 </ul>
@@ -794,7 +798,7 @@ number of IQMs, we display only a selected subset here.</p>
 <span class="n">sns</span><span class="o">.</span><span class="n">pairplot</span><span class="p">(</span><a href="https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.html#pandas.DataFrame" title="pandas.DataFrame" class="sphx-glr-backref-module-pandas sphx-glr-backref-type-py-class sphx-glr-backref-instance"><span class="n">iqms_scaled</span></a><span class="p">[</span><a href="https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.Index.html#pandas.Index" title="pandas.Index" class="sphx-glr-backref-module-pandas sphx-glr-backref-type-py-class sphx-glr-backref-instance"><span class="n">iqms_scaled</span><span class="o">.</span><span class="n">columns</span></a><span class="p">[</span><span class="o">-</span><span class="mi">2</span><span class="p">:]])</span>
 </pre></div>
 </div>
-<img src="../../_images/sphx_glr_plot_iqms_001.png" srcset="../../_images/sphx_glr_plot_iqms_001.png" alt="plot iqms" class = "sphx-glr-single-img"/><div class="sphx-glr-script-out highlight-none notranslate"><div class="highlight"><pre><span></span>&lt;seaborn.axisgrid.PairGrid object at 0x7d7b37e69610&gt;
+<img src="../../_images/sphx_glr_plot_iqms_001.png" srcset="../../_images/sphx_glr_plot_iqms_001.png" alt="plot iqms" class = "sphx-glr-single-img"/><div class="sphx-glr-script-out highlight-none notranslate"><div class="highlight"><pre><span></span>&lt;seaborn.axisgrid.PairGrid object at 0x729e46f66360&gt;
 </pre></div>
 </div>
 <p>Interesting patterns emerge in the scatterplots: several IQMs show
@@ -886,8 +890,8 @@ more interpretable, lower‑dimensional representation of the data.</p>
 <img src="../../_images/sphx_glr_plot_iqms_002.png" srcset="../../_images/sphx_glr_plot_iqms_002.png" alt="plot iqms" class = "sphx-glr-single-img"/><div class="sphx-glr-script-out highlight-none notranslate"><div class="highlight"><pre><span></span>&lt;Axes: &gt;
 </pre></div>
 </div>
-<p class="sphx-glr-timing"><strong>Total running time of the script:</strong> (0 minutes 1.248 seconds)</p>
-<p><strong>Estimated memory usage:</strong>  130 MB</p>
+<p class="sphx-glr-timing"><strong>Total running time of the script:</strong> (0 minutes 1.096 seconds)</p>
+<p><strong>Estimated memory usage:</strong>  131 MB</p>
 <div class="sphx-glr-footer sphx-glr-footer-example docutils container" id="sphx-glr-download-auto-examples-tutorials-plot-iqms-py">
 <div class="sphx-glr-download sphx-glr-download-jupyter docutils container">
 <p><a class="reference download internal" download="" href="../../_downloads/edc123aa3816eed79ebd9a31d8af76ef/plot_iqms.ipynb"><code class="xref download docutils literal notranslate"><span class="pre">Download</span> <span class="pre">Jupyter</span> <span class="pre">notebook:</span> <span class="pre">plot_iqms.ipynb</span></code></a></p>

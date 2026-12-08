@@ -49,6 +49,7 @@ Functions
     print_subtitle
     print_title
     print_warn
+    process_cpu_count
     sbref_from_file
     sidecar_from_file
 
