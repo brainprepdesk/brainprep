@@ -11,6 +11,7 @@ Module that contains some utility functions.
 """
 
 import inspect
+import os
 import re
 import uuid
 from pathlib import Path
@@ -566,3 +567,27 @@ def find_first_occurrence(
     raise ValueError(
         f"Unable to find target '{target}' in parents of {input_file}"
     )
+
+
+def process_cpu_count() -> int | None:
+    """
+    Return the number of logical CPUs usable by the current process.
+
+    Backports Python 3.13's ``os.process_cpu_count()`` for Python 3.12 and
+    earlier. On Linux systems with cgroup or taskset restrictions (such as
+    Slurm HPC clusters using ``task/cgroup``), this returns the number of
+    allocated cores rather than the total physical cores on the host node.
+
+    Returns
+    -------
+    int | None
+        The number of logical CPUs available to the calling
+        process, or ``None`` if the count cannot be determined.
+    """
+    if hasattr(os, "process_cpu_count"):
+        return os.process_cpu_count()
+
+    if hasattr(os, "sched_getaffinity"):
+        return len(os.sched_getaffinity(0))
+
+    return os.cpu_count()

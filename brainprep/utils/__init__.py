@@ -31,6 +31,7 @@ from .utils import (
     find_stack_level,
     make_run_id,
     parse_bids_keys,
+    process_cpu_count,
     sbref_from_file,
     sidecar_from_file,
 )
@@ -54,6 +55,7 @@ __all__ = [
     "print_subtitle",
     "print_title",
     "print_warn",
+    "process_cpu_count",
     "sbref_from_file",
     "sidecar_from_file",
 ]

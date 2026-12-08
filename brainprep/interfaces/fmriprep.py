@@ -42,6 +42,7 @@ from ..typing import (
 )
 from ..utils import (
     print_warn,
+    process_cpu_count,
     sbref_from_file,
     sidecar_from_file,
 )
@@ -104,7 +105,8 @@ def fmriprep_workflow(
     Raises
     ------
     ValueError
-        If the 'FREESURFER_HOME' environment variable is not defined.
+        If the 'FREESURFER_HOME' environment variable is not defined or if
+        FreeSurfer SBM results are not available.
 
     Notes
     -----
@@ -150,6 +152,10 @@ def fmriprep_workflow(
         f"ses-{session}" /
         f"run-{run}"
     )
+    if not fssubject_dir.is_dir():
+        raise ValueError(
+            f"Can't find FreeSurfer SBM: {fssubject_dir}."
+        )
     fssubject_local_dir = (
         work_freesurfer_dir /
         f"sub-{subject}_ses-{session}"
@@ -266,7 +272,7 @@ def fmriprep_workflow(
             "--skip-bids-validation",
             "--skull-strip-fixed-seed",
             "--omp-nthreads", "1",
-            "--n-cpus", str(os.cpu_count()),
+            "--n-cpus", str(process_cpu_count()),
             "--stop-on-first-crash",
             "--fs-license-file", str(fshome_dir / "license.txt"),
             "--fs-subjects-dir", str(work_freesurfer_dir),
