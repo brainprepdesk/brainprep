@@ -27,6 +27,10 @@ from nilearn.connectome import ConnectivityMeasure
 from nilearn.interfaces.fmriprep import load_confounds
 from nilearn.maskers import NiftiLabelsMasker
 
+from ..config import (
+    DEFAULT_OPTIONS,
+    brainprep_options,
+)
 from ..decorators import (
     CoerceparamsHook,
     CommandLineWrapperHook,
@@ -132,6 +136,10 @@ def fmriprep_workflow(
         "'/tmp' to a secure location. Current temporary directory: "
         f"{tmp_dir}."
     )
+
+    opts = brainprep_options.get()
+    dryrun = opts.get("dryrun", DEFAULT_OPTIONS["dryrun"])
+
     for path in (
             anat_dir,
             func_dir,
@@ -139,8 +147,13 @@ def fmriprep_workflow(
             work_tmp_dir,
         ):
         path.mkdir(parents=True, exist_ok=True)
+
     subject, session, run = entities["sub"], entities["ses"], entities["run"]
-    fshome_dir = os.getenv("FREESURFER_HOME")
+    fshome_dir = (
+        "FREESURFER_HOME"
+        if dryrun
+        else os.getenv("FREESURFER_HOME")
+    )
     if fshome_dir is None:
         raise ValueError(
             "You must define the 'FREESURFER_HOME' environment variable."
@@ -152,7 +165,7 @@ def fmriprep_workflow(
         f"ses-{session}" /
         f"run-{run}"
     )
-    if not fssubject_dir.is_dir():
+    if not dryrun and not fssubject_dir.is_dir():
         raise ValueError(
             f"Can't find FreeSurfer SBM: {fssubject_dir}."
         )
