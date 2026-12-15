@@ -69,7 +69,7 @@ variable "target_configs" {
             extra_labels = {
                 "com.brainprep.ants.version" = "${ANTS_VERSION}"
             }
-            tag = "ant"
+            tag = "ants"
         }
         "morphologist-installer": {
             stage = "morphologist-installer"
@@ -230,6 +230,20 @@ variable "target_configs" {
                 "com.brainprep.cat12.version" = "${CAT12_VERSION}"
             }
             tag = "vbm"
+        }
+        "brainprep-sbm" = {
+            dockerfile = "Dockerfile.sbm"
+            contexts = {
+                base = "target:base"
+                freesurfer-installer = "target:freesurfer-installer"
+            }
+            extra_args = {
+                BASE_IMAGE = "base"
+            }
+            extra_labels = {
+                "com.brainprep.freesurfer.version" = "${FREESURFER_VERSION}"
+            }
+            tag = "sbm"
         }
         "brainprep-dmriprep" = {
             dockerfile = "Dockerfile.dmriprep"
