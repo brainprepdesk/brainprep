@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:27.312** total execution time for 7 files **from auto_examples/workflows**:
+**00:24.600** total execution time for 7 files **from auto_examples/workflows**:
 
 .. container::
 
@@ -33,23 +33,23 @@ Computation times
      - Time
      - Mem (MB)
    * - :ref:`sphx_glr_auto_examples_workflows_plot_quality_assurance.py` (``plot_quality_assurance.py``)
-     - 00:16.852
-     - 587.2
-   * - :ref:`sphx_glr_auto_examples_workflows_plot_sbm.py` (``plot_sbm.py``)
-     - 00:04.176
-     - 145.0
+     - 00:15.928
+     - 577.9
    * - :ref:`sphx_glr_auto_examples_workflows_plot_defacing.py` (``plot_defacing.py``)
-     - 00:03.939
-     - 150.4
+     - 00:03.198
+     - 150.6
+   * - :ref:`sphx_glr_auto_examples_workflows_plot_sbm.py` (``plot_sbm.py``)
+     - 00:02.970
+     - 145.1
    * - :ref:`sphx_glr_auto_examples_workflows_plot_quasiraw.py` (``plot_quasiraw.py``)
-     - 00:00.727
-     - 116.2
-   * - :ref:`sphx_glr_auto_examples_workflows_plot_vbm.py` (``plot_vbm.py``)
-     - 00:00.580
-     - 116.2
+     - 00:00.902
+     - 116.4
    * - :ref:`sphx_glr_auto_examples_workflows_plot_fmriprep.py` (``plot_fmriprep.py``)
-     - 00:00.518
-     - 116.2
+     - 00:00.595
+     - 116.3
+   * - :ref:`sphx_glr_auto_examples_workflows_plot_vbm.py` (``plot_vbm.py``)
+     - 00:00.578
+     - 116.3
    * - :ref:`sphx_glr_auto_examples_workflows_plot_sulcirec.py` (``plot_sulcirec.py``)
-     - 00:00.518
-     - 116.2
+     - 00:00.429
+     - 116.3

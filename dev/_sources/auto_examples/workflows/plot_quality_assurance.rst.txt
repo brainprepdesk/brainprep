@@ -292,9 +292,9 @@ to actually run each step and generate results on disk.
           iqm_files: [PosixPath('/tmp/brainprep-qa/derivatives/quality_assurance/sub-01/ses-00/anat/sub-01_ses-00_T1w.json'), PosixPath('/tmp/brainprep-qa/derivatives/quality_assurance/sub-01/ses-00/func/sub-01_ses-00_task-ArchiStandard_dir-pa_bold.json'), PosixPath('/tmp/brainprep-qa/derivatives/quality_assurance/sub-01/ses-00/dwi/sub-01_ses-00_dwi.json')]
         )
         runtime: Bunch(
-          start: '2026-12-08 15:22:34.064840'
-          end: '2026-12-08 15:22:34.074785'
-          execution_time: 2.7625000000000002e-06
+          start: '2026-12-15 07:29:06.016889'
+          end: '2026-12-15 07:29:06.029756'
+          execution_time: 3.5741666666666666e-06
           brainprep_version: '2.2.0.dev'
           platform: 'Linux-7.0.0-1020-azure-x86_64-with-glibc2.43'
           hostname: 'runnervm5g69j'
@@ -326,9 +326,9 @@ to actually run each step and generate results on disk.
           outputs: (['mriqc', '/tmp/brainprep-data/rawdata', '/tmp/brainprep-qa/derivatives/quality_assurance', 'participant', '-w', '/tmp/brainprep-qa/derivatives/quality_assurance/sub-01/ses-00/workspace', '--no-sub', '--no-datalad-get', '--notrack', '--participant-label', '01'], ([PosixPath('/tmp/brainprep-qa/derivatives/quality_assurance/sub-01/ses-00/anat/sub-01_ses-00_T1w.json'), PosixPath('/tmp/brainprep-qa/derivatives/quality_assurance/sub-01/ses-00/func/sub-01_ses-00_task-ArchiStandard_dir-pa_bold.json'), PosixPath('/tmp/brainprep-qa/derivatives/quality_assurance/sub-01/ses-00/dwi/sub-01_ses-00_dwi.json')],))
         )
         runtime: Bunch(
-          start: '2026-12-08 15:22:34.070247'
-          end: '2026-12-08 15:22:34.072782'
-          execution_time: 7.041666666666667e-07
+          start: '2026-12-15 07:29:06.024572'
+          end: '2026-12-15 07:29:06.027496'
+          execution_time: 8.122222222222222e-07
           brainprep_version: '2.2.0.dev'
           platform: 'Linux-7.0.0-1020-azure-x86_64-with-glibc2.43'
           hostname: 'runnervm5g69j'
@@ -428,9 +428,9 @@ to actually run each step and generate results on disk.
           iqm_files: [PosixPath('/tmp/brainprep-qa/derivatives/quality_assurance/sub-02/ses-00/anat/sub-02_ses-00_T1w.json'), PosixPath('/tmp/brainprep-qa/derivatives/quality_assurance/sub-02/ses-00/func/sub-02_ses-00_task-ArchiStandard_dir-pa_bold.json'), PosixPath('/tmp/brainprep-qa/derivatives/quality_assurance/sub-02/ses-00/dwi/sub-02_ses-00_dwi.json')]
         )
         runtime: Bunch(
-          start: '2026-12-08 15:22:34.083458'
-          end: '2026-12-08 15:22:34.091604'
-          execution_time: 2.2627777777777778e-06
+          start: '2026-12-15 07:29:06.040031'
+          end: '2026-12-15 07:29:06.051088'
+          execution_time: 3.071388888888889e-06
           brainprep_version: '2.2.0.dev'
           platform: 'Linux-7.0.0-1020-azure-x86_64-with-glibc2.43'
           hostname: 'runnervm5g69j'
@@ -462,9 +462,9 @@ to actually run each step and generate results on disk.
           outputs: (['mriqc', '/tmp/brainprep-data/rawdata', '/tmp/brainprep-qa/derivatives/quality_assurance', 'participant', '-w', '/tmp/brainprep-qa/derivatives/quality_assurance/sub-02/ses-00/workspace', '--no-sub', '--no-datalad-get', '--notrack', '--participant-label', '02'], ([PosixPath('/tmp/brainprep-qa/derivatives/quality_assurance/sub-02/ses-00/anat/sub-02_ses-00_T1w.json'), PosixPath('/tmp/brainprep-qa/derivatives/quality_assurance/sub-02/ses-00/func/sub-02_ses-00_task-ArchiStandard_dir-pa_bold.json'), PosixPath('/tmp/brainprep-qa/derivatives/quality_assurance/sub-02/ses-00/dwi/sub-02_ses-00_dwi.json')],))
         )
         runtime: Bunch(
-          start: '2026-12-08 15:22:34.087742'
-          end: '2026-12-08 15:22:34.089771'
-          execution_time: 5.636111111111111e-07
+          start: '2026-12-15 07:29:06.046399'
+          end: '2026-12-15 07:29:06.049255'
+          execution_time: 7.933333333333333e-07
           brainprep_version: '2.2.0.dev'
           platform: 'Linux-7.0.0-1020-azure-x86_64-with-glibc2.43'
           hostname: 'runnervm5g69j'
@@ -545,7 +545,7 @@ to actually run each step and generate results on disk.
     /tmp/brainprep-qa/derivatives/quality_assurance/group_dwi.tsv
     __________________________________________________________________0.00s, 0.00min
     [title] - Group Level Quality Assurance done.
-    __________________________________________________________________0.01s, 0.00min
+    __________________________________________________________________0.02s, 0.00min
     Bunch(
       step1: Bunch(
         module: 'brainprep.workflow.quality_assurance.brainprep_group_quality_assurance'
@@ -559,9 +559,9 @@ to actually run each step and generate results on disk.
           iqm_files: [PosixPath('/tmp/brainprep-qa/derivatives/quality_assurance/group_T1w.tsv'), PosixPath('/tmp/brainprep-qa/derivatives/quality_assurance/group_bold.tsv'), PosixPath('/tmp/brainprep-qa/derivatives/quality_assurance/group_dwi.tsv')]
         )
         runtime: Bunch(
-          start: '2026-12-08 15:22:34.098007'
-          end: '2026-12-08 15:22:34.109893'
-          execution_time: 3.3016666666666667e-06
+          start: '2026-12-15 07:29:06.059572'
+          end: '2026-12-15 07:29:06.074291'
+          execution_time: 4.088611111111111e-06
           brainprep_version: '2.2.0.dev'
           platform: 'Linux-7.0.0-1020-azure-x86_64-with-glibc2.43'
           hostname: 'runnervm5g69j'
@@ -592,9 +592,9 @@ to actually run each step and generate results on disk.
           outputs: (['mriqc', '/tmp/brainprep-qa/rawdata', '/tmp/brainprep-qa/derivatives/quality_assurance', 'group', '--no-sub', '--no-datalad-get', '--notrack'], ([PosixPath('/tmp/brainprep-qa/derivatives/quality_assurance/group_T1w.tsv'), PosixPath('/tmp/brainprep-qa/derivatives/quality_assurance/group_bold.tsv'), PosixPath('/tmp/brainprep-qa/derivatives/quality_assurance/group_dwi.tsv')],))
         )
         runtime: Bunch(
-          start: '2026-12-08 15:22:34.101239'
-          end: '2026-12-08 15:22:34.102620'
-          execution_time: 3.836111111111111e-07
+          start: '2026-12-15 07:29:06.064051'
+          end: '2026-12-15 07:29:06.065647'
+          execution_time: 4.433333333333333e-07
           brainprep_version: '2.2.0.dev'
           platform: 'Linux-7.0.0-1020-azure-x86_64-with-glibc2.43'
           hostname: 'runnervm5g69j'
@@ -626,9 +626,9 @@ to actually run each step and generate results on disk.
           outputs: ([PosixPath('/tmp/brainprep-qa/derivatives/quality_assurance/group_T1w.tsv'), PosixPath('/tmp/brainprep-qa/derivatives/quality_assurance/group_bold.tsv'), PosixPath('/tmp/brainprep-qa/derivatives/quality_assurance/group_dwi.tsv')],)
         )
         runtime: Bunch(
-          start: '2026-12-08 15:22:34.106786'
-          end: '2026-12-08 15:22:34.108625'
-          execution_time: 5.108333333333333e-07
+          start: '2026-12-15 07:29:06.070897'
+          end: '2026-12-15 07:29:06.073020'
+          execution_time: 5.897222222222221e-07
           brainprep_version: '2.2.0.dev'
           platform: 'Linux-7.0.0-1020-azure-x86_64-with-glibc2.43'
           hostname: 'runnervm5g69j'
@@ -742,9 +742,9 @@ Hub: `Neurospin Docker Hub <https://hub.docker.com/u/neurospin>`_.
 
 .. rst-class:: sphx-glr-timing
 
-   **Total running time of the script:** (0 minutes 16.852 seconds)
+   **Total running time of the script:** (0 minutes 15.928 seconds)
 
-**Estimated memory usage:**  587 MB
+**Estimated memory usage:**  578 MB
 
 
 .. _sphx_glr_download_auto_examples_workflows_plot_quality_assurance.py:

@@ -217,12 +217,12 @@ to actually run each step and generate results on disk.
     /tmp/brainprep-sulcirec/derivatives/sulcirec/subjects/sub-01/ses-00/run-28236/qc
     .tsv
     __________________________________________________________________0.00s, 0.00min
-    __________________________________________________________________0.01s, 0.00min
+    __________________________________________________________________0.02s, 0.00min
     [info] - cleaning workspace directory: 
     /tmp/brainprep-sulcirec/derivatives/sulcirec/subjects/sub-01/ses-00/workspace_28
     236
     [title] - Subject Level Sulci Reconstruction done.
-    __________________________________________________________________0.02s, 0.00min
+    __________________________________________________________________0.03s, 0.00min
     Bunch(
       step1: Bunch(
         module: 'brainprep.workflow.sulcirec.brainprep_sulcirec'
@@ -238,9 +238,9 @@ to actually run each step and generate results on disk.
           qc_file: PosixPath('/tmp/brainprep-sulcirec/derivatives/sulcirec/subjects/sub-01/ses-00/run-28236/qc.tsv')
         )
         runtime: Bunch(
-          start: '2026-12-08 15:22:40.107418'
-          end: '2026-12-08 15:22:40.130363'
-          execution_time: 6.373611111111111e-06
+          start: '2026-12-15 07:29:11.024028'
+          end: '2026-12-15 07:29:11.050511'
+          execution_time: 7.356388888888889e-06
           brainprep_version: '2.2.0.dev'
           platform: 'Linux-7.0.0-1020-azure-x86_64-with-glibc2.43'
           hostname: 'runnervm5g69j'
@@ -273,9 +273,9 @@ to actually run each step and generate results on disk.
           outputs: ([PosixPath('/tmp/brainprep-sulcirec/derivatives/sulcirec/subjects/sub-01/ses-00/run-28236/anat/folds/3.1/sub-01_ses-00_run-28236_hemi-L.arg'), PosixPath('/tmp/brainprep-sulcirec/derivatives/sulcirec/subjects/sub-01/ses-00/run-28236/anat/folds/3.1/sub-01_ses-00_run-28236_hemi-R.arg')], PosixPath('/tmp/brainprep-sulcirec/derivatives/sulcirec/subjects/sub-01/ses-00/run-28236/qc.tsv'))
         )
         runtime: Bunch(
-          start: '2026-12-08 15:22:40.113830'
-          end: '2026-12-08 15:22:40.129709'
-          execution_time: 4.410833333333334e-06
+          start: '2026-12-15 07:29:11.030921'
+          end: '2026-12-15 07:29:11.049549'
+          execution_time: 5.174444444444444e-06
           brainprep_version: '2.2.0.dev'
           platform: 'Linux-7.0.0-1020-azure-x86_64-with-glibc2.43'
           hostname: 'runnervm5g69j'
@@ -308,9 +308,9 @@ to actually run each step and generate results on disk.
           outputs: ['morphologist-wrapper', '/tmp/brainprep-data/rawdata/sub-01/ses-00/anat/sub-01_ses-00_T1w.nii.gz', '/tmp/brainprep-sulcirec/derivatives/sulcirec/subjects/sub-01/ses-00/workspace_28236', '--subject', '01']
         )
         runtime: Bunch(
-          start: '2026-12-08 15:22:40.119812'
-          end: '2026-12-08 15:22:40.121873'
-          execution_time: 5.725e-07
+          start: '2026-12-15 07:29:11.037790'
+          end: '2026-12-15 07:29:11.040562'
+          execution_time: 7.7e-07
           brainprep_version: '2.2.0.dev'
           platform: 'Linux-7.0.0-1020-azure-x86_64-with-glibc2.43'
           hostname: 'runnervm5g69j'
@@ -343,9 +343,9 @@ to actually run each step and generate results on disk.
           outputs: ([PosixPath('/tmp/brainprep-sulcirec/derivatives/sulcirec/subjects/sub-01/ses-00/run-28236/anat/folds/3.1/sub-01_ses-00_run-28236_hemi-L.arg'), PosixPath('/tmp/brainprep-sulcirec/derivatives/sulcirec/subjects/sub-01/ses-00/run-28236/anat/folds/3.1/sub-01_ses-00_run-28236_hemi-R.arg')], PosixPath('/tmp/brainprep-sulcirec/derivatives/sulcirec/subjects/sub-01/ses-00/run-28236/qc.tsv'))
         )
         runtime: Bunch(
-          start: '2026-12-08 15:22:40.126060'
-          end: '2026-12-08 15:22:40.128331'
-          execution_time: 6.308333333333334e-07
+          start: '2026-12-15 07:29:11.044894'
+          end: '2026-12-15 07:29:11.047757'
+          execution_time: 7.952777777777778e-07
           brainprep_version: '2.2.0.dev'
           platform: 'Linux-7.0.0-1020-azure-x86_64-with-glibc2.43'
           hostname: 'runnervm5g69j'
@@ -494,7 +494,7 @@ Hub: `Neurospin Docker Hub <https://hub.docker.com/u/neurospin>`_.
 
 .. rst-class:: sphx-glr-timing
 
-   **Total running time of the script:** (0 minutes 0.518 seconds)
+   **Total running time of the script:** (0 minutes 0.429 seconds)
 
 **Estimated memory usage:**  116 MB
 
