@@ -116,6 +116,12 @@ def brainprep_vbm(
         [entities],
     )
 
+    gm_files = interfaces.clean_cat12_outputs(
+        [t1_file],
+        [output_dir],
+        gm_files,
+    )
+
     interfaces.anonfile(
         batch_file,
         find_first_occurrence(output_dir, "derivatives"),
@@ -221,6 +227,13 @@ def brainprep_longitudinal_vbm(
         batch_file,
         output_dir.parent,
         entities,
+    )
+
+    output_dirs = [gm_file.parent.parent for gm_file in gm_files]
+    gm_files = interfaces.clean_cat12_outputs(
+        t1_files,
+        output_dirs,
+        gm_files,
     )
 
     interfaces.anonfile(
@@ -374,7 +387,7 @@ def brainprep_group_vbm(
     )
 
     correlations_file = interfaces.meancorr(
-        output_dir / "subjects" / "sub-*" / "ses-*" / "mri" / "wm*_T1w.nii",
+        output_dir / "subjects" / "sub-*" / "ses-*" / "mri" / "wm*_T1w.nii.gz",
         darteltpm_file,
         output_dir,
         correlation_threshold,
