@@ -203,7 +203,7 @@ def brainprep_defacing(
                 "defacemask.nii.gz"
             )
         )
-        if len(t1_file) == 0 or len(mask_t1_file) == 0:
+        if len(t1_file) != 0 or len(mask_t1_file) != 0:
             raise ValueError(
                 f"No T1w defaced image found: {t1_file}, {mask_t1_file}"
             )
