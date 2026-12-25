@@ -18,6 +18,8 @@ Fixes
 
 - :bdg-success:`Fix` Fix geometry after brain mask computation in
   quasiraw.
+- :bdg-success:`Fix` Keep one connectivity file per functional image when
+  images share the same run in fmriprep.
 
 Enhancements
 ------------
