@@ -617,6 +617,7 @@ def brainprep_group_sbm(
     if not longitudinal:
         euler_numbers_file = interfaces.eulernums(
             output_dir,
+            euler_threshold,
         )
         euler_numbers_histogram_file = interfaces.plot_histogram(
             euler_numbers_file,
