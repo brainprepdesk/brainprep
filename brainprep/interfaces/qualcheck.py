@@ -233,9 +233,11 @@ def maskoverlap(
         entities = parse_bids_keys(path)
         df = pd.read_csv(path, sep="\t")
 
-        mask_size = df.loc[df["mask"] == "intersection", "voxels"].iloc[0]
-        intersection_size = df.loc[df["mask"] == "mask2", "voxels"].iloc[0]
-        overlap = mask_size / intersection_size
+        mask_size = df.loc[df["mask"] == "mask2", "voxels"].iloc[0]
+        intersection_size = df.loc[
+            df["mask"] == "intersection", "voxels"
+        ].iloc[0]
+        overlap = intersection_size / mask_size
 
         scores.loc[len(scores)] = [
             entities["sub"],
@@ -497,7 +499,7 @@ def maskdiff(
         if inv_mask1:
             mask1 = ~mask1
         if inv_mask2:
-            mask1 = ~mask2
+            mask2 = ~mask2
 
         if mask1.shape != mask2.shape:
             raise ValueError(
