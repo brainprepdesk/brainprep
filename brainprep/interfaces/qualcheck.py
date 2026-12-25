@@ -299,8 +299,9 @@ def meancorr(
         A REGEX to image files, each representing an image of the same shape
         and geometry as `atlas_file` or pre-computed TSV correlation data.
     atlas_file : File | None
-        A file representing the reference image. If None, expect pre-computed
-        correlation data.
+        A file representing the reference image. If the reference has several
+        volumes, such as the tissue maps of a DARTEL template, their sum is
+        used. If None, expect pre-computed correlation data.
     output_dir : Directory
         Directory where a TSV file containing the mean correlation values is
         created.
@@ -349,6 +350,8 @@ def meancorr(
     if atlas_file is not None:
         atlas_im = nibabel.load(atlas_file)
         atlas_arr = atlas_im.get_fdata()
+        if atlas_arr.ndim == 4:
+            atlas_arr = atlas_arr.sum(axis=-1)
 
     scores = pd.DataFrame(
         columns=(
@@ -362,7 +365,7 @@ def meancorr(
         entities = parse_bids_keys(path)
         if atlas_file is not None:
             im = nibabel.load(path)
-            arr = atlas_im.get_fdata()
+            arr = im.get_fdata()
             if atlas_arr.shape != arr.shape:
                 raise ValueError(
                     f"Atlas and image have incompatible shape: {path}"
