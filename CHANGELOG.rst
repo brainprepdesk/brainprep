@@ -18,6 +18,8 @@ Fixes
 
 - :bdg-success:`Fix` Fix geometry after brain mask computation in
   quasiraw.
+- :bdg-success:`Fix` Store the AMICO kernels in the subject workspace, not in
+  the current working directory.
 
 Enhancements
 ------------
