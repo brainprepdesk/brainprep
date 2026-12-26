@@ -141,6 +141,9 @@ def noddifit(
     )
 
     ae.set_model("NODDI")
+    # By default, AMICO stores the kernels in the current working directory,
+    # which may be shared by several subjects processed at the same time.
+    ae.set_config("ATOMS_path", str(workspace_dir / "kernels" / "NODDI"))
     ae.model.set(
         dPar=1.7E-3,
         dIso=3.0E-3,
