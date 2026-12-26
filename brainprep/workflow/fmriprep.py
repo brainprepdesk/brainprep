@@ -225,8 +225,7 @@ def brainprep_fmriprep(
             if "space-T1w" in str(fmri_image_file):
                 continue
             entities = parse_bids_keys(fmri_image_file)
-            if "run" not in entities:
-                entities["run"] = entities_["run"]
+            entities["run"] = entities_["run"]
             connectivity_files.append(
                 interfaces.fmri_connectivity(
                     fmri_image_file,
