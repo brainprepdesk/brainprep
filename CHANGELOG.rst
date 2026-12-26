@@ -18,6 +18,8 @@ Fixes
 
 - :bdg-success:`Fix` Fix geometry after brain mask computation in
   quasiraw.
+- :bdg-success:`Fix` Ignore the within-subject average image in the
+  longitudinal VBM group tables.
 
 Enhancements
 ------------

@@ -860,6 +860,13 @@ def vbm_metrics(
         )),
         expected_type=list[File]
     )
+    # In longitudinal mode, CAT12 also writes a report for the within-subject
+    # average image, which is not an acquisition.
+    report_files = [
+        path
+        for path in report_files
+        if not path.name.startswith("cat_avg_")
+    ]
     entities = [
         parse_bids_keys(path)
         for path in report_files
